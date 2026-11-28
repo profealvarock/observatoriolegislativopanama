@@ -1,5 +1,5 @@
 {
-  "fecha_extraccion": "20261127_184513",
+  "fecha_extraccion": "20261128_172554",
   "respaldos": [],
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "fuente_metricas": "https://espaciocivico.org/buscador/diputados-monitoreo?order=field_asistencia_comisiones_an&sort=asc",
@@ -2295,387 +2295,6 @@
       "comisiones_cantidad": 2
     },
     {
-      "nombre": "Patsy Lee Rentería",
-      "partido": "Partido Popular",
-      "circuito": "13-4",
-      "provincia": "Panamá Oeste",
-      "suplente": "Ezequiel Cedeño",
-      "foto": "https://espaciocivico.org/api/drive-image/1j-BLrnzwbewFubNVYPQmsx7XYPiQX_Wo",
-      "perfil": "https://espaciocivico.org/diputados/patsy-lee-renteria",
-      "slug": "patsy-lee-renteria",
-      "proyectos": 25,
-      "leyes": 2,
-      "co_patrocinios": 91,
-      "proyectos_suplente": 0,
-      "etapas": {
-        "Archivado": 3,
-        "Preliminar": 3,
-        "Primer Debate": 10,
-        "Segundo Debate": 5,
-        "Ley": 2,
-        "Negado": 1,
-        "Segundo Debate(Objetado)": 1
-      },
-      "leyes_detalle": [
-        {
-          "ficha": "7878",
-          "titulo": "QUE REGULA LA ORGANIZACIÓN DE LAS ASOCIACIONES DE PADRES DE FAMILIAS EN LOS CENTROS EDUCATIVOS OFICIALES DEL PRIMER Y SEGUNDO NIVEL DE ENSEÑANZA",
-          "fecha": "02-07-2025"
-        },
-        {
-          "ficha": "8396",
-          "titulo": "QUE MODIFICA EL CÓDIGO JUDICIAL Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "18-03-2025"
-        }
-      ],
-      "proyectos_detalle": [
-        {
-          "ficha": "8642",
-          "titulo": "QUE ADICIONA DISPOSICIONES A LA LEY 37 DE 2009, QUE DESCENTRALIZA LA ADMINISTRACION PUBLICA, PARA LA ATENCION EXTRAORDINARIA DE LAS CONSECUENCIAS DEL TERREMOTO DE 9 DE OCTUBRE DE 2026",
-          "fecha": "20-10-2026",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "8636",
-          "titulo": "QUE ESTABLECE EL REGIMEN GENERAL DE PRESTAMOS INTERINSTITUCIONALES DE SERVIDORES PUBLICOS Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "08-10-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8597",
-          "titulo": "QUE ESTABLECE MEDIDAS PARA LA PROTECCION Y SEGURIDAD DEL PERSONAL DOCENTE, DIRECTIVO Y ADMINISTRATIVO DE LOS CENTROS EDUCATIVOS Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "09-09-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8589",
-          "titulo": "QUE ADICIONA ARTICULOS A LA LEY 47 DE 1946 ORGANICA DE EDUCACION PARA ESTABLECER UN MECANISMO ESPECIAL EXPEDITO Y OBLIGATORIO DE SUSTITUCION TEMPORAL DEL PERSONAL DOCENTE EN LOS CENTROS EDUCATIVOS OFICIALES Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "08-09-2026",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "8556",
-          "titulo": "QUE ESTABLECE NORMAS PARA LA TRANSPARENCIA CONTROL Y UTILIZACION DE LOS RECURSOS SOLICITADOS RECAUDADOS RECIBIDOS O GENERADOS EN LOS CENTROS EDUCATIVOS OFICIALES Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "18-08-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8522",
-          "titulo": "QUE CREA EL SEGURO ESTUDIANTIL NACIONAL PARA LOS ESTUDIANTES DE LOS CENTROS EDUCATIVOS OFICIALES DE LA REPUBLICA DE PANAMA, ESTABLECE SU REGIMEN JURIDICO Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "05-08-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8525",
-          "titulo": "QUE MODIFICA EL ARTICULO 212-B DEL CODIGO PENAL, ADICIONADO POR LA LEY 149 DE 24 DE ABRIL DE 2020, LA CUAL MODIFICO LA LEY 36 DE 2 DE AGOSTO DE 2016, A FIN DE INCORPORAR EL ABANDONO COMO UNA FORMA DE MALTRATO CONTRA LAS PERSONAS ADULTAS MAYORES, Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "05-08-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8475",
-          "titulo": "QUE MODIFICA EL ARTICULO 56 DE LA LEY NO.45 DE 31 DE OCTUBRE DE 2007, QUE DICTA NORMAS SOBRE PROTECCION AL CONSUMIDOR Y DEFENSA DE LA COMPETENCIA Y OTRA DISPOSICION",
-          "fecha": "22-07-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8466",
-          "titulo": "QUE MODIFICA EL ARTICULO 211 DEL CODIGO PENAL Y FORTALECE LA RESPONSABILIDAD DERIVADA DE LOS DEBERES INHERENTES A LA PATRIA POTESTAD",
-          "fecha": "21-07-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8367",
-          "titulo": "QUE CREA EL SELLO ARTESANAL PARA PRODUCTOS ARTESANALES DE CONSUMO Y DE USO TOPICO, ESTABLECE MECANISMO DE TRAZABILIDAD, COORDINACIÓN INTERINSTITUCIONAL Y DICTA OTRAS DISPOSICIONES.",
-          "fecha": "06-04-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8312",
-          "titulo": "QUE ESTABLECE LA OBLIGATORIEDAD DE PROGRAMAS DE ACOMPAÑAMIENTO PSICOLOGICO PARA ELPERSONAL QUE ATIENDE SINIESTROS, EMERGENCIAS Y ESCENAS DE VIOLENCIA EXTREMA Y DICTA OTRAS DISIPACIONES",
-          "fecha": "05-03-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8236",
-          "titulo": "POR LA CUAL SE ESTABLECE EL MARCO PARA LA ATENCION DE EMERGENCIAS Y MANEJO RESPONSABLE DE ABEJAS EN LA REPUBLICA DE PANAMA Y SE DICTAN OTRAS DISPOSICIONES",
-          "fecha": "13-01-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8213",
-          "titulo": "QUE ESTABLECE EL MARCO GENERAL PARA EL USO PRIORITARIAMENTE DEPORTIVO Y LA GESTION DE LAS CANCHAS MUNICIPALES.",
-          "fecha": "05-01-2026",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8203",
-          "titulo": "QUE CREA EL PATRONATO DEL CENTRO DE FORMACION Y DESARROLLO DE ADOLESCENTES (CEFODEA) DE SAN MIGUELITO",
-          "fecha": "30-10-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8192",
-          "titulo": "QUE CREA EL CENTRO AGROINDUSTRIAL Y BIOECONOMICO DE LA PROVINCIA DE PANAMA OESTE",
-          "fecha": "28-10-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8153",
-          "titulo": "QUE REGULA LA INSTALACION, PROTECCION, MANTENIMIENTO Y GESTION DEL SISTEMA DE HIDRANTES EN LA REPUBLICA DE PANAMA",
-          "fecha": "06-10-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8102",
-          "titulo": "QUE REGULA LA DISPOSICION, RECICLAJE Y VALORACION DEL ACEITE DE COCINA DE USO DOMESTICO EN LA REPUBLICA DE PANAMA",
-          "fecha": "10-09-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7978",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 11 DE 2011, GENERAL DE LA ARTESANIA NACIONAL, Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "31-07-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "7908",
-          "titulo": "QUE RESTRINGE LA IMPORTACION DE CIERTOS ARTICULOS Y DEROGA LA LEY 21 DE 30 DE ENERO DE 1967",
-          "fecha": "07-07-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7878",
-          "titulo": "QUE REGULA LA ORGANIZACIÓN DE LAS ASOCIACIONES DE PADRES DE FAMILIAS EN LOS CENTROS EDUCATIVOS OFICIALES DEL PRIMER Y SEGUNDO NIVEL DE ENSEÑANZA",
-          "fecha": "02-07-2025",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "7825",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 24 DE 1980, QUE CREA EL INSTITUTO PANAMEÑO AUTONOMO COOPERATIVO, Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "24-03-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8396",
-          "titulo": "QUE MODIFICA EL CÓDIGO JUDICIAL Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "18-03-2025",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "7731",
-          "titulo": "QUE ESTABLECE EL MARCO REGULATORIO GENERAL PARA PATRONATOS, COMISIONES, PROGRAMAS Y OTRAS ENTIDADES SIMILARES CREADAS PARA EL SECTOR AGROPECUARIO DONDE PARTICIPA EL ESTADO Y ESTABLECE MEDIDAS PARA LA TRANSPARENCIA y LA RENDICION DE CUENTAS EN LOS PATRONATOS DE FERIAS Y DICTA OTRAS DISPOSICIONES.",
-          "fecha": "06-01-2025",
-          "etapa": "Negado"
-        },
-        {
-          "ficha": "7585",
-          "titulo": "QUE REORGANIZA EL HOSPITAL REGIONAL NICOLAS A. SOLANO, CREA SU PATRONATO Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "28-08-2024",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "8397",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 30 DE 2000, QUE PROMUEVE LA LIMPIEZA DE LOS ESPACIOS PUBLICOS",
-          "fecha": "30-07-2024",
-          "etapa": "Segundo Debate(Objetado)"
-        }
-      ],
-      "participaciones": [
-        "8646",
-        "8642",
-        "8643",
-        "8644",
-        "8637",
-        "8636",
-        "8604",
-        "8597",
-        "8589",
-        "8556",
-        "8551",
-        "8539",
-        "8522",
-        "8525",
-        "8497",
-        "8475",
-        "8466",
-        "8454",
-        "8448",
-        "8373",
-        "8377",
-        "8367",
-        "8334",
-        "8337",
-        "8312",
-        "8307",
-        "8293",
-        "8291",
-        "8280",
-        "8266",
-        "8271",
-        "8259",
-        "8236",
-        "8230",
-        "8213",
-        "8216",
-        "8203",
-        "8197",
-        "8192",
-        "8153",
-        "8141",
-        "8102",
-        "8093",
-        "8084",
-        "8062",
-        "8063",
-        "8058",
-        "8034",
-        "8030",
-        "8022",
-        "8008",
-        "7992",
-        "7976",
-        "7977",
-        "7978",
-        "7933",
-        "7913",
-        "7908",
-        "7878",
-        "7879",
-        "7885",
-        "7891",
-        "7887",
-        "7889",
-        "7831",
-        "7825",
-        "7826",
-        "7823",
-        "7824",
-        "8396",
-        "7779",
-        "8371",
-        "7756",
-        "7740",
-        "7745",
-        "7729",
-        "7731",
-        "7682",
-        "7650",
-        "7653",
-        "7654",
-        "7657",
-        "7647",
-        "7641",
-        "7642",
-        "7644",
-        "7607",
-        "7597",
-        "7585",
-        "7568",
-        "7573",
-        "7555",
-        "7554",
-        "7543",
-        "7536",
-        "8194",
-        "8384",
-        "8011",
-        "8289",
-        "7497",
-        "7486",
-        "7487",
-        "8397",
-        "7471",
-        "8146",
-        "7436",
-        "7437",
-        "7438",
-        "7423",
-        "7424",
-        "7415",
-        "7420",
-        "7404",
-        "7405",
-        "7411",
-        "7412"
-      ],
-      "leyes_copatrocinio": 16,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 25,
-          "leyes": 2,
-          "tasa": 8.0,
-          "esperadas": 1.9,
-          "indice": 103,
-          "evidencia": "media"
-        },
-        "copat": {
-          "proyectos": 91,
-          "leyes": 16,
-          "tasa": 17.6,
-          "esperadas": 13.94,
-          "indice": 113,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Educación": 5,
-        "Gobierno y administración pública": 5,
-        "Bienestar social y seguridad social": 4,
-        "Comercio, banca y consumo": 4,
-        "Justicia, crimen y seguridad": 4
-      },
-      "aliados": [
-        {
-          "nombre": "Miguel Ángel Campos",
-          "partido": "Coalición Vamos",
-          "proyectos": 76
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 74
-        },
-        {
-          "nombre": "Roberto Zuñiga",
-          "partido": "Coalición Vamos",
-          "proyectos": 69
-        },
-        {
-          "nombre": "Janine Prado",
-          "partido": "Coalición Vamos",
-          "proyectos": 66
-        },
-        {
-          "nombre": "Eduardo Gaitán",
-          "partido": "Coalición Vamos",
-          "proyectos": 65
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 65
-        }
-      ],
-      "transversalidad": 99.7,
-      "transversalidad_esperada": 98.6,
-      "provincia_monitoreo": "Panamá Oeste",
-      "circuito_monitoreo": "13-4",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/patsy-lee-renteria",
-      "planilla_texto": "B/. 15,600",
-      "planilla_valor": 15600.0,
-      "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 3.0,
-      "viajes_ponderacion": null,
-      "declaracion_intereses": 5.0,
-      "declaracion_patrimonio": 5.0,
-      "calificacion": null,
-      "comisiones": [
-        "Educación, Cultura y Deporte",
-        "Credenciales, Reglamento, Ética Parlamentaria y Asuntos Judiciales"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
       "nombre": "Neftalí Zamora",
       "partido": "Libre Postulación",
       "circuito": "8-5",
@@ -2684,19 +2303,18 @@
       "foto": "https://espaciocivico.org/api/drive-image/1geqBMqEZSodIQSn8rP4Yw-jf2toM09XZ",
       "perfil": "https://espaciocivico.org/diputados/neftali-zamora",
       "slug": "neftali-zamora",
-      "proyectos": 24,
+      "proyectos": 23,
       "leyes": 1,
-      "co_patrocinios": 80,
+      "co_patrocinios": 81,
       "proyectos_suplente": 3,
       "etapas": {
         "Preliminar": 6,
         "Primer Debate": 9,
-        "Segundo Debate": 3,
+        "Segundo Debate": 4,
         "Negado": 1,
-        "Archivado": 2,
+        "Archivado": 1,
         "Enviado a subcomisión para analisis": 1,
-        "Ley": 1,
-        "Retirado por proponente": 1
+        "Ley": 1
       },
       "leyes_detalle": [
         {
@@ -2827,6 +2445,12 @@
           "etapa": "Enviado a subcomisión para analisis"
         },
         {
+          "ficha": "7705",
+          "titulo": "QUE PRESERVA LAS ROMPIENTES APROPIADAS PARA LA PRACTICA DEPORTIVA",
+          "fecha": "16-10-2024",
+          "etapa": "Segundo Debate"
+        },
+        {
           "ficha": "7498",
           "titulo": "QUE ESTABLECE LA CINTA NORTEÑA COMO PATRIMONIO MUNICIPAL DEL MUNICIPIO DE PANAMA Y DEROGA LA LEY N.O 1 DE 7 DE ENERO DE 2016",
           "fecha": "31-07-2024",
@@ -2837,18 +2461,6 @@
           "titulo": "QUE REFORMA LA LEY 105 DE 1973, QUE ORGANIZA LAS JUNTAS COMUNALES Y LA LEY 106 DE 1973, SOBRE REGIMEN MUNICIPAL Y DICTA OTRA DISPOSICION",
           "fecha": "18-07-2024",
           "etapa": "Ley"
-        },
-        {
-          "ficha": "7420",
-          "titulo": "QUE MODIFICA LOS ARTICULOS 1550 Y 1555 DEL CODIGO JUDICIAL",
-          "fecha": "03-07-2024",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "7410",
-          "titulo": "QUE CREA LA FIGURA DEL AUDITORIA DE CUMPLIMIENTO NORMATIVO ESTATAL PARA LAS ENTIDADES PUBLICAS COMO GARANTE DE LA TRANSPARENCIA INSTITUCIONAL",
-          "fecha": "02-07-2024",
-          "etapa": "Retirado por proponente"
         }
       ],
       "participaciones": [
@@ -2960,28 +2572,28 @@
       "leyes_copatrocinio": 12,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 24,
+          "proyectos": 23,
           "leyes": 1,
-          "tasa": 4.2,
-          "esperadas": 1.97,
-          "indice": 72,
+          "tasa": 4.3,
+          "esperadas": 1.79,
+          "indice": 76,
           "evidencia": "media"
         },
         "copat": {
-          "proyectos": 80,
+          "proyectos": 81,
           "leyes": 12,
-          "tasa": 15.0,
-          "esperadas": 14.51,
-          "indice": 84,
+          "tasa": 14.8,
+          "esperadas": 14.77,
+          "indice": 83,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
-        "Gobierno y administración pública": 7,
+        "Gobierno y administración pública": 6,
         "Comercio, banca y consumo": 4,
-        "Justicia, crimen y seguridad": 4,
-        "Bienestar social y seguridad social": 2,
-        "Cultura, deporte y patrimonio": 2
+        "Cultura, deporte y patrimonio": 3,
+        "Justicia, crimen y seguridad": 3,
+        "Ambiente y protección animal": 2
       },
       "aliados": [
         {
@@ -3035,6 +2647,374 @@
       "comisiones_cantidad": 2
     },
     {
+      "nombre": "Patsy Lee Rentería",
+      "partido": "Partido Popular",
+      "circuito": "13-4",
+      "provincia": "Panamá Oeste",
+      "suplente": "Ezequiel Cedeño",
+      "foto": "https://espaciocivico.org/api/drive-image/1j-BLrnzwbewFubNVYPQmsx7XYPiQX_Wo",
+      "perfil": "https://espaciocivico.org/diputados/patsy-lee-renteria",
+      "slug": "patsy-lee-renteria",
+      "proyectos": 23,
+      "leyes": 2,
+      "co_patrocinios": 93,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Archivado": 3,
+        "Preliminar": 3,
+        "Primer Debate": 10,
+        "Segundo Debate": 4,
+        "Ley": 2,
+        "Negado": 1
+      },
+      "leyes_detalle": [
+        {
+          "ficha": "7878",
+          "titulo": "QUE REGULA LA ORGANIZACIÓN DE LAS ASOCIACIONES DE PADRES DE FAMILIAS EN LOS CENTROS EDUCATIVOS OFICIALES DEL PRIMER Y SEGUNDO NIVEL DE ENSEÑANZA",
+          "fecha": "02-07-2025"
+        },
+        {
+          "ficha": "8396",
+          "titulo": "QUE MODIFICA EL CÓDIGO JUDICIAL Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "18-03-2025"
+        }
+      ],
+      "proyectos_detalle": [
+        {
+          "ficha": "8642",
+          "titulo": "QUE ADICIONA DISPOSICIONES A LA LEY 37 DE 2009, QUE DESCENTRALIZA LA ADMINISTRACION PUBLICA, PARA LA ATENCION EXTRAORDINARIA DE LAS CONSECUENCIAS DEL TERREMOTO DE 9 DE OCTUBRE DE 2026",
+          "fecha": "20-10-2026",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "8636",
+          "titulo": "QUE ESTABLECE EL REGIMEN GENERAL DE PRESTAMOS INTERINSTITUCIONALES DE SERVIDORES PUBLICOS Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "08-10-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8597",
+          "titulo": "QUE ESTABLECE MEDIDAS PARA LA PROTECCION Y SEGURIDAD DEL PERSONAL DOCENTE, DIRECTIVO Y ADMINISTRATIVO DE LOS CENTROS EDUCATIVOS Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "09-09-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8589",
+          "titulo": "QUE ADICIONA ARTICULOS A LA LEY 47 DE 1946 ORGANICA DE EDUCACION PARA ESTABLECER UN MECANISMO ESPECIAL EXPEDITO Y OBLIGATORIO DE SUSTITUCION TEMPORAL DEL PERSONAL DOCENTE EN LOS CENTROS EDUCATIVOS OFICIALES Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "08-09-2026",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "8556",
+          "titulo": "QUE ESTABLECE NORMAS PARA LA TRANSPARENCIA CONTROL Y UTILIZACION DE LOS RECURSOS SOLICITADOS RECAUDADOS RECIBIDOS O GENERADOS EN LOS CENTROS EDUCATIVOS OFICIALES Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "18-08-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8522",
+          "titulo": "QUE CREA EL SEGURO ESTUDIANTIL NACIONAL PARA LOS ESTUDIANTES DE LOS CENTROS EDUCATIVOS OFICIALES DE LA REPUBLICA DE PANAMA, ESTABLECE SU REGIMEN JURIDICO Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "05-08-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8525",
+          "titulo": "QUE MODIFICA EL ARTICULO 212-B DEL CODIGO PENAL, ADICIONADO POR LA LEY 149 DE 24 DE ABRIL DE 2020, LA CUAL MODIFICO LA LEY 36 DE 2 DE AGOSTO DE 2016, A FIN DE INCORPORAR EL ABANDONO COMO UNA FORMA DE MALTRATO CONTRA LAS PERSONAS ADULTAS MAYORES, Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "05-08-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8475",
+          "titulo": "QUE MODIFICA EL ARTICULO 56 DE LA LEY NO.45 DE 31 DE OCTUBRE DE 2007, QUE DICTA NORMAS SOBRE PROTECCION AL CONSUMIDOR Y DEFENSA DE LA COMPETENCIA Y OTRA DISPOSICION",
+          "fecha": "22-07-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8466",
+          "titulo": "QUE MODIFICA EL ARTICULO 211 DEL CODIGO PENAL Y FORTALECE LA RESPONSABILIDAD DERIVADA DE LOS DEBERES INHERENTES A LA PATRIA POTESTAD",
+          "fecha": "21-07-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8367",
+          "titulo": "QUE CREA EL SELLO ARTESANAL PARA PRODUCTOS ARTESANALES DE CONSUMO Y DE USO TOPICO, ESTABLECE MECANISMO DE TRAZABILIDAD, COORDINACIÓN INTERINSTITUCIONAL Y DICTA OTRAS DISPOSICIONES.",
+          "fecha": "06-04-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8312",
+          "titulo": "QUE ESTABLECE LA OBLIGATORIEDAD DE PROGRAMAS DE ACOMPAÑAMIENTO PSICOLOGICO PARA ELPERSONAL QUE ATIENDE SINIESTROS, EMERGENCIAS Y ESCENAS DE VIOLENCIA EXTREMA Y DICTA OTRAS DISIPACIONES",
+          "fecha": "05-03-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8236",
+          "titulo": "POR LA CUAL SE ESTABLECE EL MARCO PARA LA ATENCION DE EMERGENCIAS Y MANEJO RESPONSABLE DE ABEJAS EN LA REPUBLICA DE PANAMA Y SE DICTAN OTRAS DISPOSICIONES",
+          "fecha": "13-01-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8213",
+          "titulo": "QUE ESTABLECE EL MARCO GENERAL PARA EL USO PRIORITARIAMENTE DEPORTIVO Y LA GESTION DE LAS CANCHAS MUNICIPALES.",
+          "fecha": "05-01-2026",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8192",
+          "titulo": "QUE CREA EL CENTRO AGROINDUSTRIAL Y BIOECONOMICO DE LA PROVINCIA DE PANAMA OESTE",
+          "fecha": "28-10-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8153",
+          "titulo": "QUE REGULA LA INSTALACION, PROTECCION, MANTENIMIENTO Y GESTION DEL SISTEMA DE HIDRANTES EN LA REPUBLICA DE PANAMA",
+          "fecha": "06-10-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8102",
+          "titulo": "QUE REGULA LA DISPOSICION, RECICLAJE Y VALORACION DEL ACEITE DE COCINA DE USO DOMESTICO EN LA REPUBLICA DE PANAMA",
+          "fecha": "10-09-2025",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7978",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 11 DE 2011, GENERAL DE LA ARTESANIA NACIONAL, Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "31-07-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "7908",
+          "titulo": "QUE RESTRINGE LA IMPORTACION DE CIERTOS ARTICULOS Y DEROGA LA LEY 21 DE 30 DE ENERO DE 1967",
+          "fecha": "07-07-2025",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7878",
+          "titulo": "QUE REGULA LA ORGANIZACIÓN DE LAS ASOCIACIONES DE PADRES DE FAMILIAS EN LOS CENTROS EDUCATIVOS OFICIALES DEL PRIMER Y SEGUNDO NIVEL DE ENSEÑANZA",
+          "fecha": "02-07-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "7825",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 24 DE 1980, QUE CREA EL INSTITUTO PANAMEÑO AUTONOMO COOPERATIVO, Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "24-03-2025",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8396",
+          "titulo": "QUE MODIFICA EL CÓDIGO JUDICIAL Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "18-03-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "7731",
+          "titulo": "QUE ESTABLECE EL MARCO REGULATORIO GENERAL PARA PATRONATOS, COMISIONES, PROGRAMAS Y OTRAS ENTIDADES SIMILARES CREADAS PARA EL SECTOR AGROPECUARIO DONDE PARTICIPA EL ESTADO Y ESTABLECE MEDIDAS PARA LA TRANSPARENCIA y LA RENDICION DE CUENTAS EN LOS PATRONATOS DE FERIAS Y DICTA OTRAS DISPOSICIONES.",
+          "fecha": "06-01-2025",
+          "etapa": "Negado"
+        },
+        {
+          "ficha": "7585",
+          "titulo": "QUE REORGANIZA EL HOSPITAL REGIONAL NICOLAS A. SOLANO, CREA SU PATRONATO Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "28-08-2024",
+          "etapa": "Archivado"
+        }
+      ],
+      "participaciones": [
+        "8646",
+        "8642",
+        "8643",
+        "8644",
+        "8637",
+        "8636",
+        "8604",
+        "8597",
+        "8589",
+        "8556",
+        "8551",
+        "8539",
+        "8522",
+        "8525",
+        "8497",
+        "8475",
+        "8466",
+        "8454",
+        "8448",
+        "8373",
+        "8377",
+        "8367",
+        "8334",
+        "8337",
+        "8312",
+        "8307",
+        "8293",
+        "8291",
+        "8280",
+        "8266",
+        "8271",
+        "8259",
+        "8236",
+        "8230",
+        "8213",
+        "8216",
+        "8203",
+        "8197",
+        "8192",
+        "8153",
+        "8141",
+        "8102",
+        "8093",
+        "8084",
+        "8062",
+        "8063",
+        "8058",
+        "8034",
+        "8030",
+        "8022",
+        "8008",
+        "7992",
+        "7976",
+        "7977",
+        "7978",
+        "7933",
+        "7913",
+        "7908",
+        "7878",
+        "7879",
+        "7885",
+        "7891",
+        "7887",
+        "7889",
+        "7831",
+        "7825",
+        "7826",
+        "7823",
+        "7824",
+        "8396",
+        "7779",
+        "8371",
+        "7756",
+        "7740",
+        "7745",
+        "7729",
+        "7731",
+        "7682",
+        "7650",
+        "7653",
+        "7654",
+        "7657",
+        "7647",
+        "7641",
+        "7642",
+        "7644",
+        "7607",
+        "7597",
+        "7585",
+        "7568",
+        "7573",
+        "7555",
+        "7554",
+        "7543",
+        "7536",
+        "8194",
+        "8384",
+        "8011",
+        "8289",
+        "7497",
+        "7486",
+        "7487",
+        "8397",
+        "7471",
+        "8146",
+        "7436",
+        "7437",
+        "7438",
+        "7423",
+        "7424",
+        "7415",
+        "7420",
+        "7404",
+        "7405",
+        "7411",
+        "7412"
+      ],
+      "leyes_copatrocinio": 16,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 23,
+          "leyes": 2,
+          "tasa": 8.7,
+          "esperadas": 1.63,
+          "indice": 112,
+          "evidencia": "media"
+        },
+        "copat": {
+          "proyectos": 93,
+          "leyes": 16,
+          "tasa": 17.2,
+          "esperadas": 14.27,
+          "indice": 111,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Educación": 5,
+        "Gobierno y administración pública": 5,
+        "Comercio, banca y consumo": 4,
+        "Justicia, crimen y seguridad": 4,
+        "Agro y pesca": 3
+      },
+      "aliados": [
+        {
+          "nombre": "Miguel Ángel Campos",
+          "partido": "Coalición Vamos",
+          "proyectos": 76
+        },
+        {
+          "nombre": "Lenin Alberto Ulate",
+          "partido": "Coalición Vamos",
+          "proyectos": 74
+        },
+        {
+          "nombre": "Roberto Zuñiga",
+          "partido": "Coalición Vamos",
+          "proyectos": 69
+        },
+        {
+          "nombre": "Janine Prado",
+          "partido": "Coalición Vamos",
+          "proyectos": 66
+        },
+        {
+          "nombre": "Eduardo Gaitán",
+          "partido": "Coalición Vamos",
+          "proyectos": 65
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 65
+        }
+      ],
+      "transversalidad": 99.7,
+      "transversalidad_esperada": 98.6,
+      "provincia_monitoreo": "Panamá Oeste",
+      "circuito_monitoreo": "13-4",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/patsy-lee-renteria",
+      "planilla_texto": "B/. 15,600",
+      "planilla_valor": 15600.0,
+      "asistencia_pleno": 5.0,
+      "asistencia_comisiones": 3.0,
+      "viajes_ponderacion": null,
+      "declaracion_intereses": 5.0,
+      "declaracion_patrimonio": 5.0,
+      "calificacion": null,
+      "comisiones": [
+        "Educación, Cultura y Deporte",
+        "Credenciales, Reglamento, Ética Parlamentaria y Asuntos Judiciales"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
       "nombre": "Manuel Cheng",
       "partido": "Libre Postulación",
       "circuito": "13-1",
@@ -3043,9 +3023,9 @@
       "foto": "https://espaciocivico.org/api/drive-image/1AstNu8E1UOdc0gfC5_BdULrlKMnzOEJP",
       "perfil": "https://espaciocivico.org/diputados/manuel-cheng",
       "slug": "manuel-cheng",
-      "proyectos": 21,
+      "proyectos": 22,
       "leyes": 5,
-      "co_patrocinios": 81,
+      "co_patrocinios": 80,
       "proyectos_suplente": 0,
       "etapas": {
         "Preliminar": 2,
@@ -3055,6 +3035,7 @@
         "Archivado": 1,
         "Retirado por proponente": 1,
         "Negado": 1,
+        "Segundo Debate(Objetado)": 1,
         "Enviado a subcomisión para analisis": 1
       },
       "leyes_detalle": [
@@ -3180,6 +3161,12 @@
           "titulo": "QUE ESTABLECE LA UTILIZACION DE PRODUCTOS RECICLADOS DE NEUMATICOS FUERA DE USO EN LAS MEZCLAS ASFALTICAS PARA LA SUPERFICIE DE RODADURA Y LOS RECIACLADOS DE PAVIMIENTO ASFALTICOS EN LAS MEZCLAS ASFALTICAS Y BASES ESTABILIZADAS EN LA RED VIAL",
           "fecha": "06-08-2024",
           "etapa": "Ley"
+        },
+        {
+          "ficha": "8397",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 30 DE 2000, QUE PROMUEVE LA LIMPIEZA DE LOS ESPACIOS PUBLICOS",
+          "fecha": "30-07-2024",
+          "etapa": "Segundo Debate(Objetado)"
         },
         {
           "ficha": "7470",
@@ -3319,19 +3306,19 @@
       "leyes_copatrocinio": 14,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 21,
+          "proyectos": 22,
           "leyes": 5,
-          "tasa": 23.8,
-          "esperadas": 2.34,
-          "indice": 169,
+          "tasa": 22.7,
+          "esperadas": 2.51,
+          "indice": 162,
           "evidencia": "alta"
         },
         "copat": {
-          "proyectos": 81,
+          "proyectos": 80,
           "leyes": 14,
-          "tasa": 17.3,
-          "esperadas": 15.09,
-          "indice": 93,
+          "tasa": 17.5,
+          "esperadas": 14.83,
+          "indice": 95,
           "evidencia": "alta"
         }
       },
@@ -3339,8 +3326,8 @@
         "Justicia, crimen y seguridad": 5,
         "Bienestar social y seguridad social": 4,
         "Trabajo y empleo": 4,
-        "Educación": 3,
-        "Gobierno y administración pública": 3
+        "Ambiente y protección animal": 3,
+        "Educación": 3
       },
       "aliados": [
         {
@@ -3752,11 +3739,12 @@
       "foto": "https://espaciocivico.org/api/drive-image/1M6i3K-1YCPExJixXNfk58EXAPV9nTCwP",
       "perfil": "https://espaciocivico.org/diputados/janine-prado",
       "slug": "janine-prado",
-      "proyectos": 19,
+      "proyectos": 20,
       "leyes": 0,
-      "co_patrocinios": 150,
+      "co_patrocinios": 149,
       "proyectos_suplente": 0,
       "etapas": {
+        "Enviado al Ejecutivo": 1,
         "Primer Debate": 5,
         "Preliminar": 1,
         "Retirado por proponente": 2,
@@ -3767,6 +3755,12 @@
       },
       "leyes_detalle": [],
       "proyectos_detalle": [
+        {
+          "ficha": "8637",
+          "titulo": "QUE MODIFICA DISPOSICIONES DE LA LEY 37 DE 2009, QUE DESCENTRALIZA LA ADMINISTRACION PUBLICA, PARA FACILITAR LA ATENCION DE EMERGENCIAS CATASTROFICAS Y LA RECONSTRUCCION TRAS EL TERREMOTO EN PANAMA",
+          "fecha": "13-10-2026",
+          "etapa": "Enviado al Ejecutivo"
+        },
         {
           "ficha": "8610",
           "titulo": "QUE RECONOCE EL FESTIVAL INTERNACIONAL DE DEGUSTACION A BENEFICIO DE LA ASOCIACION NACIONAL CONTRA EL CANCER CAPITULO DE SANTIAGO EN LA PROVINCIA DE VERAGUAS, CREA SU PATRONATO Y DICTA OTRAS DISPOSICIONES",
@@ -3864,6 +3858,12 @@
           "etapa": "Segundo Debate"
         },
         {
+          "ficha": "7547",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL TEXTO UNICO DE LA LEY 22 DE 27 DE JUNIO DE 2006",
+          "fecha": "19-08-2024",
+          "etapa": "Negado"
+        },
+        {
           "ficha": "7536",
           "titulo": "QUE ESTABLECE LA PROTECCION DE LA INTEGRIDAD E INDEMNIDAD SEXUAL DE LAS PERSONAS MENORES DE EDAD Y MODIFICA EL CODIGO PENAL, EL CODIGO PROCESAL PENAL Y LA LEY 69 DE 2007",
           "fecha": "13-08-2024",
@@ -3874,12 +3874,6 @@
           "titulo": "QUE INCREMENTA LA PENA A LOS FUNCIONARIOS PUBLICOS QUE COBRAN Y NO TRABAJAN Y SANCIONA CON PENA DE PRISION A LOS SERVIDORES PUBLICOS QUE REALICEN DICHOS NOMBRAMIENTOS",
           "fecha": "08-07-2024",
           "etapa": "Retirado por proponente"
-        },
-        {
-          "ficha": "8252",
-          "titulo": "QUE ESTABLECE EL MARCO JURIDICO PARA EL DERECHO DEL ACCESO AL AGUA POTABLE, DICTA MEDIDAS PARA SU CONVERSACION E INCENTIVA SU PROTECCION Y LA DEL AMBIENTE DE ACUERDO CON LOS ESTANDARES INTERNACIONALES",
-          "fecha": "08-07-2024",
-          "etapa": "Negado"
         }
       ],
       "participaciones": [
@@ -4056,24 +4050,24 @@
       "leyes_copatrocinio": 20,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 19,
+          "proyectos": 20,
           "leyes": 0,
           "tasa": 0.0,
-          "esperadas": 2.02,
+          "esperadas": 2.03,
           "indice": 43,
           "evidencia": "alta"
         },
         "copat": {
-          "proyectos": 150,
+          "proyectos": 149,
           "leyes": 20,
-          "tasa": 13.3,
-          "esperadas": 22.35,
+          "tasa": 13.4,
+          "esperadas": 22.32,
           "indice": 90,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
-        "Gobierno y administración pública": 8,
+        "Gobierno y administración pública": 10,
         "Justicia, crimen y seguridad": 6,
         "Bienestar social y seguridad social": 3,
         "Cultura, deporte y patrimonio": 3,
@@ -5459,7 +5453,7 @@
       "circuito": "8-3",
       "provincia": "Panamá",
       "suplente": "Charlie Ho",
-      "foto": "https://espaciocivico.org/api/drive-image/1VmiaUx0rzlt-Zj2v4hcYcM1EpV0ai2XD",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/walkiria-chandler",
       "slug": "walkiria-chandler",
       "proyectos": 18,
@@ -5762,6 +5756,354 @@
       "comisiones": [
         "Relaciones Exteriores",
         "Gobierno, Justicia y Asuntos Constitucionales"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
+      "nombre": "Yarelis Rodríguez",
+      "partido": "Coalición Vamos",
+      "circuito": "8-2",
+      "provincia": "Panamá",
+      "suplente": "José Andrés González",
+      "foto": "https://espaciocivico.org/api/drive-image/1CDpks0hALy6EBT17Y2afzUvqAWkP92cC",
+      "perfil": "https://espaciocivico.org/diputados/yarelis-rodriguez",
+      "slug": "yarelis-rodriguez",
+      "proyectos": 18,
+      "leyes": 1,
+      "co_patrocinios": 111,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Preliminar": 4,
+        "Enviado a subcomisión para analisis": 1,
+        "Primer Debate": 3,
+        "Segundo Debate": 4,
+        "Ley": 1,
+        "Archivado": 2,
+        "Negado": 1,
+        "Objetado por Ejecutivo": 2
+      },
+      "leyes_detalle": [
+        {
+          "ficha": "7958",
+          "titulo": "QUE ESTABLECE UN MARCO LEGAL PARA LA PREVENCION, DIAGNOSTICO Y CONTROL DE LAS ENFERMEDADES NO TRANSMISIBLES",
+          "fecha": "23-07-2025"
+        }
+      ],
+      "proyectos_detalle": [
+        {
+          "ficha": "8552",
+          "titulo": "QUE MODIFICA EL ARTICULO 381 DEL CODIGO PENAL DE LA REPUBLICA DE PANAMA",
+          "fecha": "17-08-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8529",
+          "titulo": "QUE MODIFICA UN ARTICULO DEL CODIGO PENAL EN MATERIA DE QUEBRANTAMIENTO DE MEDIDAS DE PROTECCION Y DE SANCIONES",
+          "fecha": "06-08-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8524",
+          "titulo": "QUE MODIFICA EL ARTICULO 354 DEL CODIGO PENAL DE LA REPUBLICA DE PANAMA",
+          "fecha": "05-08-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8513",
+          "titulo": "QUE ESTABLECE MEDIDAS ESPECIALES PARA LA REMEDIACION, RESTAURACION ECOLOGICA, RECUPERACION AMBIENTAL Y MANEJO SOSTENIBLE DEL LAGO DE LOS ANDES, EN EL DISTRITO DE SAN MIGUELITO Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "03-08-2026",
+          "etapa": "Enviado a subcomisión para analisis"
+        },
+        {
+          "ficha": "8458",
+          "titulo": "QUE FORTALECE LOS PROGRAMAS DE PREVENCION DE LA VIOLENCIA, LA DELINCUENCIA Y LAS CONDUCTAS ANTISOCIALES DESARROLLADOS POR EL MINISTERIO DE SEGURIDAD PUBLICA Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "16-07-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8356",
+          "titulo": "QUE MODIFICA LA LEY 44 DE 2002 Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "27-03-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8203",
+          "titulo": "QUE CREA EL PATRONATO DEL CENTRO DE FORMACION Y DESARROLLO DE ADOLESCENTES (CEFODEA) DE SAN MIGUELITO",
+          "fecha": "30-10-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8055",
+          "titulo": "QUE ESTABLECE MEDIDAS ESPECIALES PARA LA REMEDIACION, RESTAURACION ECOLOGICA Y MANEJO SOSTENIBLE DE LA CUENCA HIDROGRAFICA DEL RIO LA VILLA Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "26-08-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "7958",
+          "titulo": "QUE ESTABLECE UN MARCO LEGAL PARA LA PREVENCION, DIAGNOSTICO Y CONTROL DE LAS ENFERMEDADES NO TRANSMISIBLES",
+          "fecha": "23-07-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "7940",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS DEL CODIGO PENAL RELACIONADOS CON LOS DELITOS CONTRA LA IDENTIDAD Y TRAFICO DE PERSONAS MENORES DE EDAD",
+          "fecha": "17-07-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "7684",
+          "titulo": "QUE ESTABLECE Y REGULA LOS COMITES DE SALUD DE LAS COMUNIDADES Y DEROGA EL DECRETO DE GABINETE 401 DE 1970",
+          "fecha": "08-10-2024",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7540",
+          "titulo": "QUE INTEGRA LA EDUCACION SOCIOEMOCIONAL EN EL SISTEMA EDUCATIVO DE PRIMER Y SEGUNDO NIVEL, EN EL TERRITORIO NACIONAL",
+          "fecha": "14-08-2024",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "7502",
+          "titulo": "QUE DEROGA LA LEY 16 DEL 17 DE JUNIO DE 2016, SOBRE JUSTICIA COMUNITARIA DE PAZ, CREA LA JURISDICCION ESPECIAL DE JUSTICIA COMUNITARIA DE PAZ, ESTABLECE NUEVAS NORMAS PARA SU APLICACION, REFORMA ARTICULOS DE OTRAS LEYES Y DICTA DISPOSICIONES SOBRE METODOS ALTERNOS DE RESOLUCION DE CONFLICTOS",
+          "fecha": "01-08-2024",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7462",
+          "titulo": "DECLARACION DEL DIA NACIONAL DEL FUTBOLISTA EN PANAMA",
+          "fecha": "24-07-2024",
+          "etapa": "Negado"
+        },
+        {
+          "ficha": "7463",
+          "titulo": "LEY INTEGRAL DE LA INDUSTRIA DE LOS DEPORTES ELECTRONICOS (ESPORTS)",
+          "fecha": "24-07-2024",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "7461",
+          "titulo": "QUE REGULA EL USO OBLIGATORIO DE SILLAS DE RETENCION INFANTIL EN VEHICULOS PARTICULARES Y DICTA OTRAS DISPOSICIONES.",
+          "fecha": "23-07-2024",
+          "etapa": "Objetado por Ejecutivo"
+        },
+        {
+          "ficha": "7432",
+          "titulo": "LEY QUE ESTABLECE POLITICAS DE DE PREVENCION Y PROTECCION CONTRA LA VIOLENCIA SEXUAL DIGITAL Y MEDIATICA; ADICIONA DISPOSICIONES AL CODIGO PENAL Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "08-07-2024",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "7423",
+          "titulo": "QUE ESTABLECE LA PROTECCION, INCLUSION Y ABORDAJE INTEGRAL DE LAS PERSONAS CON TRASTORNO DEL ESPECTRO AUTISTA",
+          "fecha": "04-07-2024",
+          "etapa": "Objetado por Ejecutivo"
+        }
+      ],
+      "participaciones": [
+        "8642",
+        "8644",
+        "8637",
+        "8551",
+        "8552",
+        "8542",
+        "8529",
+        "8524",
+        "8513",
+        "8479",
+        "8458",
+        "8450",
+        "8451",
+        "8452",
+        "8453",
+        "8454",
+        "8388",
+        "8377",
+        "8356",
+        "8335",
+        "8307",
+        "8300",
+        "8302",
+        "8271",
+        "8254",
+        "8227",
+        "8216",
+        "8203",
+        "8197",
+        "8165",
+        "8156",
+        "8135",
+        "8084",
+        "8059",
+        "8063",
+        "8055",
+        "8034",
+        "8014",
+        "8022",
+        "8006",
+        "7998",
+        "7977",
+        "7967",
+        "7958",
+        "7940",
+        "7933",
+        "7913",
+        "7918",
+        "7907",
+        "7878",
+        "7879",
+        "7885",
+        "7891",
+        "7887",
+        "7889",
+        "7840",
+        "7831",
+        "8396",
+        "7801",
+        "7802",
+        "7804",
+        "7805",
+        "8371",
+        "7759",
+        "7750",
+        "7740",
+        "7736",
+        "7729",
+        "7698",
+        "7684",
+        "7682",
+        "7669",
+        "7654",
+        "7647",
+        "7642",
+        "7644",
+        "7598",
+        "7581",
+        "7567",
+        "7573",
+        "7550",
+        "7551",
+        "7554",
+        "8057",
+        "7546",
+        "7547",
+        "7540",
+        "7541",
+        "7543",
+        "7544",
+        "7529",
+        "7535",
+        "7536",
+        "8194",
+        "7525",
+        "7527",
+        "8384",
+        "7516",
+        "8011",
+        "8289",
+        "7508",
+        "7502",
+        "7496",
+        "7497",
+        "7499",
+        "7486",
+        "7487",
+        "7489",
+        "7470",
+        "7462",
+        "7463",
+        "7461",
+        "8146",
+        "7447",
+        "7449",
+        "7436",
+        "7437",
+        "7438",
+        "7432",
+        "7421",
+        "7423",
+        "7424",
+        "7415",
+        "7420",
+        "8366",
+        "7404",
+        "7405",
+        "7406",
+        "7410"
+      ],
+      "leyes_copatrocinio": 21,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 18,
+          "leyes": 1,
+          "tasa": 5.6,
+          "esperadas": 1.89,
+          "indice": 74,
+          "evidencia": "media"
+        },
+        "copat": {
+          "proyectos": 111,
+          "leyes": 21,
+          "tasa": 18.9,
+          "esperadas": 18.91,
+          "indice": 110,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Justicia, crimen y seguridad": 7,
+        "Ambiente y protección animal": 3,
+        "Salud": 3,
+        "Bienestar social y seguridad social": 2,
+        "Cultura, deporte y patrimonio": 2
+      },
+      "aliados": [
+        {
+          "nombre": "Miguel Ángel Campos",
+          "partido": "Coalición Vamos",
+          "proyectos": 98
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 86
+        },
+        {
+          "nombre": "Lenin Alberto Ulate",
+          "partido": "Coalición Vamos",
+          "proyectos": 84
+        },
+        {
+          "nombre": "Janine Prado",
+          "partido": "Coalición Vamos",
+          "proyectos": 76
+        },
+        {
+          "nombre": "Roberto Zuñiga",
+          "partido": "Coalición Vamos",
+          "proyectos": 76
+        },
+        {
+          "nombre": "Luis Duke",
+          "partido": "Coalición Vamos",
+          "proyectos": 75
+        }
+      ],
+      "transversalidad": 48.3,
+      "transversalidad_esperada": 80.0,
+      "provincia_monitoreo": "Panamá",
+      "circuito_monitoreo": "8-2",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/yarelis-rodriguez",
+      "planilla_texto": "B/. 17,000",
+      "planilla_valor": 17000.0,
+      "asistencia_pleno": 5.0,
+      "asistencia_comisiones": 5.0,
+      "viajes_ponderacion": null,
+      "declaracion_intereses": 5.0,
+      "declaracion_patrimonio": 5.0,
+      "calificacion": null,
+      "comisiones": [
+        "Asuntos Municipales",
+        "Población, Ambiente y Desarrollo"
       ],
       "comisiones_cantidad": 2
     },
@@ -6255,348 +6597,6 @@
       "comisiones": [
         "Población, Ambiente y Desarrollo",
         "Presupuesto"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
-      "nombre": "Yarelis Rodríguez",
-      "partido": "Coalición Vamos",
-      "circuito": "8-2",
-      "provincia": "Panamá",
-      "suplente": "José Andrés González",
-      "foto": "https://espaciocivico.org/api/drive-image/1CDpks0hALy6EBT17Y2afzUvqAWkP92cC",
-      "perfil": "https://espaciocivico.org/diputados/yarelis-rodriguez",
-      "slug": "yarelis-rodriguez",
-      "proyectos": 17,
-      "leyes": 1,
-      "co_patrocinios": 112,
-      "proyectos_suplente": 0,
-      "etapas": {
-        "Preliminar": 4,
-        "Enviado a subcomisión para analisis": 1,
-        "Primer Debate": 3,
-        "Segundo Debate": 3,
-        "Ley": 1,
-        "Archivado": 2,
-        "Negado": 1,
-        "Objetado por Ejecutivo": 2
-      },
-      "leyes_detalle": [
-        {
-          "ficha": "7958",
-          "titulo": "QUE ESTABLECE UN MARCO LEGAL PARA LA PREVENCION, DIAGNOSTICO Y CONTROL DE LAS ENFERMEDADES NO TRANSMISIBLES",
-          "fecha": "23-07-2025"
-        }
-      ],
-      "proyectos_detalle": [
-        {
-          "ficha": "8552",
-          "titulo": "QUE MODIFICA EL ARTICULO 381 DEL CODIGO PENAL DE LA REPUBLICA DE PANAMA",
-          "fecha": "17-08-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8529",
-          "titulo": "QUE MODIFICA UN ARTICULO DEL CODIGO PENAL EN MATERIA DE QUEBRANTAMIENTO DE MEDIDAS DE PROTECCION Y DE SANCIONES",
-          "fecha": "06-08-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8524",
-          "titulo": "QUE MODIFICA EL ARTICULO 354 DEL CODIGO PENAL DE LA REPUBLICA DE PANAMA",
-          "fecha": "05-08-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8513",
-          "titulo": "QUE ESTABLECE MEDIDAS ESPECIALES PARA LA REMEDIACION, RESTAURACION ECOLOGICA, RECUPERACION AMBIENTAL Y MANEJO SOSTENIBLE DEL LAGO DE LOS ANDES, EN EL DISTRITO DE SAN MIGUELITO Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "03-08-2026",
-          "etapa": "Enviado a subcomisión para analisis"
-        },
-        {
-          "ficha": "8458",
-          "titulo": "QUE FORTALECE LOS PROGRAMAS DE PREVENCION DE LA VIOLENCIA, LA DELINCUENCIA Y LAS CONDUCTAS ANTISOCIALES DESARROLLADOS POR EL MINISTERIO DE SEGURIDAD PUBLICA Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "16-07-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8356",
-          "titulo": "QUE MODIFICA LA LEY 44 DE 2002 Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "27-03-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8055",
-          "titulo": "QUE ESTABLECE MEDIDAS ESPECIALES PARA LA REMEDIACION, RESTAURACION ECOLOGICA Y MANEJO SOSTENIBLE DE LA CUENCA HIDROGRAFICA DEL RIO LA VILLA Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "26-08-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "7958",
-          "titulo": "QUE ESTABLECE UN MARCO LEGAL PARA LA PREVENCION, DIAGNOSTICO Y CONTROL DE LAS ENFERMEDADES NO TRANSMISIBLES",
-          "fecha": "23-07-2025",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "7940",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS DEL CODIGO PENAL RELACIONADOS CON LOS DELITOS CONTRA LA IDENTIDAD Y TRAFICO DE PERSONAS MENORES DE EDAD",
-          "fecha": "17-07-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "7684",
-          "titulo": "QUE ESTABLECE Y REGULA LOS COMITES DE SALUD DE LAS COMUNIDADES Y DEROGA EL DECRETO DE GABINETE 401 DE 1970",
-          "fecha": "08-10-2024",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7540",
-          "titulo": "QUE INTEGRA LA EDUCACION SOCIOEMOCIONAL EN EL SISTEMA EDUCATIVO DE PRIMER Y SEGUNDO NIVEL, EN EL TERRITORIO NACIONAL",
-          "fecha": "14-08-2024",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "7502",
-          "titulo": "QUE DEROGA LA LEY 16 DEL 17 DE JUNIO DE 2016, SOBRE JUSTICIA COMUNITARIA DE PAZ, CREA LA JURISDICCION ESPECIAL DE JUSTICIA COMUNITARIA DE PAZ, ESTABLECE NUEVAS NORMAS PARA SU APLICACION, REFORMA ARTICULOS DE OTRAS LEYES Y DICTA DISPOSICIONES SOBRE METODOS ALTERNOS DE RESOLUCION DE CONFLICTOS",
-          "fecha": "01-08-2024",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7462",
-          "titulo": "DECLARACION DEL DIA NACIONAL DEL FUTBOLISTA EN PANAMA",
-          "fecha": "24-07-2024",
-          "etapa": "Negado"
-        },
-        {
-          "ficha": "7463",
-          "titulo": "LEY INTEGRAL DE LA INDUSTRIA DE LOS DEPORTES ELECTRONICOS (ESPORTS)",
-          "fecha": "24-07-2024",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "7461",
-          "titulo": "QUE REGULA EL USO OBLIGATORIO DE SILLAS DE RETENCION INFANTIL EN VEHICULOS PARTICULARES Y DICTA OTRAS DISPOSICIONES.",
-          "fecha": "23-07-2024",
-          "etapa": "Objetado por Ejecutivo"
-        },
-        {
-          "ficha": "7432",
-          "titulo": "LEY QUE ESTABLECE POLITICAS DE DE PREVENCION Y PROTECCION CONTRA LA VIOLENCIA SEXUAL DIGITAL Y MEDIATICA; ADICIONA DISPOSICIONES AL CODIGO PENAL Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "08-07-2024",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "7423",
-          "titulo": "QUE ESTABLECE LA PROTECCION, INCLUSION Y ABORDAJE INTEGRAL DE LAS PERSONAS CON TRASTORNO DEL ESPECTRO AUTISTA",
-          "fecha": "04-07-2024",
-          "etapa": "Objetado por Ejecutivo"
-        }
-      ],
-      "participaciones": [
-        "8642",
-        "8644",
-        "8637",
-        "8551",
-        "8552",
-        "8542",
-        "8529",
-        "8524",
-        "8513",
-        "8479",
-        "8458",
-        "8450",
-        "8451",
-        "8452",
-        "8453",
-        "8454",
-        "8388",
-        "8377",
-        "8356",
-        "8335",
-        "8307",
-        "8300",
-        "8302",
-        "8271",
-        "8254",
-        "8227",
-        "8216",
-        "8203",
-        "8197",
-        "8165",
-        "8156",
-        "8135",
-        "8084",
-        "8059",
-        "8063",
-        "8055",
-        "8034",
-        "8014",
-        "8022",
-        "8006",
-        "7998",
-        "7977",
-        "7967",
-        "7958",
-        "7940",
-        "7933",
-        "7913",
-        "7918",
-        "7907",
-        "7878",
-        "7879",
-        "7885",
-        "7891",
-        "7887",
-        "7889",
-        "7840",
-        "7831",
-        "8396",
-        "7801",
-        "7802",
-        "7804",
-        "7805",
-        "8371",
-        "7759",
-        "7750",
-        "7740",
-        "7736",
-        "7729",
-        "7698",
-        "7684",
-        "7682",
-        "7669",
-        "7654",
-        "7647",
-        "7642",
-        "7644",
-        "7598",
-        "7581",
-        "7567",
-        "7573",
-        "7550",
-        "7551",
-        "7554",
-        "8057",
-        "7546",
-        "7547",
-        "7540",
-        "7541",
-        "7543",
-        "7544",
-        "7529",
-        "7535",
-        "7536",
-        "8194",
-        "7525",
-        "7527",
-        "8384",
-        "7516",
-        "8011",
-        "8289",
-        "7508",
-        "7502",
-        "7496",
-        "7497",
-        "7499",
-        "7486",
-        "7487",
-        "7489",
-        "7470",
-        "7462",
-        "7463",
-        "7461",
-        "8146",
-        "7447",
-        "7449",
-        "7436",
-        "7437",
-        "7438",
-        "7432",
-        "7421",
-        "7423",
-        "7424",
-        "7415",
-        "7420",
-        "8366",
-        "7404",
-        "7405",
-        "7406",
-        "7410"
-      ],
-      "leyes_copatrocinio": 21,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 17,
-          "leyes": 1,
-          "tasa": 5.9,
-          "esperadas": 1.79,
-          "indice": 76,
-          "evidencia": "media"
-        },
-        "copat": {
-          "proyectos": 112,
-          "leyes": 21,
-          "tasa": 18.8,
-          "esperadas": 18.99,
-          "indice": 110,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Justicia, crimen y seguridad": 7,
-        "Ambiente y protección animal": 3,
-        "Salud": 3,
-        "Cultura, deporte y patrimonio": 2,
-        "Derechos civiles e igualdad": 2
-      },
-      "aliados": [
-        {
-          "nombre": "Miguel Ángel Campos",
-          "partido": "Coalición Vamos",
-          "proyectos": 98
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 86
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 84
-        },
-        {
-          "nombre": "Janine Prado",
-          "partido": "Coalición Vamos",
-          "proyectos": 76
-        },
-        {
-          "nombre": "Roberto Zuñiga",
-          "partido": "Coalición Vamos",
-          "proyectos": 76
-        },
-        {
-          "nombre": "Luis Duke",
-          "partido": "Coalición Vamos",
-          "proyectos": 75
-        }
-      ],
-      "transversalidad": 48.3,
-      "transversalidad_esperada": 80.0,
-      "provincia_monitoreo": "Panamá",
-      "circuito_monitoreo": "8-2",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/yarelis-rodriguez",
-      "planilla_texto": "B/. 17,000",
-      "planilla_valor": 17000.0,
-      "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 5.0,
-      "viajes_ponderacion": null,
-      "declaracion_intereses": 5.0,
-      "declaracion_patrimonio": 5.0,
-      "calificacion": null,
-      "comisiones": [
-        "Asuntos Municipales",
-        "Población, Ambiente y Desarrollo"
       ],
       "comisiones_cantidad": 2
     },
@@ -8738,7 +8738,7 @@
       "circuito": "13-4",
       "provincia": "Panamá Oeste",
       "suplente": "Abdiel Núñez",
-      "foto": "https://espaciocivico.org/api/drive-image/1CuWKrXk9dFZTB67s4FPOyzaFZHkyhZr_",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/yuzaida-marin",
       "slug": "yuzaida-marin",
       "proyectos": 14,
@@ -8980,18 +8980,18 @@
       "foto": "https://espaciocivico.org/api/drive-image/1OJ0lDLxr_BjudXegLPngp0DdVsaL9RlX",
       "perfil": "https://espaciocivico.org/diputados/augusto-palacios",
       "slug": "augusto-palacios",
-      "proyectos": 13,
+      "proyectos": 12,
       "leyes": 2,
-      "co_patrocinios": 82,
+      "co_patrocinios": 83,
       "proyectos_suplente": 0,
       "etapas": {
         "Preliminar": 2,
-        "Segundo Debate": 5,
+        "Segundo Debate": 4,
         "Ley": 2,
         "Tercer Debate": 1,
         "Primer Debate": 1,
-        "Tercer Debate(Objetado)": 1,
-        "Negado": 1
+        "Negado": 1,
+        "Retirado por proponente": 1
       },
       "leyes_detalle": [
         {
@@ -9055,12 +9055,6 @@
           "etapa": "Segundo Debate"
         },
         {
-          "ficha": "8569",
-          "titulo": "QUE ESTABLECE EL PROCESO SUCESORIO SIMPLIFICADO ANTE NOTARIO",
-          "fecha": "20-01-2025",
-          "etapa": "Tercer Debate(Objetado)"
-        },
-        {
           "ficha": "7729",
           "titulo": "QUE MODIFICA LA LEY 45 DE 2007, QUE DICTA NORMAS SOBRE PROTECCIÓN AL CONSUMIDOR Y DEFENSA DE LA COMPETENCIA",
           "fecha": "06-01-2025",
@@ -9079,10 +9073,10 @@
           "etapa": "Negado"
         },
         {
-          "ficha": "7405",
-          "titulo": "QUE TRANSPARENTA LAS GESTIONES DE LOS SERVIDORES PUBLICOS DE ALTA JERARQUIA",
+          "ficha": "7410",
+          "titulo": "QUE CREA LA FIGURA DEL AUDITORIA DE CUMPLIMIENTO NORMATIVO ESTATAL PARA LAS ENTIDADES PUBLICAS COMO GARANTE DE LA TRANSPARENCIA INSTITUCIONAL",
           "fecha": "02-07-2024",
-          "etapa": "Segundo Debate"
+          "etapa": "Retirado por proponente"
         }
       ],
       "participaciones": [
@@ -9185,25 +9179,25 @@
       "leyes_copatrocinio": 13,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 13,
+          "proyectos": 12,
           "leyes": 2,
-          "tasa": 15.4,
-          "esperadas": 1.31,
-          "indice": 125,
+          "tasa": 16.7,
+          "esperadas": 1.11,
+          "indice": 134,
           "evidencia": "media"
         },
         "copat": {
-          "proyectos": 82,
+          "proyectos": 83,
           "leyes": 13,
-          "tasa": 15.9,
-          "esperadas": 13.19,
-          "indice": 99,
+          "tasa": 15.7,
+          "esperadas": 13.41,
+          "indice": 97,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
         "Gobierno y administración pública": 4,
-        "Justicia, crimen y seguridad": 4,
+        "Justicia, crimen y seguridad": 3,
         "Comercio, banca y consumo": 2,
         "Cultura, deporte y patrimonio": 2,
         "Agro y pesca": 1
@@ -9719,6 +9713,639 @@
       "comisiones_cantidad": 2
     },
     {
+      "nombre": "Roberto Zuñiga",
+      "partido": "Coalición Vamos",
+      "circuito": "8-4",
+      "provincia": "Panamá",
+      "suplente": "Herminia Thompson",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "perfil": "https://espaciocivico.org/diputados/roberto-zuniga",
+      "slug": "roberto-zuniga",
+      "proyectos": 12,
+      "leyes": 2,
+      "co_patrocinios": 132,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Preliminar": 2,
+        "Negado": 1,
+        "Primer Debate": 1,
+        "Segundo Debate": 3,
+        "Archivado": 2,
+        "Ley": 2,
+        "Tercer Debate(Objetado)": 1
+      },
+      "leyes_detalle": [
+        {
+          "ficha": "8030",
+          "titulo": "QUE CREA EL PROGRAMA NACIONAL DE DESARROLLO TURÍSTICO Y PATRIMONIAL PARAÍSOS DEL ISTMO EN LA REPÚBLICA DE PANAMÁ",
+          "fecha": "19-08-2025"
+        },
+        {
+          "ficha": "8194",
+          "titulo": "QUE ADICIONA UN CAPITULO A LA LEY 16 DE 1995, QUE REORGANIZA EL INSTITUTO NACIONAL DE DEPORTES, Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "13-08-2024"
+        }
+      ],
+      "proyectos_detalle": [
+        {
+          "ficha": "8493",
+          "titulo": "QUE PROHIBE PRIVILEGIOS INJUSTIFICADOS A LAS AUTORIDADES DEL ESTADO",
+          "fecha": "29-07-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8444",
+          "titulo": "QUE ELEVA A DELITO LA VENTA CLANDESTINA DE LOTERIA EN EL TERRITORIO NACIONAL Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "13-07-2026",
+          "etapa": "Negado"
+        },
+        {
+          "ficha": "8414",
+          "titulo": "QUE ESTABLECE LA IMPRESCRIPTIBILIDAD DE LOS DELITOS CONTRA LA ADMINISTRACION PUBLICA, INCREMENTA SUS PENAS Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "02-07-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8307",
+          "titulo": "QUE ESTABLECE MEDIDA INTEGRALES PARA LA ERRADICACION, PREVENCION, DETECCION TEMPRANA, ATENCION Y CONTROL DEL CANCER DE CUELLO UTERINO EN LA REPUBLICA DE PANAMA",
+          "fecha": "03-03-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8293",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 35 DE 30 DE MAYO DE 2018, QUE REGULA LOS SERVICIOS DE SANGRE Y TRANSFUSIONES SANGUINEAS",
+          "fecha": "23-02-2026",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8259",
+          "titulo": "QUE REGULA LA TRAMITACION DIGITAL DE PERMISOS PARA EL ESPECTACULO PUBLICO O ACTIVIDAD DE DIVERSION TEMPORAL Y DICTA OTRAS DISPOSICIONES.",
+          "fecha": "26-01-2026",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8242",
+          "titulo": "QUE ADICIONA UN ARTICULO AL CODIGO PENAL EN MATERIA DE ENRIQUECIMIENTO INJUSTIFICADO",
+          "fecha": "13-01-2026",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "8189",
+          "titulo": "QUE MODIFICA LA LEY 1 DE 1994 Y LA LEY 44 DE 2002 Y DICTA OTRAS DISPOSICIONES.",
+          "fecha": "27-10-2025",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "8030",
+          "titulo": "QUE CREA EL PROGRAMA NACIONAL DE DESARROLLO TURÍSTICO Y PATRIMONIAL PARAÍSOS DEL ISTMO EN LA REPÚBLICA DE PANAMÁ",
+          "fecha": "19-08-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "8569",
+          "titulo": "QUE ESTABLECE EL PROCESO SUCESORIO SIMPLIFICADO ANTE NOTARIO",
+          "fecha": "20-01-2025",
+          "etapa": "Tercer Debate(Objetado)"
+        },
+        {
+          "ficha": "7647",
+          "titulo": "QUE DESPOLITIZA LAS FEDERACIONES DEPORTIVAS",
+          "fecha": "23-09-2024",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8194",
+          "titulo": "QUE ADICIONA UN CAPITULO A LA LEY 16 DE 1995, QUE REORGANIZA EL INSTITUTO NACIONAL DE DEPORTES, Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "13-08-2024",
+          "etapa": "Ley"
+        }
+      ],
+      "participaciones": [
+        "8642",
+        "8643",
+        "8644",
+        "8637",
+        "8604",
+        "8568",
+        "8559",
+        "8551",
+        "8493",
+        "8497",
+        "8479",
+        "8464",
+        "8451",
+        "8452",
+        "8453",
+        "8448",
+        "8444",
+        "8414",
+        "8377",
+        "8356",
+        "8307",
+        "8300",
+        "8293",
+        "8280",
+        "8271",
+        "8259",
+        "8227",
+        "8242",
+        "8230",
+        "8216",
+        "8197",
+        "8189",
+        "8182",
+        "8165",
+        "8167",
+        "8168",
+        "8156",
+        "8110",
+        "8080",
+        "8084",
+        "8059",
+        "8063",
+        "8055",
+        "8058",
+        "8037",
+        "8034",
+        "8030",
+        "8014",
+        "8020",
+        "8022",
+        "8024",
+        "8008",
+        "7983",
+        "7976",
+        "7933",
+        "7923",
+        "7924",
+        "7925",
+        "7926",
+        "7913",
+        "7910",
+        "7885",
+        "7891",
+        "7887",
+        "7889",
+        "7840",
+        "7831",
+        "7826",
+        "7824",
+        "8396",
+        "7801",
+        "7805",
+        "7808",
+        "7786",
+        "7787",
+        "7779",
+        "8371",
+        "7757",
+        "7759",
+        "7756",
+        "7754",
+        "8569",
+        "7740",
+        "7738",
+        "7735",
+        "7729",
+        "7731",
+        "7717",
+        "7714",
+        "7704",
+        "7705",
+        "7698",
+        "7674",
+        "8250",
+        "7652",
+        "7653",
+        "7654",
+        "7647",
+        "7641",
+        "7642",
+        "7644",
+        "7645",
+        "7607",
+        "7581",
+        "7573",
+        "7563",
+        "7551",
+        "7554",
+        "7539",
+        "7543",
+        "7544",
+        "7529",
+        "7532",
+        "7535",
+        "7536",
+        "8194",
+        "7525",
+        "8384",
+        "7516",
+        "8011",
+        "7508",
+        "7502",
+        "7497",
+        "7486",
+        "7487",
+        "8397",
+        "7471",
+        "7450",
+        "7453",
+        "8146",
+        "7445",
+        "7449",
+        "7436",
+        "7437",
+        "7438",
+        "8252",
+        "7421",
+        "7423",
+        "7424",
+        "7415",
+        "7404",
+        "7405",
+        "7410",
+        "7776"
+      ],
+      "leyes_copatrocinio": 23,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 12,
+          "leyes": 2,
+          "tasa": 16.7,
+          "esperadas": 0.99,
+          "indice": 140,
+          "evidencia": "baja"
+        },
+        "copat": {
+          "proyectos": 132,
+          "leyes": 23,
+          "tasa": 17.4,
+          "esperadas": 22.01,
+          "indice": 104,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Justicia, crimen y seguridad": 4,
+        "Cultura, deporte y patrimonio": 3,
+        "Gobierno y administración pública": 3,
+        "Salud": 2,
+        "Ambiente y protección animal": 1
+      },
+      "aliados": [
+        {
+          "nombre": "Miguel Ángel Campos",
+          "partido": "Coalición Vamos",
+          "proyectos": 116
+        },
+        {
+          "nombre": "Lenin Alberto Ulate",
+          "partido": "Coalición Vamos",
+          "proyectos": 108
+        },
+        {
+          "nombre": "Janine Prado",
+          "partido": "Coalición Vamos",
+          "proyectos": 96
+        },
+        {
+          "nombre": "Luis Duke",
+          "partido": "Coalición Vamos",
+          "proyectos": 89
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 86
+        },
+        {
+          "nombre": "Jorge González",
+          "partido": "Coalición Vamos",
+          "proyectos": 86
+        }
+      ],
+      "transversalidad": 48.5,
+      "transversalidad_esperada": 80.0,
+      "provincia_monitoreo": "Panamá",
+      "circuito_monitoreo": "8-4",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/roberto-zuniga",
+      "planilla_texto": "B/. 13,700",
+      "planilla_valor": 13700.0,
+      "asistencia_pleno": 5.0,
+      "asistencia_comisiones": 5.0,
+      "viajes_ponderacion": 5.0,
+      "declaracion_intereses": 5.0,
+      "declaracion_patrimonio": 5.0,
+      "calificacion": 5.0,
+      "comisiones": [
+        "Relaciones Exteriores",
+        "Trabajo, Salud y Desarrollo Social"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
+      "nombre": "Yamireliz Chong",
+      "partido": "Coalición Vamos",
+      "circuito": "3-1",
+      "provincia": "Colón",
+      "suplente": "Moises Abdul Wilson",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "perfil": "https://espaciocivico.org/diputados/yamireliz-chong",
+      "slug": "yamireliz-chong",
+      "proyectos": 12,
+      "leyes": 0,
+      "co_patrocinios": 115,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Primer Debate": 4,
+        "Preliminar": 2,
+        "Segundo Debate": 3,
+        "Objetado por Ejecutivo": 1,
+        "Enviado a subcomisión para analisis": 1,
+        "Archivado": 1
+      },
+      "leyes_detalle": [],
+      "proyectos_detalle": [
+        {
+          "ficha": "8607",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL TEXTO UNICO DE LA LEY 6 DE 3 DE FEBRERO DE 1997, QUE DICTA EL MARCO REGULATORIO E INSTITUCIONAL PARA LA PRESTACION DEL SERVICIO PUBLICO DEELECTRICIDAD",
+          "fecha": "10-09-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8584",
+          "titulo": "QUE MODIFICA LA LEY 285 DE 2022, SE CREAN MEDIDAS PARA LA PREVENCION DE LA CAPTACION CRIMINAL JUVENIL, SE REFORMA EL CODIGO PENAL Y SE DICTAN OTRAS DISPOSICIONES",
+          "fecha": "02-09-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8462",
+          "titulo": "QUE PROTEGE LA INTIMIDAD DE LAS VICTIMAS FRENTE A LA CAPTACION Y DIFUSION NO AUTORIZADA DE IMAGENES SENSIBLES, ADICIONA ARTICULOS AL CODIGO PENAL.",
+          "fecha": "21-07-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8465",
+          "titulo": "QUE ESTABLECE UN PROCEDIMIENTO EXCEPCIONAL PARA EL TRASPASO DE lOS SISTEMAS O PLANTAS DE TRATAMIENTO DE LAS AGUAS RESIDUALES Y MODIFICA LA LEY 77 DE 28 DE DICIEMBRE DE 2001",
+          "fecha": "21-07-2026",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8350",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS SOBRE PROCEDIMIENTO EXCEPCIONAL DE CONTRATACION DEL TEXTO UNICO DE LA LEY 22 DE 27 DE JUNIO DE 2006, ORDENADO POR LA LEY 153 DE 2020 Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "26-03-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8292",
+          "titulo": "QUE REGULA LA PROMOCION E IMPLEMENTACION DEL HIDROGENO VERDE COMO COMBUSTIBLE EN LA REPUBLICA DE PANAMA",
+          "fecha": "12-02-2026",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "8050",
+          "titulo": "QUE ADICIONA ARTICULOS A LA LEY 45 DE 2007, QUE DICTA NORMAS SOBRE PROTECCION AL CONSUMIDOR Y DEFENSA DE LA COMPETENCIA Y OTRA DISPOSICION",
+          "fecha": "25-08-2025",
+          "etapa": "Segundo Debate"
+        },
+        {
+          "ficha": "7968",
+          "titulo": "QUE REGULA LAS ACTIVIDADES DE COBRANZA REALIZADAS POR LAS AGENCIAS DE COBRO Y ESTABLECE DISPOSICIONES PARA LA PROTECCION DEL DERECHO A LA INTIMIDAD DE LOS CONSUMIDORES",
+          "fecha": "28-07-2025",
+          "etapa": "Objetado por Ejecutivo"
+        },
+        {
+          "ficha": "7838",
+          "titulo": "QUE CREA INCENTIVOS ECONOMICOS PARA FACILITAR LA ADQUISICION DE VIVIENDAS USADAS O DE SEGUNDA MANO Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "03-04-2025",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7786",
+          "titulo": "QUE MODIFICA LA LEY 6 DE 1 DE FEBRERO DE 2006, QUE REGLAMENTA EL ORDENAMIENTO TERRITORIAL PARA EL DESARROLLO URBANO Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "10-02-2025",
+          "etapa": "Enviado a subcomisión para analisis"
+        },
+        {
+          "ficha": "7497",
+          "titulo": "QUE INTEGRA A JOVENES PROFESIONALES EN EL MERCADO LABORAL",
+          "fecha": "31-07-2024",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7420",
+          "titulo": "QUE MODIFICA LOS ARTICULOS 1550 Y 1555 DEL CODIGO JUDICIAL",
+          "fecha": "03-07-2024",
+          "etapa": "Archivado"
+        }
+      ],
+      "participaciones": [
+        "8644",
+        "8607",
+        "8584",
+        "8551",
+        "8539",
+        "8540",
+        "8542",
+        "8462",
+        "8464",
+        "8465",
+        "8444",
+        "8428",
+        "8437",
+        "8417",
+        "8421",
+        "8422",
+        "8373",
+        "8377",
+        "8350",
+        "8351",
+        "8334",
+        "8335",
+        "8337",
+        "8300",
+        "8301",
+        "8292",
+        "8282",
+        "8284",
+        "8280",
+        "8271",
+        "8227",
+        "8242",
+        "8220",
+        "8214",
+        "8186",
+        "8180",
+        "8167",
+        "8168",
+        "8156",
+        "8108",
+        "8110",
+        "8084",
+        "8075",
+        "8062",
+        "8063",
+        "8058",
+        "8041",
+        "8050",
+        "8030",
+        "8022",
+        "8008",
+        "8006",
+        "7998",
+        "7992",
+        "7977",
+        "7968",
+        "7933",
+        "7912",
+        "7913",
+        "7910",
+        "7891",
+        "7887",
+        "7889",
+        "7838",
+        "7837",
+        "7831",
+        "7826",
+        "7823",
+        "7824",
+        "8396",
+        "7786",
+        "7787",
+        "7779",
+        "7757",
+        "7759",
+        "7756",
+        "7748",
+        "7750",
+        "7751",
+        "7736",
+        "7735",
+        "7729",
+        "7714",
+        "7698",
+        "7669",
+        "7650",
+        "7653",
+        "7654",
+        "7647",
+        "7641",
+        "7642",
+        "7573",
+        "7551",
+        "7554",
+        "7546",
+        "7547",
+        "7538",
+        "7543",
+        "7544",
+        "7529",
+        "7531",
+        "7536",
+        "8194",
+        "7525",
+        "7516",
+        "8011",
+        "7508",
+        "7496",
+        "7497",
+        "7499",
+        "7486",
+        "7487",
+        "7489",
+        "8397",
+        "7471",
+        "8146",
+        "7449",
+        "7436",
+        "7438",
+        "8252",
+        "7423",
+        "7424",
+        "7415",
+        "7420",
+        "7404",
+        "7406",
+        "7410"
+      ],
+      "leyes_copatrocinio": 17,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 12,
+          "leyes": 0,
+          "tasa": 0.0,
+          "esperadas": 1.08,
+          "indice": 58,
+          "evidencia": "media"
+        },
+        "copat": {
+          "proyectos": 115,
+          "leyes": 17,
+          "tasa": 14.8,
+          "esperadas": 17.64,
+          "indice": 97,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Justicia, crimen y seguridad": 3,
+        "Comercio, banca y consumo": 2,
+        "Derechos civiles e igualdad": 2,
+        "Energía y minería": 2,
+        "Vivienda y desarrollo urbano": 2
+      },
+      "aliados": [
+        {
+          "nombre": "Miguel Ángel Campos",
+          "partido": "Coalición Vamos",
+          "proyectos": 107
+        },
+        {
+          "nombre": "Janine Prado",
+          "partido": "Coalición Vamos",
+          "proyectos": 98
+        },
+        {
+          "nombre": "Alexandra Brenes",
+          "partido": "Coalición Vamos",
+          "proyectos": 87
+        },
+        {
+          "nombre": "Lenin Alberto Ulate",
+          "partido": "Coalición Vamos",
+          "proyectos": 87
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 84
+        },
+        {
+          "nombre": "Luis Duke",
+          "partido": "Coalición Vamos",
+          "proyectos": 81
+        }
+      ],
+      "transversalidad": 45.0,
+      "transversalidad_esperada": 80.0,
+      "provincia_monitoreo": "Colón",
+      "circuito_monitoreo": "3-1",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/yamireliz-chong",
+      "planilla_texto": "B/. 9,100",
+      "planilla_valor": 9100.0,
+      "asistencia_pleno": 5.0,
+      "asistencia_comisiones": 5.0,
+      "viajes_ponderacion": 1.0,
+      "declaracion_intereses": 5.0,
+      "declaracion_patrimonio": 5.0,
+      "calificacion": 4.8,
+      "comisiones": [
+        "Comercio y Asuntos Económicos",
+        "Presupuesto"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
       "nombre": "Miguel Ángel Campos",
       "partido": "Coalición Vamos",
       "circuito": "9-1",
@@ -9727,15 +10354,14 @@
       "foto": "https://espaciocivico.org/api/drive-image/1hcMWMaf8IEKqoOgsfK81PBJDFKmT3BZl",
       "perfil": "https://espaciocivico.org/diputados/miguel-angel-campos",
       "slug": "miguel-angel-campos",
-      "proyectos": 11,
+      "proyectos": 10,
       "leyes": 2,
-      "co_patrocinios": 204,
+      "co_patrocinios": 205,
       "proyectos_suplente": 0,
       "etapas": {
         "Segundo Debate": 4,
         "Primer Debate": 2,
         "Enviado a subcomisión para analisis": 1,
-        "Negado": 1,
         "Ley": 2,
         "Archivado": 1
       },
@@ -9793,12 +10419,6 @@
           "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL TEXTO UNICO DEL CODIGO PENAL Y SE ESTABLECEN MEDIDAS CONTRA EL DELITO DE CAPTACION ILICITA DE RECURSOS FINANCIEROS DEL PUBLICO Y DICTA OTRAS DISPOSICIONES",
           "fecha": "25-03-2025",
           "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7547",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL TEXTO UNICO DE LA LEY 22 DE 27 DE JUNIO DE 2006",
-          "fecha": "19-08-2024",
-          "etapa": "Negado"
         },
         {
           "ficha": "7544",
@@ -10039,28 +10659,28 @@
       "leyes_copatrocinio": 26,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 11,
+          "proyectos": 10,
           "leyes": 2,
-          "tasa": 18.2,
-          "esperadas": 1.41,
-          "indice": 120,
+          "tasa": 20.0,
+          "esperadas": 1.24,
+          "indice": 128,
           "evidencia": "media"
         },
         "copat": {
-          "proyectos": 204,
+          "proyectos": 205,
           "leyes": 26,
           "tasa": 12.7,
-          "esperadas": 28.79,
-          "indice": 91,
+          "esperadas": 29.05,
+          "indice": 90,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
         "Cultura, deporte y patrimonio": 4,
         "Comercio, banca y consumo": 3,
-        "Gobierno y administración pública": 2,
         "Ambiente y protección animal": 1,
-        "Ciencia, tecnología y comunicaciones": 1
+        "Ciencia, tecnología y comunicaciones": 1,
+        "Educación": 1
       },
       "aliados": [
         {
@@ -10114,168 +10734,123 @@
       "comisiones_cantidad": 2
     },
     {
-      "nombre": "Roberto Zuñiga",
-      "partido": "Coalición Vamos",
-      "circuito": "8-4",
-      "provincia": "Panamá",
-      "suplente": "Herminia Thompson",
-      "foto": "https://espaciocivico.org/api/drive-image/1ikvRFnKl6U2bMNySKm5amHNDKYppcskS",
-      "perfil": "https://espaciocivico.org/diputados/roberto-zuniga",
-      "slug": "roberto-zuniga",
-      "proyectos": 11,
+      "nombre": "Ariana Coba",
+      "partido": "Partido Panameñista",
+      "circuito": "4-3",
+      "provincia": "Chiriquí",
+      "suplente": "Alexander Moreno",
+      "foto": "https://espaciocivico.org/api/drive-image/1N1vttXu2eUdjezNaCqfFi15VqOghcB1Y",
+      "perfil": "https://espaciocivico.org/diputados/ariana-coba",
+      "slug": "ariana-coba",
+      "proyectos": 9,
       "leyes": 2,
-      "co_patrocinios": 133,
+      "co_patrocinios": 63,
       "proyectos_suplente": 0,
       "etapas": {
-        "Preliminar": 2,
-        "Negado": 1,
-        "Primer Debate": 1,
-        "Segundo Debate": 3,
-        "Archivado": 2,
-        "Ley": 2
+        "Primer Debate": 4,
+        "Enviado a subcomisión para analisis": 1,
+        "Ley": 2,
+        "Archivado": 1,
+        "Segundo Debate": 1
       },
       "leyes_detalle": [
         {
-          "ficha": "8030",
-          "titulo": "QUE CREA EL PROGRAMA NACIONAL DE DESARROLLO TURÍSTICO Y PATRIMONIAL PARAÍSOS DEL ISTMO EN LA REPÚBLICA DE PANAMÁ",
-          "fecha": "19-08-2025"
+          "ficha": "8057",
+          "titulo": "QUE MODIFICA EL CODIGO CIVIL, PARA ELIMINAR LOS TERMINOS PEYORATIVOS",
+          "fecha": "20-08-2024"
         },
         {
-          "ficha": "8194",
-          "titulo": "QUE ADICIONA UN CAPITULO A LA LEY 16 DE 1995, QUE REORGANIZA EL INSTITUTO NACIONAL DE DEPORTES, Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "13-08-2024"
+          "ficha": "7776",
+          "titulo": "QUE ADICIONA DISPOSICIONES A LAS LEYES ORGANICAS QUE REGULAN EMPRESAS ESTATALES PARA DETERMINAR LAS PRESTACIONES LABORALES DE SERVIDORES PUBLICOS CON CIERTOS CARGOS EN ESTAS EMPRESAS",
+          "fecha": "02-07-2024"
         }
       ],
       "proyectos_detalle": [
         {
-          "ficha": "8493",
-          "titulo": "QUE PROHIBE PRIVILEGIOS INJUSTIFICADOS A LAS AUTORIDADES DEL ESTADO",
-          "fecha": "29-07-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8444",
-          "titulo": "QUE ELEVA A DELITO LA VENTA CLANDESTINA DE LOTERIA EN EL TERRITORIO NACIONAL Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "13-07-2026",
-          "etapa": "Negado"
-        },
-        {
-          "ficha": "8414",
-          "titulo": "QUE ESTABLECE LA IMPRESCRIPTIBILIDAD DE LOS DELITOS CONTRA LA ADMINISTRACION PUBLICA, INCREMENTA SUS PENAS Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "02-07-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8307",
-          "titulo": "QUE ESTABLECE MEDIDA INTEGRALES PARA LA ERRADICACION, PREVENCION, DETECCION TEMPRANA, ATENCION Y CONTROL DEL CANCER DE CUELLO UTERINO EN LA REPUBLICA DE PANAMA",
-          "fecha": "03-03-2026",
+          "ficha": "8317",
+          "titulo": "LEY MARCO DE CIBERSEGURIDAD DE LA REPUBLICA DE PANAMA",
+          "fecha": "09-03-2026",
           "etapa": "Primer Debate"
         },
         {
-          "ficha": "8293",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 35 DE 30 DE MAYO DE 2018, QUE REGULA LOS SERVICIOS DE SANGRE Y TRANSFUSIONES SANGUINEAS",
-          "fecha": "23-02-2026",
-          "etapa": "Segundo Debate"
+          "ficha": "8276",
+          "titulo": "QUE MODIFICA EL CODIGO PROCESAL PENAL",
+          "fecha": "04-02-2026",
+          "etapa": "Primer Debate"
         },
         {
-          "ficha": "8259",
-          "titulo": "QUE REGULA LA TRAMITACION DIGITAL DE PERMISOS PARA EL ESPECTACULO PUBLICO O ACTIVIDAD DE DIVERSION TEMPORAL Y DICTA OTRAS DISPOSICIONES.",
-          "fecha": "26-01-2026",
-          "etapa": "Segundo Debate"
+          "ficha": "8160",
+          "titulo": "QUE MODIFICA EL CODIGO PENAL PARA ESTABLECER LA PENA DE PRISION PERPETUA",
+          "fecha": "09-10-2025",
+          "etapa": "Primer Debate"
         },
         {
-          "ficha": "8242",
-          "titulo": "QUE ADICIONA UN ARTICULO AL CODIGO PENAL EN MATERIA DE ENRIQUECIMIENTO INJUSTIFICADO",
-          "fecha": "13-01-2026",
-          "etapa": "Archivado"
+          "ficha": "8037",
+          "titulo": "QUE ADICIONA DISPOSICIONES AL CODIGO DE LA FAMILIA, RELATIVAS AL PROCEDIMIENTO SUMARIO DE LA TUTELA",
+          "fecha": "21-08-2025",
+          "etapa": "Enviado a subcomisión para analisis"
         },
         {
-          "ficha": "8189",
-          "titulo": "QUE MODIFICA LA LEY 1 DE 1994 Y LA LEY 44 DE 2002 Y DICTA OTRAS DISPOSICIONES.",
-          "fecha": "27-10-2025",
-          "etapa": "Archivado"
+          "ficha": "7595",
+          "titulo": "QUE MODIFICA ARTICULOS DEL CODIGO DE LA FAMILIA SOBRE TUTELA DE PERSONAS MENORES DE EDAD Y ADULTAS CON CAPACIDADES ESPECIALES",
+          "fecha": "03-09-2024",
+          "etapa": "Primer Debate"
         },
         {
-          "ficha": "8030",
-          "titulo": "QUE CREA EL PROGRAMA NACIONAL DE DESARROLLO TURÍSTICO Y PATRIMONIAL PARAÍSOS DEL ISTMO EN LA REPÚBLICA DE PANAMÁ",
-          "fecha": "19-08-2025",
+          "ficha": "8057",
+          "titulo": "QUE MODIFICA EL CODIGO CIVIL, PARA ELIMINAR LOS TERMINOS PEYORATIVOS",
+          "fecha": "20-08-2024",
           "etapa": "Ley"
         },
         {
-          "ficha": "7647",
-          "titulo": "QUE DESPOLITIZA LAS FEDERACIONES DEPORTIVAS",
-          "fecha": "23-09-2024",
+          "ficha": "7499",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL CODIGO PENAL SOBRE DELITOS INFORMATICOS",
+          "fecha": "31-07-2024",
+          "etapa": "Archivado"
+        },
+        {
+          "ficha": "7405",
+          "titulo": "QUE TRANSPARENTA LAS GESTIONES DE LOS SERVIDORES PUBLICOS DE ALTA JERARQUIA",
+          "fecha": "02-07-2024",
           "etapa": "Segundo Debate"
         },
         {
-          "ficha": "8194",
-          "titulo": "QUE ADICIONA UN CAPITULO A LA LEY 16 DE 1995, QUE REORGANIZA EL INSTITUTO NACIONAL DE DEPORTES, Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "13-08-2024",
+          "ficha": "7776",
+          "titulo": "QUE ADICIONA DISPOSICIONES A LAS LEYES ORGANICAS QUE REGULAN EMPRESAS ESTATALES PARA DETERMINAR LAS PRESTACIONES LABORALES DE SERVIDORES PUBLICOS CON CIERTOS CARGOS EN ESTAS EMPRESAS",
+          "fecha": "02-07-2024",
           "etapa": "Ley"
         }
       ],
       "participaciones": [
-        "8642",
-        "8643",
-        "8644",
-        "8637",
-        "8604",
-        "8568",
-        "8559",
-        "8551",
-        "8493",
-        "8497",
-        "8479",
-        "8464",
-        "8451",
-        "8452",
-        "8453",
-        "8448",
-        "8444",
-        "8414",
+        "8450",
+        "8373",
         "8377",
-        "8356",
-        "8307",
-        "8300",
-        "8293",
+        "8335",
+        "8337",
+        "8317",
         "8280",
-        "8271",
-        "8259",
-        "8227",
-        "8242",
-        "8230",
+        "8276",
         "8216",
-        "8197",
-        "8189",
-        "8182",
+        "8196",
+        "8191",
         "8165",
-        "8167",
-        "8168",
-        "8156",
-        "8110",
+        "8160",
+        "8135",
+        "8093",
         "8080",
         "8084",
-        "8059",
-        "8063",
-        "8055",
         "8058",
+        "8042",
         "8037",
         "8034",
-        "8030",
+        "8036",
         "8014",
-        "8020",
         "8022",
-        "8024",
-        "8008",
-        "7983",
-        "7976",
+        "7995",
+        "7971",
         "7933",
-        "7923",
-        "7924",
-        "7925",
-        "7926",
-        "7913",
-        "7910",
+        "7918",
+        "7879",
         "7885",
         "7891",
         "7887",
@@ -10283,451 +10858,116 @@
         "7840",
         "7831",
         "7826",
-        "7824",
-        "8396",
-        "7801",
-        "7805",
-        "7808",
-        "7786",
-        "7787",
+        "7829",
+        "7823",
+        "7783",
         "7779",
         "8371",
-        "7757",
+        "7760",
         "7759",
         "7756",
-        "7754",
-        "8569",
-        "7740",
-        "7738",
-        "7735",
-        "7729",
-        "7731",
-        "7717",
-        "7714",
-        "7704",
-        "7705",
-        "7698",
-        "7674",
-        "8250",
-        "7652",
+        "7684",
         "7653",
-        "7654",
-        "7647",
-        "7641",
+        "7657",
         "7642",
         "7644",
-        "7645",
+        "8053",
         "7607",
-        "7581",
-        "7573",
-        "7563",
-        "7551",
-        "7554",
-        "7539",
-        "7543",
+        "7595",
+        "7571",
+        "8057",
         "7544",
-        "7529",
-        "7532",
-        "7535",
         "7536",
-        "8194",
         "7525",
-        "8384",
-        "7516",
         "8011",
-        "7508",
+        "7510",
         "7502",
-        "7497",
-        "7486",
-        "7487",
-        "8397",
+        "7499",
+        "7491",
         "7471",
-        "7450",
         "7453",
         "8146",
-        "7445",
-        "7449",
         "7436",
-        "7437",
         "7438",
-        "8252",
         "7421",
         "7423",
         "7424",
-        "7415",
-        "7404",
         "7405",
-        "7410",
         "7776"
       ],
-      "leyes_copatrocinio": 23,
+      "leyes_copatrocinio": 14,
       "efectividad_ley": {
         "autor": {
-          "proyectos": 11,
+          "proyectos": 9,
           "leyes": 2,
-          "tasa": 18.2,
-          "esperadas": 0.8,
-          "indice": 152,
-          "evidencia": "baja"
+          "tasa": 22.2,
+          "esperadas": 1.2,
+          "indice": 130,
+          "evidencia": "media"
         },
         "copat": {
-          "proyectos": 133,
-          "leyes": 23,
-          "tasa": 17.3,
-          "esperadas": 22.23,
-          "indice": 103,
+          "proyectos": 63,
+          "leyes": 14,
+          "tasa": 22.2,
+          "esperadas": 10.26,
+          "indice": 132,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
-        "Cultura, deporte y patrimonio": 3,
-        "Gobierno y administración pública": 3,
-        "Justicia, crimen y seguridad": 3,
-        "Salud": 2,
-        "Ambiente y protección animal": 1
+        "Justicia, crimen y seguridad": 4,
+        "Bienestar social y seguridad social": 2,
+        "Ciencia, tecnología y comunicaciones": 2,
+        "Gobierno y administración pública": 2,
+        "Derechos civiles e igualdad": 1
       },
       "aliados": [
         {
           "nombre": "Miguel Ángel Campos",
           "partido": "Coalición Vamos",
-          "proyectos": 116
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 108
+          "proyectos": 50
         },
         {
           "nombre": "Janine Prado",
           "partido": "Coalición Vamos",
-          "proyectos": 96
+          "proyectos": 45
         },
         {
-          "nombre": "Luis Duke",
+          "nombre": "Lenin Alberto Ulate",
           "partido": "Coalición Vamos",
-          "proyectos": 89
+          "proyectos": 45
         },
         {
           "nombre": "Jorge Bloise Iglesias",
           "partido": "Coalición Vamos",
-          "proyectos": 86
+          "proyectos": 42
         },
         {
-          "nombre": "Jorge González",
+          "nombre": "Roberto Zuñiga",
           "partido": "Coalición Vamos",
-          "proyectos": 86
+          "proyectos": 42
+        },
+        {
+          "nombre": "Francisco Brea",
+          "partido": "Partido Panameñista",
+          "proyectos": 40
         }
       ],
-      "transversalidad": 48.5,
-      "transversalidad_esperada": 80.0,
-      "provincia_monitoreo": "Panamá",
-      "circuito_monitoreo": "8-4",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/roberto-zuniga",
-      "planilla_texto": "B/. 13,700",
-      "planilla_valor": 13700.0,
+      "transversalidad": 84.5,
+      "transversalidad_esperada": 90.0,
+      "provincia_monitoreo": "Chiriquí",
+      "circuito_monitoreo": "4-3",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/ariana-coba",
+      "planilla_texto": "B/. 35,263",
+      "planilla_valor": 35263.0,
       "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 5.0,
+      "asistencia_comisiones": 1.0,
       "viajes_ponderacion": 5.0,
       "declaracion_intereses": 5.0,
-      "declaracion_patrimonio": 5.0,
-      "calificacion": 5.0,
+      "declaracion_patrimonio": 1.0,
+      "calificacion": 3.2,
       "comisiones": [
-        "Relaciones Exteriores",
-        "Trabajo, Salud y Desarrollo Social"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
-      "nombre": "Yamireliz Chong",
-      "partido": "Coalición Vamos",
-      "circuito": "3-1",
-      "provincia": "Colón",
-      "suplente": "Moises Abdul Wilson",
-      "foto": "https://espaciocivico.org/api/drive-image/1clc288nbtAKzM6R_yPggugkcSqBSN_R1",
-      "perfil": "https://espaciocivico.org/diputados/yamireliz-chong",
-      "slug": "yamireliz-chong",
-      "proyectos": 11,
-      "leyes": 0,
-      "co_patrocinios": 116,
-      "proyectos_suplente": 0,
-      "etapas": {
-        "Primer Debate": 4,
-        "Preliminar": 2,
-        "Segundo Debate": 3,
-        "Objetado por Ejecutivo": 1,
-        "Enviado a subcomisión para analisis": 1
-      },
-      "leyes_detalle": [],
-      "proyectos_detalle": [
-        {
-          "ficha": "8607",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL TEXTO UNICO DE LA LEY 6 DE 3 DE FEBRERO DE 1997, QUE DICTA EL MARCO REGULATORIO E INSTITUCIONAL PARA LA PRESTACION DEL SERVICIO PUBLICO DEELECTRICIDAD",
-          "fecha": "10-09-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8584",
-          "titulo": "QUE MODIFICA LA LEY 285 DE 2022, SE CREAN MEDIDAS PARA LA PREVENCION DE LA CAPTACION CRIMINAL JUVENIL, SE REFORMA EL CODIGO PENAL Y SE DICTAN OTRAS DISPOSICIONES",
-          "fecha": "02-09-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8462",
-          "titulo": "QUE PROTEGE LA INTIMIDAD DE LAS VICTIMAS FRENTE A LA CAPTACION Y DIFUSION NO AUTORIZADA DE IMAGENES SENSIBLES, ADICIONA ARTICULOS AL CODIGO PENAL.",
-          "fecha": "21-07-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8465",
-          "titulo": "QUE ESTABLECE UN PROCEDIMIENTO EXCEPCIONAL PARA EL TRASPASO DE lOS SISTEMAS O PLANTAS DE TRATAMIENTO DE LAS AGUAS RESIDUALES Y MODIFICA LA LEY 77 DE 28 DE DICIEMBRE DE 2001",
-          "fecha": "21-07-2026",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8350",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS SOBRE PROCEDIMIENTO EXCEPCIONAL DE CONTRATACION DEL TEXTO UNICO DE LA LEY 22 DE 27 DE JUNIO DE 2006, ORDENADO POR LA LEY 153 DE 2020 Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "26-03-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8292",
-          "titulo": "QUE REGULA LA PROMOCION E IMPLEMENTACION DEL HIDROGENO VERDE COMO COMBUSTIBLE EN LA REPUBLICA DE PANAMA",
-          "fecha": "12-02-2026",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "8050",
-          "titulo": "QUE ADICIONA ARTICULOS A LA LEY 45 DE 2007, QUE DICTA NORMAS SOBRE PROTECCION AL CONSUMIDOR Y DEFENSA DE LA COMPETENCIA Y OTRA DISPOSICION",
-          "fecha": "25-08-2025",
-          "etapa": "Segundo Debate"
-        },
-        {
-          "ficha": "7968",
-          "titulo": "QUE REGULA LAS ACTIVIDADES DE COBRANZA REALIZADAS POR LAS AGENCIAS DE COBRO Y ESTABLECE DISPOSICIONES PARA LA PROTECCION DEL DERECHO A LA INTIMIDAD DE LOS CONSUMIDORES",
-          "fecha": "28-07-2025",
-          "etapa": "Objetado por Ejecutivo"
-        },
-        {
-          "ficha": "7838",
-          "titulo": "QUE CREA INCENTIVOS ECONOMICOS PARA FACILITAR LA ADQUISICION DE VIVIENDAS USADAS O DE SEGUNDA MANO Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "03-04-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7786",
-          "titulo": "QUE MODIFICA LA LEY 6 DE 1 DE FEBRERO DE 2006, QUE REGLAMENTA EL ORDENAMIENTO TERRITORIAL PARA EL DESARROLLO URBANO Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "10-02-2025",
-          "etapa": "Enviado a subcomisión para analisis"
-        },
-        {
-          "ficha": "7497",
-          "titulo": "QUE INTEGRA A JOVENES PROFESIONALES EN EL MERCADO LABORAL",
-          "fecha": "31-07-2024",
-          "etapa": "Primer Debate"
-        }
-      ],
-      "participaciones": [
-        "8644",
-        "8607",
-        "8584",
-        "8551",
-        "8539",
-        "8540",
-        "8542",
-        "8462",
-        "8464",
-        "8465",
-        "8444",
-        "8428",
-        "8437",
-        "8417",
-        "8421",
-        "8422",
-        "8373",
-        "8377",
-        "8350",
-        "8351",
-        "8334",
-        "8335",
-        "8337",
-        "8300",
-        "8301",
-        "8292",
-        "8282",
-        "8284",
-        "8280",
-        "8271",
-        "8227",
-        "8242",
-        "8220",
-        "8214",
-        "8186",
-        "8180",
-        "8167",
-        "8168",
-        "8156",
-        "8108",
-        "8110",
-        "8084",
-        "8075",
-        "8062",
-        "8063",
-        "8058",
-        "8041",
-        "8050",
-        "8030",
-        "8022",
-        "8008",
-        "8006",
-        "7998",
-        "7992",
-        "7977",
-        "7968",
-        "7933",
-        "7912",
-        "7913",
-        "7910",
-        "7891",
-        "7887",
-        "7889",
-        "7838",
-        "7837",
-        "7831",
-        "7826",
-        "7823",
-        "7824",
-        "8396",
-        "7786",
-        "7787",
-        "7779",
-        "7757",
-        "7759",
-        "7756",
-        "7748",
-        "7750",
-        "7751",
-        "7736",
-        "7735",
-        "7729",
-        "7714",
-        "7698",
-        "7669",
-        "7650",
-        "7653",
-        "7654",
-        "7647",
-        "7641",
-        "7642",
-        "7573",
-        "7551",
-        "7554",
-        "7546",
-        "7547",
-        "7538",
-        "7543",
-        "7544",
-        "7529",
-        "7531",
-        "7536",
-        "8194",
-        "7525",
-        "7516",
-        "8011",
-        "7508",
-        "7496",
-        "7497",
-        "7499",
-        "7486",
-        "7487",
-        "7489",
-        "8397",
-        "7471",
-        "8146",
-        "7449",
-        "7436",
-        "7438",
-        "8252",
-        "7423",
-        "7424",
-        "7415",
-        "7420",
-        "7404",
-        "7406",
-        "7410"
-      ],
-      "leyes_copatrocinio": 17,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 11,
-          "leyes": 0,
-          "tasa": 0.0,
-          "esperadas": 0.9,
-          "indice": 62,
-          "evidencia": "baja"
-        },
-        "copat": {
-          "proyectos": 116,
-          "leyes": 17,
-          "tasa": 14.7,
-          "esperadas": 17.89,
-          "indice": 95,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Comercio, banca y consumo": 2,
-        "Derechos civiles e igualdad": 2,
-        "Energía y minería": 2,
-        "Justicia, crimen y seguridad": 2,
-        "Vivienda y desarrollo urbano": 2
-      },
-      "aliados": [
-        {
-          "nombre": "Miguel Ángel Campos",
-          "partido": "Coalición Vamos",
-          "proyectos": 107
-        },
-        {
-          "nombre": "Janine Prado",
-          "partido": "Coalición Vamos",
-          "proyectos": 98
-        },
-        {
-          "nombre": "Alexandra Brenes",
-          "partido": "Coalición Vamos",
-          "proyectos": 87
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 87
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 84
-        },
-        {
-          "nombre": "Luis Duke",
-          "partido": "Coalición Vamos",
-          "proyectos": 81
-        }
-      ],
-      "transversalidad": 45.0,
-      "transversalidad_esperada": 80.0,
-      "provincia_monitoreo": "Colón",
-      "circuito_monitoreo": "3-1",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/yamireliz-chong",
-      "planilla_texto": "B/. 9,100",
-      "planilla_valor": 9100.0,
-      "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 5.0,
-      "viajes_ponderacion": 1.0,
-      "declaracion_intereses": 5.0,
-      "declaracion_patrimonio": 5.0,
-      "calificacion": 4.8,
-      "comisiones": [
-        "Comercio y Asuntos Económicos",
+        "Gobierno, Justicia y Asuntos Constitucionales",
         "Presupuesto"
       ],
       "comisiones_cantidad": 2
@@ -11377,238 +11617,6 @@
       "comisiones_cantidad": 2
     },
     {
-      "nombre": "Ariana Coba",
-      "partido": "Partido Panameñista",
-      "circuito": "4-3",
-      "provincia": "Chiriquí",
-      "suplente": "Alexander Moreno",
-      "foto": "https://espaciocivico.org/api/drive-image/1N1vttXu2eUdjezNaCqfFi15VqOghcB1Y",
-      "perfil": "https://espaciocivico.org/diputados/ariana-coba",
-      "slug": "ariana-coba",
-      "proyectos": 8,
-      "leyes": 2,
-      "co_patrocinios": 64,
-      "proyectos_suplente": 0,
-      "etapas": {
-        "Primer Debate": 4,
-        "Enviado a subcomisión para analisis": 1,
-        "Ley": 2,
-        "Archivado": 1
-      },
-      "leyes_detalle": [
-        {
-          "ficha": "8057",
-          "titulo": "QUE MODIFICA EL CODIGO CIVIL, PARA ELIMINAR LOS TERMINOS PEYORATIVOS",
-          "fecha": "20-08-2024"
-        },
-        {
-          "ficha": "7776",
-          "titulo": "QUE ADICIONA DISPOSICIONES A LAS LEYES ORGANICAS QUE REGULAN EMPRESAS ESTATALES PARA DETERMINAR LAS PRESTACIONES LABORALES DE SERVIDORES PUBLICOS CON CIERTOS CARGOS EN ESTAS EMPRESAS",
-          "fecha": "02-07-2024"
-        }
-      ],
-      "proyectos_detalle": [
-        {
-          "ficha": "8317",
-          "titulo": "LEY MARCO DE CIBERSEGURIDAD DE LA REPUBLICA DE PANAMA",
-          "fecha": "09-03-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8276",
-          "titulo": "QUE MODIFICA EL CODIGO PROCESAL PENAL",
-          "fecha": "04-02-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8160",
-          "titulo": "QUE MODIFICA EL CODIGO PENAL PARA ESTABLECER LA PENA DE PRISION PERPETUA",
-          "fecha": "09-10-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8037",
-          "titulo": "QUE ADICIONA DISPOSICIONES AL CODIGO DE LA FAMILIA, RELATIVAS AL PROCEDIMIENTO SUMARIO DE LA TUTELA",
-          "fecha": "21-08-2025",
-          "etapa": "Enviado a subcomisión para analisis"
-        },
-        {
-          "ficha": "7595",
-          "titulo": "QUE MODIFICA ARTICULOS DEL CODIGO DE LA FAMILIA SOBRE TUTELA DE PERSONAS MENORES DE EDAD Y ADULTAS CON CAPACIDADES ESPECIALES",
-          "fecha": "03-09-2024",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8057",
-          "titulo": "QUE MODIFICA EL CODIGO CIVIL, PARA ELIMINAR LOS TERMINOS PEYORATIVOS",
-          "fecha": "20-08-2024",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "7499",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS AL CODIGO PENAL SOBRE DELITOS INFORMATICOS",
-          "fecha": "31-07-2024",
-          "etapa": "Archivado"
-        },
-        {
-          "ficha": "7776",
-          "titulo": "QUE ADICIONA DISPOSICIONES A LAS LEYES ORGANICAS QUE REGULAN EMPRESAS ESTATALES PARA DETERMINAR LAS PRESTACIONES LABORALES DE SERVIDORES PUBLICOS CON CIERTOS CARGOS EN ESTAS EMPRESAS",
-          "fecha": "02-07-2024",
-          "etapa": "Ley"
-        }
-      ],
-      "participaciones": [
-        "8450",
-        "8373",
-        "8377",
-        "8335",
-        "8337",
-        "8317",
-        "8280",
-        "8276",
-        "8216",
-        "8196",
-        "8191",
-        "8165",
-        "8160",
-        "8135",
-        "8093",
-        "8080",
-        "8084",
-        "8058",
-        "8042",
-        "8037",
-        "8034",
-        "8036",
-        "8014",
-        "8022",
-        "7995",
-        "7971",
-        "7933",
-        "7918",
-        "7879",
-        "7885",
-        "7891",
-        "7887",
-        "7889",
-        "7840",
-        "7831",
-        "7826",
-        "7829",
-        "7823",
-        "7783",
-        "7779",
-        "8371",
-        "7760",
-        "7759",
-        "7756",
-        "7684",
-        "7653",
-        "7657",
-        "7642",
-        "7644",
-        "8053",
-        "7607",
-        "7595",
-        "7571",
-        "8057",
-        "7544",
-        "7536",
-        "7525",
-        "8011",
-        "7510",
-        "7502",
-        "7499",
-        "7491",
-        "7471",
-        "7453",
-        "8146",
-        "7436",
-        "7438",
-        "7421",
-        "7423",
-        "7424",
-        "7405",
-        "7776"
-      ],
-      "leyes_copatrocinio": 14,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 8,
-          "leyes": 2,
-          "tasa": 25.0,
-          "esperadas": 1.02,
-          "indice": 139,
-          "evidencia": "media"
-        },
-        "copat": {
-          "proyectos": 64,
-          "leyes": 14,
-          "tasa": 21.9,
-          "esperadas": 10.52,
-          "indice": 129,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Justicia, crimen y seguridad": 4,
-        "Bienestar social y seguridad social": 2,
-        "Ciencia, tecnología y comunicaciones": 2,
-        "Derechos civiles e igualdad": 1,
-        "Gobierno y administración pública": 1
-      },
-      "aliados": [
-        {
-          "nombre": "Miguel Ángel Campos",
-          "partido": "Coalición Vamos",
-          "proyectos": 50
-        },
-        {
-          "nombre": "Janine Prado",
-          "partido": "Coalición Vamos",
-          "proyectos": 45
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 45
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 42
-        },
-        {
-          "nombre": "Roberto Zuñiga",
-          "partido": "Coalición Vamos",
-          "proyectos": 42
-        },
-        {
-          "nombre": "Francisco Brea",
-          "partido": "Partido Panameñista",
-          "proyectos": 40
-        }
-      ],
-      "transversalidad": 84.5,
-      "transversalidad_esperada": 90.0,
-      "provincia_monitoreo": "Chiriquí",
-      "circuito_monitoreo": "4-3",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/ariana-coba",
-      "planilla_texto": "B/. 35,263",
-      "planilla_valor": 35263.0,
-      "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 1.0,
-      "viajes_ponderacion": 5.0,
-      "declaracion_intereses": 5.0,
-      "declaracion_patrimonio": 1.0,
-      "calificacion": 3.2,
-      "comisiones": [
-        "Gobierno, Justicia y Asuntos Constitucionales",
-        "Presupuesto"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
       "nombre": "Ariel Vallarino",
       "partido": "Realizando Metas",
       "circuito": "8-5",
@@ -11816,7 +11824,7 @@
         "Primer Debate": 2,
         "Enviado a subcomisión para analisis": 1,
         "Archivado": 1,
-        "Segundo Debate": 1,
+        "Negado": 1,
         "Ley": 1
       },
       "leyes_detalle": [
@@ -11858,16 +11866,16 @@
           "etapa": "Archivado"
         },
         {
-          "ficha": "7705",
-          "titulo": "QUE PRESERVA LAS ROMPIENTES APROPIADAS PARA LA PRACTICA DEPORTIVA",
-          "fecha": "16-10-2024",
-          "etapa": "Segundo Debate"
-        },
-        {
           "ficha": "7490",
           "titulo": "QUE MODIFICA LA LEY 6 DE 2002, QUE DICTA NORMAS PARA LA TRANSPARENCIA EN LA GESTION PUBLICA, ESTABLECE LA ACCION DE HABEAS DATA Y DICTA OTRAS DISPOSICIONES",
           "fecha": "30-07-2024",
           "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8252",
+          "titulo": "QUE ESTABLECE EL MARCO JURIDICO PARA EL DERECHO DEL ACCESO AL AGUA POTABLE, DICTA MEDIDAS PARA SU CONVERSACION E INCENTIVA SU PROTECCION Y LA DEL AMBIENTE DE ACUERDO CON LOS ESTANDARES INTERNACIONALES",
+          "fecha": "08-07-2024",
+          "etapa": "Negado"
         },
         {
           "ficha": "8366",
@@ -12864,167 +12872,6 @@
       "comisiones_cantidad": 2
     },
     {
-      "nombre": "Manuel Cohen",
-      "partido": "Cambio Democrático",
-      "circuito": "6-1",
-      "provincia": "Herrera",
-      "suplente": "Malena Del Carmen Rios",
-      "foto": "https://espaciocivico.org/api/drive-image/1JmvtLrYr4g1bf5A0PPI68FOuLwuvHq70",
-      "perfil": "https://espaciocivico.org/diputados/manuel-cohen",
-      "slug": "manuel-cohen",
-      "proyectos": 6,
-      "leyes": 0,
-      "co_patrocinios": 18,
-      "proyectos_suplente": 0,
-      "etapas": {
-        "Preliminar": 1,
-        "Enviado al Ejecutivo": 1,
-        "Primer Debate": 3,
-        "Tercer Debate": 1
-      },
-      "leyes_detalle": [],
-      "proyectos_detalle": [
-        {
-          "ficha": "8641",
-          "titulo": "POR LA CUAL SE AUTORIZA EL USO DE RECURSOS, PARA LA REHABILITACION Y RECONSTRUCCION DE LA INFRAESTRUCTURA SOCIAL AFECTADA POR EL SISMO DEL 9 DE OCTUBRE DE 2026, Y SE DICTAN OTRAS DISPOSICIONES",
-          "fecha": "20-10-2026",
-          "etapa": "Preliminar"
-        },
-        {
-          "ficha": "8637",
-          "titulo": "QUE MODIFICA DISPOSICIONES DE LA LEY 37 DE 2009, QUE DESCENTRALIZA LA ADMINISTRACION PUBLICA, PARA FACILITAR LA ATENCION DE EMERGENCIAS CATASTROFICAS Y LA RECONSTRUCCION TRAS EL TERREMOTO EN PANAMA",
-          "fecha": "13-10-2026",
-          "etapa": "Enviado al Ejecutivo"
-        },
-        {
-          "ficha": "8634",
-          "titulo": "QUE INSTITUYE EL FESTIVAL NACIONAL ARTESANAL Y FOLCLORICO DE LA ARENA DE CHITRE Y CREA SU PATRONATO",
-          "fecha": "08-10-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8169",
-          "titulo": "QUE ESTABLECE UN APOYO ECONOMICO POR PARTE DEL ESTADO A LAS ASOCIACIONES Y/O JUNTAS DE CARNAVAL O CARNAVALITOS FORMALMENTE CONSTITUIDAS",
-          "fecha": "15-10-2025",
-          "etapa": "Tercer Debate"
-        },
-        {
-          "ficha": "8036",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 24 DE 2002, QUE REGULA EL SERVICIO DE INFORMACION SOBRE HISTORIAL DE CREDITO DE LOS CONSUMIDORES O CLIENTES",
-          "fecha": "20-08-2025",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "7570",
-          "titulo": "QUE MODIFICA Y ADICIONA ARTICULO AL CODIGO PENAL",
-          "fecha": "27-08-2024",
-          "etapa": "Primer Debate"
-        }
-      ],
-      "participaciones": [
-        "8652",
-        "8641",
-        "8637",
-        "8634",
-        "8630",
-        "8377",
-        "8266",
-        "8169",
-        "8141",
-        "8135",
-        "8080",
-        "8042",
-        "8035",
-        "8036",
-        "7983",
-        "7986",
-        "7971",
-        "7854",
-        "7653",
-        "8053",
-        "7570",
-        "7471",
-        "7423",
-        "7776"
-      ],
-      "leyes_copatrocinio": 8,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 6,
-          "leyes": 0,
-          "tasa": 0.0,
-          "esperadas": 0.39,
-          "indice": 79,
-          "evidencia": "baja"
-        },
-        "copat": {
-          "proyectos": 18,
-          "leyes": 8,
-          "tasa": 44.4,
-          "esperadas": 2.25,
-          "indice": 254,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Cultura, deporte y patrimonio": 2,
-        "Seguridad nacional y emergencias": 2,
-        "Comercio, banca y consumo": 1,
-        "Gobierno y administración pública": 1,
-        "Justicia, crimen y seguridad": 1
-      },
-      "aliados": [
-        {
-          "nombre": "Ariana Coba",
-          "partido": "Partido Panameñista",
-          "proyectos": 11
-        },
-        {
-          "nombre": "Didiano Pinilla",
-          "partido": "Cambio Democrático",
-          "proyectos": 9
-        },
-        {
-          "nombre": "Jhonatan Vega",
-          "partido": "Coalición Vamos",
-          "proyectos": 9
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 9
-        },
-        {
-          "nombre": "Carlos Afú",
-          "partido": "Cambio Democrático",
-          "proyectos": 8
-        },
-        {
-          "nombre": "Janine Prado",
-          "partido": "Coalición Vamos",
-          "proyectos": 8
-        }
-      ],
-      "transversalidad": 86.3,
-      "transversalidad_esperada": 90.0,
-      "provincia_monitoreo": "Herrera",
-      "circuito_monitoreo": "6-1",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/manuel-cohen",
-      "planilla_texto": "B/. 27,100",
-      "planilla_valor": 27100.0,
-      "asistencia_pleno": 4.0,
-      "asistencia_comisiones": 3.0,
-      "viajes_ponderacion": 5.0,
-      "declaracion_intereses": 1.0,
-      "declaracion_patrimonio": 1.0,
-      "calificacion": 2.4,
-      "comisiones": [
-        "Asuntos Indígenas",
-        "Infraestructura Pública y Asuntos del Canal"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
       "nombre": "Nelson Jackson",
       "partido": "Partido Revolucionario Democrático",
       "circuito": "3-2",
@@ -13856,168 +13703,6 @@
       "comisiones_cantidad": 2
     },
     {
-      "nombre": "Carlos Afú",
-      "partido": "Cambio Democrático",
-      "circuito": "7-1",
-      "provincia": "Los Santos",
-      "suplente": "Uranis Montenegro",
-      "foto": "https://espaciocivico.org/api/drive-image/1nFZ08mVklRAT7rAYk8Rfwd6xM4dyFm39",
-      "perfil": "https://espaciocivico.org/diputados/carlos-afu",
-      "slug": "carlos-afu",
-      "proyectos": 5,
-      "leyes": 1,
-      "co_patrocinios": 20,
-      "proyectos_suplente": 1,
-      "etapas": {
-        "Primer Debate": 2,
-        "Objetado por Ejecutivo": 1,
-        "Enviado a subcomisión para analisis": 1,
-        "Ley": 1
-      },
-      "leyes_detalle": [
-        {
-          "ficha": "8371",
-          "titulo": "QUE RECONOCE EL PAGO DE LOS APORTES REALIZADOS, POR EXTENSION DE JUBILACION, A LOS EDUCADORES JUBILADOS DE LAS PROMOCIONE DE 1972 Y 1973 CERTIFICADOS POR LA CAJA DE SEGURO SOCIAL",
-          "fecha": "28-01-2025"
-        }
-      ],
-      "proyectos_detalle": [
-        {
-          "ficha": "8600",
-          "titulo": "POR LA CUAL SE RECONOCE, PROTEGE Y DECLARA LA CASA DE QUINCHA COMO PATRIMONIO CULTURAL MATERIAL DE LA NACIÓN Y SE DICTAN OTRAS DISPOSICIONES",
-          "fecha": "14-09-2026",
-          "etapa": "Primer Debate"
-        },
-        {
-          "ficha": "8298",
-          "titulo": "QUE REGULA LA IMPORTACION Y PRODUCCION DE POLIESTIRENO EXPANDIBLE Y POLIESTIRENO EXTRUIDO BIODEGRADABLE PARA ALIMENTOS Y DICTA OTRAS DISPOSICIONES",
-          "fecha": "26-02-2026",
-          "etapa": "Objetado por Ejecutivo"
-        },
-        {
-          "ficha": "8061",
-          "titulo": "QUE ESTABLECE EL PORCENTAJE MINIMO DE ASIGNACION PRESUPUESTARIA PARA EL MINISTERIO DE SALUD",
-          "fecha": "27-08-2025",
-          "etapa": "Enviado a subcomisión para analisis"
-        },
-        {
-          "ficha": "8371",
-          "titulo": "QUE RECONOCE EL PAGO DE LOS APORTES REALIZADOS, POR EXTENSION DE JUBILACION, A LOS EDUCADORES JUBILADOS DE LAS PROMOCIONE DE 1972 Y 1973 CERTIFICADOS POR LA CAJA DE SEGURO SOCIAL",
-          "fecha": "28-01-2025",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "7435",
-          "titulo": "QUE INTRODUCE A LA LEY 37 DE 2013, UN NUEVO INCENTIVO FISCAL, POR LA DONACION DE PANELES SOLARES A LOS SISTEMAS DE ACUEDUCTOS RURALES DE PANAMA, RECONOCIDOS POR EL MINISTERIO DE SALUD",
-          "fecha": "09-07-2024",
-          "etapa": "Primer Debate"
-        }
-      ],
-      "participaciones": [
-        "8600",
-        "8298",
-        "8196",
-        "8191",
-        "8169",
-        "8165",
-        "8141",
-        "8135",
-        "8104",
-        "8061",
-        "8042",
-        "8022",
-        "7983",
-        "7986",
-        "7971",
-        "7918",
-        "7877",
-        "7840",
-        "8371",
-        "7760",
-        "7756",
-        "8250",
-        "7573",
-        "7435",
-        "7423"
-      ],
-      "leyes_copatrocinio": 4,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 5,
-          "leyes": 1,
-          "tasa": 20.0,
-          "esperadas": 0.53,
-          "indice": 123,
-          "evidencia": "baja"
-        },
-        "copat": {
-          "proyectos": 20,
-          "leyes": 4,
-          "tasa": 20.0,
-          "esperadas": 2.57,
-          "indice": 135,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Macroeconomía y finanzas públicas": 2,
-        "Ambiente y protección animal": 1,
-        "Bienestar social y seguridad social": 1,
-        "Comercio, banca y consumo": 1,
-        "Cultura, deporte y patrimonio": 1
-      },
-      "aliados": [
-        {
-          "nombre": "Orlando Carrasquilla",
-          "partido": "Cambio Democrático",
-          "proyectos": 14
-        },
-        {
-          "nombre": "Ariana Coba",
-          "partido": "Partido Panameñista",
-          "proyectos": 13
-        },
-        {
-          "nombre": "Francisco Brea",
-          "partido": "Partido Panameñista",
-          "proyectos": 11
-        },
-        {
-          "nombre": "Roberto Archibold",
-          "partido": "Partido Panameñista",
-          "proyectos": 11
-        },
-        {
-          "nombre": "Medin Jiménez Pitti",
-          "partido": "Partido Panameñista",
-          "proyectos": 10
-        },
-        {
-          "nombre": "Ricardo Vigil López",
-          "partido": "Partido Panameñista",
-          "proyectos": 10
-        }
-      ],
-      "transversalidad": 85.3,
-      "transversalidad_esperada": 90.0,
-      "provincia_monitoreo": "Los Santos",
-      "circuito_monitoreo": "7-1",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/carlos-afu",
-      "planilla_texto": "B/. 28,900",
-      "planilla_valor": 28900.0,
-      "asistencia_pleno": 4.0,
-      "asistencia_comisiones": 3.0,
-      "viajes_ponderacion": 5.0,
-      "declaracion_intereses": 1.0,
-      "declaracion_patrimonio": 1.0,
-      "calificacion": 2.4,
-      "comisiones": [
-        "Trabajo, Salud y Desarrollo Social",
-        "Presupuesto"
-      ],
-      "comisiones_cantidad": 2
-    },
-    {
       "nombre": "Edwin Vergara",
       "partido": "Partido Panameñista",
       "circuito": "13-3",
@@ -14538,6 +14223,160 @@
       "comisiones_cantidad": 2
     },
     {
+      "nombre": "Manuel Cohen",
+      "partido": "Cambio Democrático",
+      "circuito": "6-1",
+      "provincia": "Herrera",
+      "suplente": "Malena Del Carmen Rios",
+      "foto": "https://espaciocivico.org/api/drive-image/1JmvtLrYr4g1bf5A0PPI68FOuLwuvHq70",
+      "perfil": "https://espaciocivico.org/diputados/manuel-cohen",
+      "slug": "manuel-cohen",
+      "proyectos": 5,
+      "leyes": 0,
+      "co_patrocinios": 19,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Preliminar": 1,
+        "Primer Debate": 3,
+        "Tercer Debate": 1
+      },
+      "leyes_detalle": [],
+      "proyectos_detalle": [
+        {
+          "ficha": "8641",
+          "titulo": "POR LA CUAL SE AUTORIZA EL USO DE RECURSOS, PARA LA REHABILITACION Y RECONSTRUCCION DE LA INFRAESTRUCTURA SOCIAL AFECTADA POR EL SISMO DEL 9 DE OCTUBRE DE 2026, Y SE DICTAN OTRAS DISPOSICIONES",
+          "fecha": "20-10-2026",
+          "etapa": "Preliminar"
+        },
+        {
+          "ficha": "8634",
+          "titulo": "QUE INSTITUYE EL FESTIVAL NACIONAL ARTESANAL Y FOLCLORICO DE LA ARENA DE CHITRE Y CREA SU PATRONATO",
+          "fecha": "08-10-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8169",
+          "titulo": "QUE ESTABLECE UN APOYO ECONOMICO POR PARTE DEL ESTADO A LAS ASOCIACIONES Y/O JUNTAS DE CARNAVAL O CARNAVALITOS FORMALMENTE CONSTITUIDAS",
+          "fecha": "15-10-2025",
+          "etapa": "Tercer Debate"
+        },
+        {
+          "ficha": "8036",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 24 DE 2002, QUE REGULA EL SERVICIO DE INFORMACION SOBRE HISTORIAL DE CREDITO DE LOS CONSUMIDORES O CLIENTES",
+          "fecha": "20-08-2025",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "7570",
+          "titulo": "QUE MODIFICA Y ADICIONA ARTICULO AL CODIGO PENAL",
+          "fecha": "27-08-2024",
+          "etapa": "Primer Debate"
+        }
+      ],
+      "participaciones": [
+        "8652",
+        "8641",
+        "8637",
+        "8634",
+        "8630",
+        "8377",
+        "8266",
+        "8169",
+        "8141",
+        "8135",
+        "8080",
+        "8042",
+        "8035",
+        "8036",
+        "7983",
+        "7986",
+        "7971",
+        "7854",
+        "7653",
+        "8053",
+        "7570",
+        "7471",
+        "7423",
+        "7776"
+      ],
+      "leyes_copatrocinio": 8,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 5,
+          "leyes": 0,
+          "tasa": 0.0,
+          "esperadas": 0.38,
+          "indice": 80,
+          "evidencia": "baja"
+        },
+        "copat": {
+          "proyectos": 19,
+          "leyes": 8,
+          "tasa": 42.1,
+          "esperadas": 2.28,
+          "indice": 252,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Cultura, deporte y patrimonio": 2,
+        "Comercio, banca y consumo": 1,
+        "Justicia, crimen y seguridad": 1,
+        "Macroeconomía y finanzas públicas": 1,
+        "Seguridad nacional y emergencias": 1
+      },
+      "aliados": [
+        {
+          "nombre": "Ariana Coba",
+          "partido": "Partido Panameñista",
+          "proyectos": 11
+        },
+        {
+          "nombre": "Didiano Pinilla",
+          "partido": "Cambio Democrático",
+          "proyectos": 9
+        },
+        {
+          "nombre": "Jhonatan Vega",
+          "partido": "Coalición Vamos",
+          "proyectos": 9
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 9
+        },
+        {
+          "nombre": "Carlos Afú",
+          "partido": "Cambio Democrático",
+          "proyectos": 8
+        },
+        {
+          "nombre": "Janine Prado",
+          "partido": "Coalición Vamos",
+          "proyectos": 8
+        }
+      ],
+      "transversalidad": 86.3,
+      "transversalidad_esperada": 90.0,
+      "provincia_monitoreo": "Herrera",
+      "circuito_monitoreo": "6-1",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/manuel-cohen",
+      "planilla_texto": "B/. 27,100",
+      "planilla_valor": 27100.0,
+      "asistencia_pleno": 4.0,
+      "asistencia_comisiones": 3.0,
+      "viajes_ponderacion": 5.0,
+      "declaracion_intereses": 1.0,
+      "declaracion_patrimonio": 1.0,
+      "calificacion": 2.4,
+      "comisiones": [
+        "Asuntos Indígenas",
+        "Infraestructura Pública y Asuntos del Canal"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
       "nombre": "Roberto Archibold",
       "partido": "Partido Panameñista",
       "circuito": "12-1",
@@ -14739,7 +14578,7 @@
       "circuito": "3-1",
       "provincia": "Colón",
       "suplente": "Lalo' Antonio",
-      "foto": "https://espaciocivico.org/api/drive-image/1l64FLwc0g2vmPoSlnMbRWcIzT0BBthgE",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/rogelio-revello",
       "slug": "rogelio-revello",
       "proyectos": 5,
@@ -14903,13 +14742,13 @@
       "circuito": "7-2",
       "provincia": "Los Santos",
       "suplente": "Luis Enrique Batista",
-      "foto": "https://espaciocivico.org/api/drive-image/1UVWdM7SQlFSbtmT1LFx6zHjJ7stYrIXR",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/ronald-de-gracia",
       "slug": "ronald-de-gracia",
       "proyectos": 5,
       "leyes": 2,
       "co_patrocinios": 37,
-      "proyectos_suplente": 1,
+      "proyectos_suplente": 2,
       "etapas": {
         "Retirado por proponente": 1,
         "Segundo Debate": 1,
@@ -14918,9 +14757,9 @@
       },
       "leyes_detalle": [
         {
-          "ficha": "8250",
-          "titulo": "QUE CREA EL PATRONATO DEL FESTIVAL NACIONAL DEL TORO GUAPO DE ANTON Y DICTA OTRA DISPOSICION",
-          "fecha": "25-09-2024"
+          "ficha": "8371",
+          "titulo": "QUE RECONOCE EL PAGO DE LOS APORTES REALIZADOS, POR EXTENSION DE JUBILACION, A LOS EDUCADORES JUBILADOS DE LAS PROMOCIONE DE 1972 Y 1973 CERTIFICADOS POR LA CAJA DE SEGURO SOCIAL",
+          "fecha": "28-01-2025"
         },
         {
           "ficha": "7441",
@@ -14942,9 +14781,9 @@
           "etapa": "Segundo Debate"
         },
         {
-          "ficha": "8250",
-          "titulo": "QUE CREA EL PATRONATO DEL FESTIVAL NACIONAL DEL TORO GUAPO DE ANTON Y DICTA OTRA DISPOSICION",
-          "fecha": "25-09-2024",
+          "ficha": "8371",
+          "titulo": "QUE RECONOCE EL PAGO DE LOS APORTES REALIZADOS, POR EXTENSION DE JUBILACION, A LOS EDUCADORES JUBILADOS DE LAS PROMOCIONE DE 1972 Y 1973 CERTIFICADOS POR LA CAJA DE SEGURO SOCIAL",
+          "fecha": "28-01-2025",
           "etapa": "Ley"
         },
         {
@@ -15010,25 +14849,25 @@
           "proyectos": 5,
           "leyes": 2,
           "tasa": 40.0,
-          "esperadas": 0.73,
-          "indice": 157,
+          "esperadas": 0.75,
+          "indice": 156,
           "evidencia": "baja"
         },
         "copat": {
           "proyectos": 37,
           "leyes": 11,
           "tasa": 29.7,
-          "esperadas": 6.07,
-          "indice": 165,
+          "esperadas": 6.1,
+          "indice": 164,
           "evidencia": "alta"
         }
       },
       "temas_autor": {
         "Salud": 2,
         "Agro y pesca": 1,
-        "Cultura, deporte y patrimonio": 1,
-        "Justicia, crimen y seguridad": 1,
-        "Trabajo y empleo": 1
+        "Bienestar social y seguridad social": 1,
+        "Educación": 1,
+        "Justicia, crimen y seguridad": 1
       },
       "aliados": [
         {
@@ -15087,7 +14926,7 @@
       "circuito": "9-2",
       "provincia": "Veraguas",
       "suplente": "Ricardo Martinelli Linares",
-      "foto": "https://espaciocivico.org/api/drive-image/1jut9OWQ0kDwtST7BWOkS0UCeU5303_Ux",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/tomas-benavides",
       "slug": "tomas-benavides",
       "proyectos": 5,
@@ -15231,6 +15070,338 @@
         "Asuntos Agropecuarios"
       ],
       "comisiones_cantidad": 1
+    },
+    {
+      "nombre": "Carlos Afú",
+      "partido": "Cambio Democrático",
+      "circuito": "7-1",
+      "provincia": "Los Santos",
+      "suplente": "Uranis Montenegro",
+      "foto": "https://espaciocivico.org/api/drive-image/1nFZ08mVklRAT7rAYk8Rfwd6xM4dyFm39",
+      "perfil": "https://espaciocivico.org/diputados/carlos-afu",
+      "slug": "carlos-afu",
+      "proyectos": 4,
+      "leyes": 0,
+      "co_patrocinios": 21,
+      "proyectos_suplente": 0,
+      "etapas": {
+        "Primer Debate": 2,
+        "Objetado por Ejecutivo": 1,
+        "Enviado a subcomisión para analisis": 1
+      },
+      "leyes_detalle": [],
+      "proyectos_detalle": [
+        {
+          "ficha": "8600",
+          "titulo": "POR LA CUAL SE RECONOCE, PROTEGE Y DECLARA LA CASA DE QUINCHA COMO PATRIMONIO CULTURAL MATERIAL DE LA NACIÓN Y SE DICTAN OTRAS DISPOSICIONES",
+          "fecha": "14-09-2026",
+          "etapa": "Primer Debate"
+        },
+        {
+          "ficha": "8298",
+          "titulo": "QUE REGULA LA IMPORTACION Y PRODUCCION DE POLIESTIRENO EXPANDIBLE Y POLIESTIRENO EXTRUIDO BIODEGRADABLE PARA ALIMENTOS Y DICTA OTRAS DISPOSICIONES",
+          "fecha": "26-02-2026",
+          "etapa": "Objetado por Ejecutivo"
+        },
+        {
+          "ficha": "8061",
+          "titulo": "QUE ESTABLECE EL PORCENTAJE MINIMO DE ASIGNACION PRESUPUESTARIA PARA EL MINISTERIO DE SALUD",
+          "fecha": "27-08-2025",
+          "etapa": "Enviado a subcomisión para analisis"
+        },
+        {
+          "ficha": "7435",
+          "titulo": "QUE INTRODUCE A LA LEY 37 DE 2013, UN NUEVO INCENTIVO FISCAL, POR LA DONACION DE PANELES SOLARES A LOS SISTEMAS DE ACUEDUCTOS RURALES DE PANAMA, RECONOCIDOS POR EL MINISTERIO DE SALUD",
+          "fecha": "09-07-2024",
+          "etapa": "Primer Debate"
+        }
+      ],
+      "participaciones": [
+        "8600",
+        "8298",
+        "8196",
+        "8191",
+        "8169",
+        "8165",
+        "8141",
+        "8135",
+        "8104",
+        "8061",
+        "8042",
+        "8022",
+        "7983",
+        "7986",
+        "7971",
+        "7918",
+        "7877",
+        "7840",
+        "8371",
+        "7760",
+        "7756",
+        "8250",
+        "7573",
+        "7435",
+        "7423"
+      ],
+      "leyes_copatrocinio": 5,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 4,
+          "leyes": 0,
+          "tasa": 0.0,
+          "esperadas": 0.34,
+          "indice": 82,
+          "evidencia": "baja"
+        },
+        "copat": {
+          "proyectos": 21,
+          "leyes": 5,
+          "tasa": 23.8,
+          "esperadas": 2.79,
+          "indice": 151,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Macroeconomía y finanzas públicas": 2,
+        "Ambiente y protección animal": 1,
+        "Comercio, banca y consumo": 1,
+        "Cultura, deporte y patrimonio": 1,
+        "Energía y minería": 1
+      },
+      "aliados": [
+        {
+          "nombre": "Orlando Carrasquilla",
+          "partido": "Cambio Democrático",
+          "proyectos": 14
+        },
+        {
+          "nombre": "Ariana Coba",
+          "partido": "Partido Panameñista",
+          "proyectos": 13
+        },
+        {
+          "nombre": "Francisco Brea",
+          "partido": "Partido Panameñista",
+          "proyectos": 11
+        },
+        {
+          "nombre": "Roberto Archibold",
+          "partido": "Partido Panameñista",
+          "proyectos": 11
+        },
+        {
+          "nombre": "Medin Jiménez Pitti",
+          "partido": "Partido Panameñista",
+          "proyectos": 10
+        },
+        {
+          "nombre": "Ricardo Vigil López",
+          "partido": "Partido Panameñista",
+          "proyectos": 10
+        }
+      ],
+      "transversalidad": 85.3,
+      "transversalidad_esperada": 90.0,
+      "provincia_monitoreo": "Los Santos",
+      "circuito_monitoreo": "7-1",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/carlos-afu",
+      "planilla_texto": "B/. 28,900",
+      "planilla_valor": 28900.0,
+      "asistencia_pleno": 4.0,
+      "asistencia_comisiones": 3.0,
+      "viajes_ponderacion": 5.0,
+      "declaracion_intereses": 1.0,
+      "declaracion_patrimonio": 1.0,
+      "calificacion": 2.4,
+      "comisiones": [
+        "Trabajo, Salud y Desarrollo Social",
+        "Presupuesto"
+      ],
+      "comisiones_cantidad": 2
+    },
+    {
+      "nombre": "Didiano Pinilla",
+      "partido": "Cambio Democrático",
+      "circuito": "9-4",
+      "provincia": "Veraguas",
+      "suplente": "Ana Maria Poveda Herrera",
+      "foto": "https://espaciocivico.org/api/drive-image/14wzAlv4EIuVds7NUTbD352PEIOGOrbuJ",
+      "perfil": "https://espaciocivico.org/diputados/didiano-pinilla",
+      "slug": "didiano-pinilla",
+      "proyectos": 4,
+      "leyes": 3,
+      "co_patrocinios": 39,
+      "proyectos_suplente": 1,
+      "etapas": {
+        "Retirado por proponente": 1,
+        "Ley": 3
+      },
+      "leyes_detalle": [
+        {
+          "ficha": "8521",
+          "titulo": "QUE PROMUEVE EL DERECHO A LA EDUCACION DE NIÑOS, NIÑAS Y ADOLECENTES HOSPITALIZADOS O EN SITUACION DE ENFERMEDAD",
+          "fecha": "26-08-2025"
+        },
+        {
+          "ficha": "8035",
+          "titulo": "QUE DECLARA DE INTERÉS NACIONAL Y ESTRATÉGICO LA PRODUCCIÓN DE LECHE EN LA REPÚBLICA DE PANAMÁ Y ESTABLECE MEDIDAS PARA SU PROTECCIÓN Y FOMENTO",
+          "fecha": "20-08-2025"
+        },
+        {
+          "ficha": "8250",
+          "titulo": "QUE CREA EL PATRONATO DEL FESTIVAL NACIONAL DEL TORO GUAPO DE ANTON Y DICTA OTRA DISPOSICION",
+          "fecha": "25-09-2024"
+        }
+      ],
+      "proyectos_detalle": [
+        {
+          "ficha": "8440",
+          "titulo": "LEY QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 77 DE 28 DE DICIEMBRE DE 2001, QUE REORGANIZA Y MODERNIZA EL INSTITUTO DE ACUEDUCTOS NACIONALES (IDAAN), Y DISTA OTRAS DISPOSICIONES PARA FORTALECER LAS GESTION SOSTENIBLE DEL RECURSO HIDRICO, GARANTIZAR LA AUTOSUFICIENCIA HIDRICA DE LOS PROYECTOS URBANISTICOS, RESIDENCIALES, COMERCIALES E INDUSTRIALES",
+          "fecha": "09-07-2026",
+          "etapa": "Retirado por proponente"
+        },
+        {
+          "ficha": "8521",
+          "titulo": "QUE PROMUEVE EL DERECHO A LA EDUCACION DE NIÑOS, NIÑAS Y ADOLECENTES HOSPITALIZADOS O EN SITUACION DE ENFERMEDAD",
+          "fecha": "26-08-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "8035",
+          "titulo": "QUE DECLARA DE INTERÉS NACIONAL Y ESTRATÉGICO LA PRODUCCIÓN DE LECHE EN LA REPÚBLICA DE PANAMÁ Y ESTABLECE MEDIDAS PARA SU PROTECCIÓN Y FOMENTO",
+          "fecha": "20-08-2025",
+          "etapa": "Ley"
+        },
+        {
+          "ficha": "8250",
+          "titulo": "QUE CREA EL PATRONATO DEL FESTIVAL NACIONAL DEL TORO GUAPO DE ANTON Y DICTA OTRA DISPOSICION",
+          "fecha": "25-09-2024",
+          "etapa": "Ley"
+        }
+      ],
+      "participaciones": [
+        "8539",
+        "8440",
+        "8377",
+        "8287",
+        "8281",
+        "8280",
+        "8271",
+        "8199",
+        "8191",
+        "8169",
+        "8160",
+        "8110",
+        "8084",
+        "8062",
+        "8521",
+        "8042",
+        "8037",
+        "8035",
+        "8036",
+        "7971",
+        "7885",
+        "7854",
+        "7843",
+        "7831",
+        "7768",
+        "8371",
+        "7756",
+        "8569",
+        "8250",
+        "7650",
+        "7653",
+        "7642",
+        "7538",
+        "7543",
+        "7531",
+        "8384",
+        "8011",
+        "7496",
+        "7497",
+        "7491",
+        "8397",
+        "7471",
+        "7424"
+      ],
+      "leyes_copatrocinio": 8,
+      "efectividad_ley": {
+        "autor": {
+          "proyectos": 4,
+          "leyes": 3,
+          "tasa": 75.0,
+          "esperadas": 0.38,
+          "indice": 240,
+          "evidencia": "baja"
+        },
+        "copat": {
+          "proyectos": 39,
+          "leyes": 8,
+          "tasa": 20.5,
+          "esperadas": 6.24,
+          "indice": 123,
+          "evidencia": "alta"
+        }
+      },
+      "temas_autor": {
+        "Agro y pesca": 1,
+        "Cultura, deporte y patrimonio": 1,
+        "Educación": 1,
+        "Salud": 1,
+        "Tierras, agua y territorio": 1
+      },
+      "aliados": [
+        {
+          "nombre": "Miguel Ángel Campos",
+          "partido": "Coalición Vamos",
+          "proyectos": 25
+        },
+        {
+          "nombre": "Lenin Alberto Ulate",
+          "partido": "Coalición Vamos",
+          "proyectos": 24
+        },
+        {
+          "nombre": "Jhonatan Vega",
+          "partido": "Coalición Vamos",
+          "proyectos": 22
+        },
+        {
+          "nombre": "Jorge Bloise Iglesias",
+          "partido": "Coalición Vamos",
+          "proyectos": 21
+        },
+        {
+          "nombre": "Roberto Zuñiga",
+          "partido": "Coalición Vamos",
+          "proyectos": 21
+        },
+        {
+          "nombre": "Yamireliz Chong",
+          "partido": "Coalición Vamos",
+          "proyectos": 21
+        }
+      ],
+      "transversalidad": 89.8,
+      "transversalidad_esperada": 90.0,
+      "provincia_monitoreo": "Veraguas",
+      "circuito_monitoreo": "9-4",
+      "perfil_monitoreo": "https://espaciocivico.org/diputados/didiano-pinilla",
+      "planilla_texto": "B/. 34,100",
+      "planilla_valor": 34100.0,
+      "asistencia_pleno": 5.0,
+      "asistencia_comisiones": 3.0,
+      "viajes_ponderacion": 1.0,
+      "declaracion_intereses": 1.0,
+      "declaracion_patrimonio": 1.0,
+      "calificacion": 2.4,
+      "comisiones": [
+        "Comunicación y Transporte",
+        "Mujer, la Niñez, la Juventud y la Familia",
+        "Infraestructura Pública y Asuntos del Canal"
+      ],
+      "comisiones_cantidad": 3
     },
     {
       "nombre": "Nixon Andrade",
@@ -15805,178 +15976,6 @@
         "Credenciales, Reglamento, Ética Parlamentaria y Asuntos Judiciales"
       ],
       "comisiones_cantidad": 4
-    },
-    {
-      "nombre": "Didiano Pinilla",
-      "partido": "Cambio Democrático",
-      "circuito": "9-4",
-      "provincia": "Veraguas",
-      "suplente": "Ana Maria Poveda Herrera",
-      "foto": "https://espaciocivico.org/api/drive-image/14wzAlv4EIuVds7NUTbD352PEIOGOrbuJ",
-      "perfil": "https://espaciocivico.org/diputados/didiano-pinilla",
-      "slug": "didiano-pinilla",
-      "proyectos": 3,
-      "leyes": 2,
-      "co_patrocinios": 40,
-      "proyectos_suplente": 1,
-      "etapas": {
-        "Retirado por proponente": 1,
-        "Ley": 2
-      },
-      "leyes_detalle": [
-        {
-          "ficha": "8521",
-          "titulo": "QUE PROMUEVE EL DERECHO A LA EDUCACION DE NIÑOS, NIÑAS Y ADOLECENTES HOSPITALIZADOS O EN SITUACION DE ENFERMEDAD",
-          "fecha": "26-08-2025"
-        },
-        {
-          "ficha": "8035",
-          "titulo": "QUE DECLARA DE INTERÉS NACIONAL Y ESTRATÉGICO LA PRODUCCIÓN DE LECHE EN LA REPÚBLICA DE PANAMÁ Y ESTABLECE MEDIDAS PARA SU PROTECCIÓN Y FOMENTO",
-          "fecha": "20-08-2025"
-        }
-      ],
-      "proyectos_detalle": [
-        {
-          "ficha": "8440",
-          "titulo": "LEY QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 77 DE 28 DE DICIEMBRE DE 2001, QUE REORGANIZA Y MODERNIZA EL INSTITUTO DE ACUEDUCTOS NACIONALES (IDAAN), Y DISTA OTRAS DISPOSICIONES PARA FORTALECER LAS GESTION SOSTENIBLE DEL RECURSO HIDRICO, GARANTIZAR LA AUTOSUFICIENCIA HIDRICA DE LOS PROYECTOS URBANISTICOS, RESIDENCIALES, COMERCIALES E INDUSTRIALES",
-          "fecha": "09-07-2026",
-          "etapa": "Retirado por proponente"
-        },
-        {
-          "ficha": "8521",
-          "titulo": "QUE PROMUEVE EL DERECHO A LA EDUCACION DE NIÑOS, NIÑAS Y ADOLECENTES HOSPITALIZADOS O EN SITUACION DE ENFERMEDAD",
-          "fecha": "26-08-2025",
-          "etapa": "Ley"
-        },
-        {
-          "ficha": "8035",
-          "titulo": "QUE DECLARA DE INTERÉS NACIONAL Y ESTRATÉGICO LA PRODUCCIÓN DE LECHE EN LA REPÚBLICA DE PANAMÁ Y ESTABLECE MEDIDAS PARA SU PROTECCIÓN Y FOMENTO",
-          "fecha": "20-08-2025",
-          "etapa": "Ley"
-        }
-      ],
-      "participaciones": [
-        "8539",
-        "8440",
-        "8377",
-        "8287",
-        "8281",
-        "8280",
-        "8271",
-        "8199",
-        "8191",
-        "8169",
-        "8160",
-        "8110",
-        "8084",
-        "8062",
-        "8521",
-        "8042",
-        "8037",
-        "8035",
-        "8036",
-        "7971",
-        "7885",
-        "7854",
-        "7843",
-        "7831",
-        "7768",
-        "8371",
-        "7756",
-        "8569",
-        "8250",
-        "7650",
-        "7653",
-        "7642",
-        "7538",
-        "7543",
-        "7531",
-        "8384",
-        "8011",
-        "7496",
-        "7497",
-        "7491",
-        "8397",
-        "7471",
-        "7424"
-      ],
-      "leyes_copatrocinio": 9,
-      "efectividad_ley": {
-        "autor": {
-          "proyectos": 3,
-          "leyes": 2,
-          "tasa": 66.7,
-          "esperadas": 0.2,
-          "indice": 206,
-          "evidencia": "baja"
-        },
-        "copat": {
-          "proyectos": 40,
-          "leyes": 9,
-          "tasa": 22.5,
-          "esperadas": 6.5,
-          "indice": 131,
-          "evidencia": "alta"
-        }
-      },
-      "temas_autor": {
-        "Agro y pesca": 1,
-        "Educación": 1,
-        "Salud": 1,
-        "Tierras, agua y territorio": 1,
-        "Vivienda y desarrollo urbano": 1
-      },
-      "aliados": [
-        {
-          "nombre": "Miguel Ángel Campos",
-          "partido": "Coalición Vamos",
-          "proyectos": 25
-        },
-        {
-          "nombre": "Lenin Alberto Ulate",
-          "partido": "Coalición Vamos",
-          "proyectos": 24
-        },
-        {
-          "nombre": "Jhonatan Vega",
-          "partido": "Coalición Vamos",
-          "proyectos": 22
-        },
-        {
-          "nombre": "Jorge Bloise Iglesias",
-          "partido": "Coalición Vamos",
-          "proyectos": 21
-        },
-        {
-          "nombre": "Roberto Zuñiga",
-          "partido": "Coalición Vamos",
-          "proyectos": 21
-        },
-        {
-          "nombre": "Yamireliz Chong",
-          "partido": "Coalición Vamos",
-          "proyectos": 21
-        }
-      ],
-      "transversalidad": 89.8,
-      "transversalidad_esperada": 90.0,
-      "provincia_monitoreo": "Veraguas",
-      "circuito_monitoreo": "9-4",
-      "perfil_monitoreo": "https://espaciocivico.org/diputados/didiano-pinilla",
-      "planilla_texto": "B/. 34,100",
-      "planilla_valor": 34100.0,
-      "asistencia_pleno": 5.0,
-      "asistencia_comisiones": 3.0,
-      "viajes_ponderacion": 1.0,
-      "declaracion_intereses": 1.0,
-      "declaracion_patrimonio": 1.0,
-      "calificacion": 2.4,
-      "comisiones": [
-        "Comunicación y Transporte",
-        "Mujer, la Niñez, la Juventud y la Familia",
-        "Infraestructura Pública y Asuntos del Canal"
-      ],
-      "comisiones_cantidad": 3
     },
     {
       "nombre": "Flor Brenes",
@@ -16757,7 +16756,7 @@
       "circuito": "8-3",
       "provincia": "Panamá",
       "suplente": "Mercedes Gálvez",
-      "foto": "https://espaciocivico.org/api/drive-image/1xCbjqWbYVyszVHiohbQ6ZyYaosrR_cTk",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/sergio-galvez",
       "slug": "sergio-galvez",
       "proyectos": 1,
@@ -16983,7 +16982,7 @@
       "circuito": "3-1",
       "provincia": "Colón",
       "suplente": "Alejandro Salazar",
-      "foto": "https://espaciocivico.org/api/drive-image/1hSYeYwas_z-dnZz4wHuEK5d2dY2b-bdW",
+      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
       "perfil": "https://espaciocivico.org/diputados/victor-castillo",
       "slug": "victor-castillo",
       "proyectos": 0,
@@ -17311,12 +17310,6 @@
       "leyes": 0
     },
     {
-      "nombre": "Enrique de Obarrio",
-      "tipo": "ciudadano",
-      "proyectos": 1,
-      "leyes": 0
-    },
-    {
       "nombre": "Giselle de la Hoz",
       "tipo": "ciudadano",
       "proyectos": 1,
@@ -17378,12 +17371,6 @@
     },
     {
       "nombre": "Katherine Hernandez",
-      "tipo": "ciudadano",
-      "proyectos": 1,
-      "leyes": 0
-    },
-    {
-      "nombre": "Lilia Zurita",
       "tipo": "ciudadano",
       "proyectos": 1,
       "leyes": 0
@@ -17485,6 +17472,12 @@
       "leyes": 0
     },
     {
+      "nombre": "Ricardo Levy",
+      "tipo": "ciudadano",
+      "proyectos": 1,
+      "leyes": 0
+    },
+    {
       "nombre": "Roberto Brown",
       "tipo": "ciudadano",
       "proyectos": 1,
@@ -17501,12 +17494,18 @@
       "tipo": "ciudadano",
       "proyectos": 1,
       "leyes": 0
+    },
+    {
+      "nombre": "Yaneline Ureña",
+      "tipo": "ciudadano",
+      "proyectos": 1,
+      "leyes": 0
     }
   ],
   "por_partido": {
     "Coalición Vamos": {
       "diputados": 15,
-      "proyectos": 263,
+      "proyectos": 265,
       "leyes": 14,
       "participaciones": 403,
       "leyes_participacion": 43
@@ -17534,7 +17533,7 @@
     },
     "Partido Panameñista": {
       "diputados": 8,
-      "proyectos": 69,
+      "proyectos": 70,
       "leyes": 11,
       "participaciones": 192,
       "leyes_participacion": 29
@@ -17548,14 +17547,14 @@
     },
     "Cambio Democrático": {
       "diputados": 8,
-      "proyectos": 36,
+      "proyectos": 35,
       "leyes": 7,
       "participaciones": 121,
       "leyes_participacion": 21
     },
     "Partido Popular": {
       "diputados": 2,
-      "proyectos": 26,
+      "proyectos": 24,
       "leyes": 2,
       "participaciones": 124,
       "leyes_participacion": 20
@@ -17585,14 +17584,14 @@
   "por_provincia": {
     "Panamá": {
       "diputados": 25,
-      "proyectos": 394,
+      "proyectos": 395,
       "leyes": 31,
       "participaciones": 575,
       "leyes_participacion": 51
     },
     "Panamá Oeste": {
       "diputados": 8,
-      "proyectos": 108,
+      "proyectos": 107,
       "leyes": 9,
       "participaciones": 317,
       "leyes_participacion": 40
@@ -17606,8 +17605,8 @@
     },
     "Veraguas": {
       "diputados": 5,
-      "proyectos": 52,
-      "leyes": 7,
+      "proyectos": 53,
+      "leyes": 8,
       "participaciones": 279,
       "leyes_participacion": 34
     },
@@ -17620,14 +17619,14 @@
     },
     "Colón": {
       "diputados": 5,
-      "proyectos": 37,
+      "proyectos": 38,
       "leyes": 2,
       "participaciones": 180,
       "leyes_participacion": 25
     },
     "Herrera": {
       "diputados": 3,
-      "proyectos": 30,
+      "proyectos": 29,
       "leyes": 3,
       "participaciones": 96,
       "leyes_participacion": 19
@@ -17639,19 +17638,19 @@
       "participaciones": 89,
       "leyes_participacion": 15
     },
-    "Los Santos": {
-      "diputados": 2,
-      "proyectos": 10,
-      "leyes": 3,
-      "participaciones": 61,
-      "leyes_participacion": 15
-    },
     "Emberá-Wounaan": {
       "diputados": 2,
       "proyectos": 9,
       "leyes": 0,
       "participaciones": 36,
       "leyes_participacion": 2
+    },
+    "Los Santos": {
+      "diputados": 2,
+      "proyectos": 9,
+      "leyes": 2,
+      "participaciones": 61,
+      "leyes_participacion": 15
     },
     "Guna Yala": {
       "diputados": 2,
@@ -17674,15 +17673,15 @@
         "Ley": 13,
         "debate": 29,
         "analisis": 18,
-        "sinAvance": 26,
-        "all": 86
+        "sinAvance": 25,
+        "all": 85
       },
       "2025": {
         "Ley": 15,
-        "debate": 67,
+        "debate": 69,
         "analisis": 18,
         "sinAvance": 37,
-        "all": 137
+        "all": 139
       },
       "2026": {
         "Ley": 3,
@@ -17693,10 +17692,10 @@
       },
       "all": {
         "Ley": 31,
-        "debate": 179,
+        "debate": 181,
         "analisis": 105,
-        "sinAvance": 79,
-        "all": 394
+        "sinAvance": 78,
+        "all": 395
       }
     },
     "Panamá Oeste": {
@@ -17709,10 +17708,10 @@
       },
       "2025": {
         "Ley": 4,
-        "debate": 19,
+        "debate": 18,
         "analisis": 1,
         "sinAvance": 6,
-        "all": 30
+        "all": 29
       },
       "2026": {
         "Ley": 0,
@@ -17723,10 +17722,10 @@
       },
       "all": {
         "Ley": 9,
-        "debate": 59,
+        "debate": 58,
         "analisis": 25,
         "sinAvance": 15,
-        "all": 108
+        "all": 107
       }
     },
     "Ngöbe Buglé": {
@@ -17764,8 +17763,8 @@
         "Ley": 0,
         "debate": 3,
         "analisis": 0,
-        "sinAvance": 0,
-        "all": 3
+        "sinAvance": 1,
+        "all": 4
       },
       "2025": {
         "Ley": 1,
@@ -17785,8 +17784,8 @@
         "Ley": 2,
         "debate": 24,
         "analisis": 9,
-        "sinAvance": 2,
-        "all": 37
+        "sinAvance": 3,
+        "all": 38
       }
     },
     "Herrera": {
@@ -17806,25 +17805,25 @@
       },
       "2026": {
         "Ley": 0,
-        "debate": 5,
+        "debate": 4,
         "analisis": 2,
         "sinAvance": 0,
-        "all": 7
+        "all": 6
       },
       "all": {
         "Ley": 3,
-        "debate": 13,
+        "debate": 12,
         "analisis": 9,
         "sinAvance": 5,
-        "all": 30
+        "all": 29
       }
     },
     "Veraguas": {
       "2024": {
-        "Ley": 4,
+        "Ley": 5,
         "debate": 3,
         "analisis": 0,
-        "sinAvance": 6,
+        "sinAvance": 5,
         "all": 13
       },
       "2025": {
@@ -17836,17 +17835,17 @@
       },
       "2026": {
         "Ley": 0,
-        "debate": 9,
+        "debate": 10,
         "analisis": 7,
         "sinAvance": 2,
-        "all": 18
+        "all": 19
       },
       "all": {
-        "Ley": 7,
-        "debate": 25,
+        "Ley": 8,
+        "debate": 26,
         "analisis": 9,
-        "sinAvance": 11,
-        "all": 52
+        "sinAvance": 10,
+        "all": 53
       }
     },
     "Coclé": {
@@ -17884,15 +17883,15 @@
         "Ley": 4,
         "debate": 9,
         "analisis": 2,
-        "sinAvance": 9,
-        "all": 24
+        "sinAvance": 10,
+        "all": 25
       },
       "2025": {
         "Ley": 4,
-        "debate": 19,
+        "debate": 18,
         "analisis": 4,
         "sinAvance": 9,
-        "all": 36
+        "all": 35
       },
       "2026": {
         "Ley": 1,
@@ -17903,19 +17902,19 @@
       },
       "all": {
         "Ley": 9,
-        "debate": 44,
+        "debate": 43,
         "analisis": 21,
-        "sinAvance": 24,
+        "sinAvance": 25,
         "all": 98
       }
     },
     "Los Santos": {
       "2024": {
-        "Ley": 2,
+        "Ley": 1,
         "debate": 2,
         "analisis": 0,
         "sinAvance": 0,
-        "all": 4
+        "all": 3
       },
       "2025": {
         "Ley": 1,
@@ -17932,11 +17931,11 @@
         "all": 2
       },
       "all": {
-        "Ley": 3,
+        "Ley": 2,
         "debate": 5,
         "analisis": 1,
         "sinAvance": 1,
-        "all": 10
+        "all": 9
       }
     },
     "Emberá-Wounaan": {
@@ -22533,12 +22532,12 @@
     "Realizando Metas": {
       "Seguridad nacional y emergencias": 3,
       "Gobierno y administración pública": 15,
-      "Cultura, deporte y patrimonio": 10,
+      "Cultura, deporte y patrimonio": 9,
       "Justicia, crimen y seguridad": 28,
       "Energía y minería": 3,
       "Ciencia, tecnología y comunicaciones": 5,
-      "Educación": 11,
-      "Bienestar social y seguridad social": 5,
+      "Educación": 12,
+      "Bienestar social y seguridad social": 6,
       "Comercio, banca y consumo": 11,
       "Salud": 23,
       "Derechos civiles e igualdad": 10,
@@ -22553,21 +22552,21 @@
       "Agro y pesca": 3
     },
     "Coalición Vamos": {
-      "Ambiente y protección animal": 24,
-      "Seguridad nacional y emergencias": 4,
+      "Ambiente y protección animal": 23,
+      "Seguridad nacional y emergencias": 5,
       "Comercio, banca y consumo": 26,
-      "Gobierno y administración pública": 63,
+      "Gobierno y administración pública": 64,
       "Transporte": 9,
       "Cultura, deporte y patrimonio": 23,
       "Salud": 18,
-      "Justicia, crimen y seguridad": 66,
+      "Justicia, crimen y seguridad": 67,
       "Energía y minería": 6,
       "Derechos civiles e igualdad": 17,
-      "Bienestar social y seguridad social": 22,
+      "Bienestar social y seguridad social": 23,
       "Trabajo y empleo": 8,
       "Vivienda y desarrollo urbano": 9,
       "Agro y pesca": 10,
-      "Tierras, agua y territorio": 9,
+      "Tierras, agua y territorio": 8,
       "Ciencia, tecnología y comunicaciones": 16,
       "Otros": 3,
       "Macroeconomía y finanzas públicas": 11,
@@ -22577,14 +22576,14 @@
       "Comercio exterior": 2
     },
     "Cambio Democrático": {
-      "Educación": 7,
-      "Gobierno y administración pública": 4,
-      "Seguridad nacional y emergencias": 2,
+      "Educación": 6,
+      "Gobierno y administración pública": 3,
+      "Seguridad nacional y emergencias": 1,
       "Macroeconomía y finanzas públicas": 3,
-      "Cultura, deporte y patrimonio": 6,
+      "Cultura, deporte y patrimonio": 7,
       "Comercio, banca y consumo": 5,
       "Energía y minería": 2,
-      "Bienestar social y seguridad social": 4,
+      "Bienestar social y seguridad social": 3,
       "Justicia, crimen y seguridad": 4,
       "Tierras, agua y territorio": 2,
       "Vivienda y desarrollo urbano": 1,
@@ -22622,7 +22621,7 @@
       "Salud": 3,
       "Otros": 1,
       "Vivienda y desarrollo urbano": 3,
-      "Gobierno y administración pública": 9,
+      "Gobierno y administración pública": 10,
       "Bienestar social y seguridad social": 5,
       "Tierras, agua y territorio": 3,
       "Justicia, crimen y seguridad": 17,
@@ -22645,13 +22644,13 @@
       "Gobierno y administración pública": 5,
       "Educación": 5,
       "Justicia, crimen y seguridad": 4,
-      "Bienestar social y seguridad social": 4,
+      "Bienestar social y seguridad social": 3,
       "Comercio, banca y consumo": 5,
       "Cultura, deporte y patrimonio": 3,
       "Trabajo y empleo": 1,
       "Salud": 2,
       "Agro y pesca": 4,
-      "Ambiente y protección animal": 3,
+      "Ambiente y protección animal": 2,
       "Vivienda y desarrollo urbano": 1,
       "Comercio exterior": 1
     },
@@ -22680,23 +22679,23 @@
     },
     "Libre Postulación": {
       "Tierras, agua y territorio": 4,
-      "Gobierno y administración pública": 14,
+      "Gobierno y administración pública": 13,
       "Trabajo y empleo": 6,
       "Relaciones internacionales": 2,
       "Bienestar social y seguridad social": 7,
-      "Justicia, crimen y seguridad": 13,
+      "Justicia, crimen y seguridad": 12,
       "Vivienda y desarrollo urbano": 4,
       "Energía y minería": 1,
       "Comercio, banca y consumo": 7,
       "Salud": 3,
-      "Cultura, deporte y patrimonio": 5,
+      "Cultura, deporte y patrimonio": 6,
       "Derechos civiles e igualdad": 2,
       "Ciencia, tecnología y comunicaciones": 3,
       "Transporte": 3,
       "Agro y pesca": 7,
       "Otros": 1,
       "Educación": 3,
-      "Ambiente y protección animal": 6,
+      "Ambiente y protección animal": 8,
       "Macroeconomía y finanzas públicas": 2
     },
     "Partido Alianza": {
@@ -22714,9 +22713,9 @@
       "Comercio, banca y consumo": 1,
       "Gobierno y administración pública": 3,
       "Macroeconomía y finanzas públicas": 1,
-      "Ambiente y protección animal": 1,
-      "Cultura, deporte y patrimonio": 1,
       "Derechos civiles e igualdad": 1,
+      "Tierras, agua y territorio": 1,
+      "Ambiente y protección animal": 1,
       "Salud": 1
     },
     "Movimiento Liberal Republicano Nacionalista": {
@@ -22734,7 +22733,7 @@
   "temas_por_provincia": {
     "Panamá": {
       "Seguridad nacional y emergencias": 5,
-      "Gobierno y administración pública": 94,
+      "Gobierno y administración pública": 93,
       "Otros": 7,
       "Salud": 44,
       "Comercio exterior": 3,
@@ -22743,8 +22742,8 @@
       "Energía y minería": 10,
       "Ciencia, tecnología y comunicaciones": 28,
       "Educación": 35,
-      "Bienestar social y seguridad social": 30,
-      "Ambiente y protección animal": 24,
+      "Bienestar social y seguridad social": 31,
+      "Ambiente y protección animal": 25,
       "Macroeconomía y finanzas públicas": 26,
       "Derechos civiles e igualdad": 21,
       "Trabajo y empleo": 21,
@@ -22753,7 +22752,7 @@
       "Transporte": 15,
       "Cultura, deporte y patrimonio": 24,
       "Agro y pesca": 9,
-      "Tierras, agua y territorio": 9,
+      "Tierras, agua y territorio": 10,
       "Migración": 1
     },
     "Panamá Oeste": {
@@ -22764,7 +22763,7 @@
       "Gobierno y administración pública": 13,
       "Justicia, crimen y seguridad": 23,
       "Educación": 15,
-      "Bienestar social y seguridad social": 13,
+      "Bienestar social y seguridad social": 12,
       "Tierras, agua y territorio": 4,
       "Trabajo y empleo": 9,
       "Transporte": 5,
@@ -22792,7 +22791,7 @@
     "Colón": {
       "Gobierno y administración pública": 3,
       "Energía y minería": 4,
-      "Justicia, crimen y seguridad": 7,
+      "Justicia, crimen y seguridad": 8,
       "Bienestar social y seguridad social": 6,
       "Trabajo y empleo": 3,
       "Transporte": 3,
@@ -22806,11 +22805,11 @@
       "Vivienda y desarrollo urbano": 3
     },
     "Herrera": {
-      "Seguridad nacional y emergencias": 3,
+      "Seguridad nacional y emergencias": 2,
       "Macroeconomía y finanzas públicas": 1,
-      "Gobierno y administración pública": 3,
       "Cultura, deporte y patrimonio": 6,
       "Transporte": 1,
+      "Gobierno y administración pública": 2,
       "Ambiente y protección animal": 4,
       "Comercio, banca y consumo": 3,
       "Salud": 1,
@@ -22823,16 +22822,16 @@
     "Veraguas": {
       "Otros": 2,
       "Vivienda y desarrollo urbano": 2,
-      "Cultura, deporte y patrimonio": 9,
+      "Seguridad nacional y emergencias": 2,
+      "Gobierno y administración pública": 13,
+      "Cultura, deporte y patrimonio": 10,
       "Salud": 6,
-      "Gobierno y administración pública": 12,
-      "Ambiente y protección animal": 6,
+      "Ambiente y protección animal": 5,
       "Justicia, crimen y seguridad": 10,
       "Comercio, banca y consumo": 6,
-      "Tierras, agua y territorio": 3,
+      "Tierras, agua y territorio": 2,
       "Agro y pesca": 4,
       "Derechos civiles e igualdad": 5,
-      "Seguridad nacional y emergencias": 1,
       "Bienestar social y seguridad social": 3,
       "Energía y minería": 2,
       "Transporte": 1,
@@ -22859,8 +22858,8 @@
     },
     "Chiriquí": {
       "Transporte": 5,
-      "Justicia, crimen y seguridad": 30,
-      "Gobierno y administración pública": 17,
+      "Justicia, crimen y seguridad": 29,
+      "Gobierno y administración pública": 18,
       "Bienestar social y seguridad social": 6,
       "Tierras, agua y territorio": 3,
       "Agro y pesca": 16,
@@ -22880,7 +22879,7 @@
       "Comercio exterior": 3
     },
     "Los Santos": {
-      "Cultura, deporte y patrimonio": 2,
+      "Cultura, deporte y patrimonio": 1,
       "Ambiente y protección animal": 1,
       "Comercio, banca y consumo": 1,
       "Transporte": 1,
@@ -22927,78 +22926,73 @@
   },
   "red_partidos": {
     "Realizando Metas": {
-      "Realizando Metas": 84,
+      "Realizando Metas": 88,
       "Cambio Democrático": 14,
-      "Movimiento Otro Camino": 15,
-      "Coalición Vamos": 37,
-      "Partido Panameñista": 18,
+      "Movimiento Otro Camino": 18,
+      "Partido Panameñista": 24,
+      "Coalición Vamos": 40,
       "Libre Postulación": 11,
-      "Partido Revolucionario Democrático": 29,
-      "Partido Popular": 3,
-      "Partido Alianza": 7,
+      "Partido Revolucionario Democrático": 34,
+      "Partido Popular": 5,
+      "Partido Alianza": 8,
       "Movimiento Liberal Republicano Nacionalista": 3,
-      "Libre Postulación | Seguimos": 2
+      "Libre Postulación | Seguimos": 3
     },
     "Coalición Vamos": {
-      "Partido Popular": 69,
-      "Coalición Vamos": 1190,
-      "Realizando Metas": 64,
+      "Partido Popular": 71,
+      "Coalición Vamos": 1203,
+      "Cambio Democrático": 70,
+      "Realizando Metas": 66,
+      "Partido Revolucionario Democrático": 34,
       "Partido Panameñista": 169,
-      "Partido Revolucionario Democrático": 33,
-      "Cambio Democrático": 69,
-      "Libre Postulación | Seguimos": 53,
-      "Libre Postulación": 213,
-      "Movimiento Otro Camino": 105,
+      "Libre Postulación | Seguimos": 54,
+      "Libre Postulación": 215,
+      "Movimiento Otro Camino": 104,
       "Partido Alianza": 6,
       "Movimiento Liberal Republicano Nacionalista": 1
     },
     "Cambio Democrático": {
-      "Realizando Metas": 25,
-      "Coalición Vamos": 26,
-      "Partido Popular": 3,
-      "Partido Revolucionario Democrático": 18,
-      "Partido Panameñista": 27,
-      "Libre Postulación | Seguimos": 3,
-      "Movimiento Liberal Republicano Nacionalista": 1,
+      "Realizando Metas": 19,
+      "Coalición Vamos": 14,
+      "Partido Panameñista": 21,
+      "Libre Postulación | Seguimos": 2,
+      "Partido Revolucionario Democrático": 12,
       "Cambio Democrático": 28,
-      "Partido Alianza": 4,
+      "Movimiento Liberal Republicano Nacionalista": 1,
+      "Partido Alianza": 3,
       "Libre Postulación": 7,
-      "Movimiento Otro Camino": 6
+      "Movimiento Otro Camino": 3
     },
     "Partido Popular": {
-      "Coalición Vamos": 54,
-      "Libre Postulación": 8,
-      "Libre Postulación | Seguimos": 2,
-      "Partido Panameñista": 4,
-      "Cambio Democrático": 5,
-      "Movimiento Otro Camino": 3,
-      "Realizando Metas": 3
+      "Coalición Vamos": 37,
+      "Libre Postulación": 3,
+      "Libre Postulación | Seguimos": 1
     },
     "Partido Revolucionario Democrático": {
       "Partido Revolucionario Democrático": 75,
+      "Realizando Metas": 57,
       "Cambio Democrático": 16,
       "Coalición Vamos": 55,
-      "Realizando Metas": 57,
       "Libre Postulación | Seguimos": 4,
-      "Partido Popular": 3,
       "Movimiento Liberal Republicano Nacionalista": 5,
       "Partido Panameñista": 30,
       "Libre Postulación": 14,
+      "Partido Popular": 3,
       "Movimiento Otro Camino": 5,
       "Partido Alianza": 1
     },
     "Partido Panameñista": {
-      "Coalición Vamos": 142,
+      "Coalición Vamos": 154,
+      "Partido Panameñista": 107,
       "Cambio Democrático": 62,
-      "Libre Postulación": 35,
-      "Partido Panameñista": 106,
+      "Libre Postulación": 37,
       "Partido Revolucionario Democrático": 26,
       "Movimiento Liberal Republicano Nacionalista": 6,
       "Realizando Metas": 37,
       "Partido Alianza": 3,
       "Libre Postulación | Seguimos": 5,
-      "Movimiento Otro Camino": 15,
-      "Partido Popular": 9
+      "Movimiento Otro Camino": 16,
+      "Partido Popular": 10
     },
     "Movimiento Liberal Republicano Nacionalista": {
       "Realizando Metas": 38,
@@ -23012,37 +23006,35 @@
       "Partido Popular": 2
     },
     "Libre Postulación": {
-      "Coalición Vamos": 167,
-      "Partido Panameñista": 31,
-      "Cambio Democrático": 8,
-      "Libre Postulación": 31,
-      "Partido Popular": 8,
+      "Coalición Vamos": 161,
+      "Partido Panameñista": 34,
+      "Cambio Democrático": 13,
+      "Libre Postulación": 32,
       "Partido Revolucionario Democrático": 4,
       "Libre Postulación | Seguimos": 8,
-      "Realizando Metas": 4,
-      "Movimiento Otro Camino": 16,
+      "Realizando Metas": 8,
+      "Partido Popular": 8,
+      "Movimiento Otro Camino": 17,
       "Partido Alianza": 2
     },
     "Movimiento Otro Camino": {
       "Coalición Vamos": 69,
-      "Movimiento Otro Camino": 38,
       "Libre Postulación | Seguimos": 14,
+      "Movimiento Otro Camino": 38,
       "Partido Popular": 4,
       "Libre Postulación": 7,
-      "Partido Panameñista": 5,
       "Realizando Metas": 3,
+      "Partido Panameñista": 5,
       "Cambio Democrático": 1,
       "Movimiento Liberal Republicano Nacionalista": 1,
       "Partido Revolucionario Democrático": 1
     },
     "Libre Postulación | Seguimos": {
+      "Coalición Vamos": 37,
       "Partido Revolucionario Democrático": 1,
-      "Coalición Vamos": 32,
-      "Movimiento Otro Camino": 11,
+      "Movimiento Otro Camino": 13,
       "Partido Alianza": 1,
-      "Libre Postulación": 5,
-      "Partido Panameñista": 1,
-      "Realizando Metas": 1
+      "Libre Postulación": 5
     }
   },
   "proponentes_sin_match": [
