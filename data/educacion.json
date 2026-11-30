@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-21T04:00:17Z",
+  "generado": "2026-11-30T23:56:43Z",
   "pestana": "educacion",
   "cadencia": "Censo: cada 10 años · MEDUCA: anual · Anuario de Educación del INEC: anual",
   "fecha_corte": "2025-12-31",
@@ -120,13 +120,13 @@
     {
       "id": "costo_alumno",
       "etiqueta": "Gasto público por alumno",
-      "valor": 2261.56,
+      "valor": 2124.82,
       "unidad": "USD/año",
-      "fecha_corte": "2024-12-31",
-      "periodo": "2024",
+      "fecha_corte": "2025-12-31",
+      "periodo": "2025",
       "variacion": null,
       "fuente": "INEC — Educación (Gobierno Central)",
-      "url": "https://www.inec.gob.pa/archivos/P0705547520260130074700Cuadro%2019.xlsx",
+      "url": "https://www.inec.gob.pa/archivos/P0705547520261124105059Cuadro%2021.xlsx",
       "calidad": "alta",
       "notas": "Gasto del Gobierno Central en educación dividido por la matrícula oficial."
     }
@@ -433,6 +433,308 @@
             "Universitaria": 3947.56
           },
           "cuadro": "https://www.inec.gob.pa/archivos/P0705547520260130074700Cuadro%2019.xlsx"
+        }
+      },
+      {
+        "periodo": "2025",
+        "titulo": "Educación: año 2025",
+        "url": "https://www.inec.gob.pa/publicaciones/Default3.aspx?ID_PUBLICACION=1446&ID_CATEGORIA=6&ID_SUBCATEGORIA=41",
+        "matricula": {
+          "total": {
+            "sector": "TOTAL",
+            "total": 212129,
+            "hombres": 86014,
+            "mujeres": 126115
+          },
+          "sectores": [
+            {
+              "sector": "Formación de personal docente y ciencias de la educación",
+              "total": 34916,
+              "hombres": 8478,
+              "mujeres": 26438
+            },
+            {
+              "sector": "Artes",
+              "total": 7085,
+              "hombres": 2825,
+              "mujeres": 4260
+            },
+            {
+              "sector": "Humanidades",
+              "total": 10517,
+              "hombres": 4005,
+              "mujeres": 6512
+            },
+            {
+              "sector": "Ciencias sociales y del comportamiento",
+              "total": 6584,
+              "hombres": 1684,
+              "mujeres": 4900
+            },
+            {
+              "sector": "Periodismo e información",
+              "total": 2248,
+              "hombres": 888,
+              "mujeres": 1360
+            },
+            {
+              "sector": "Educación comercial y administración",
+              "total": 39988,
+              "hombres": 14792,
+              "mujeres": 25196
+            },
+            {
+              "sector": "Derecho",
+              "total": 15033,
+              "hombres": 6132,
+              "mujeres": 8901
+            },
+            {
+              "sector": "Ciencias de la vida",
+              "total": 2988,
+              "hombres": 1028,
+              "mujeres": 1960
+            },
+            {
+              "sector": "Ciencias físicas",
+              "total": 1620,
+              "hombres": 798,
+              "mujeres": 822
+            },
+            {
+              "sector": "Matemáticas y estadística",
+              "total": 3965,
+              "hombres": 1457,
+              "mujeres": 2508
+            },
+            {
+              "sector": "Informática",
+              "total": 16092,
+              "hombres": 12268,
+              "mujeres": 3824
+            },
+            {
+              "sector": "Ingeniería y profesiones afines",
+              "total": 7334,
+              "hombres": 6029,
+              "mujeres": 1305
+            },
+            {
+              "sector": "Industria y producción",
+              "total": 6097,
+              "hombres": 3340,
+              "mujeres": 2757
+            },
+            {
+              "sector": "Arquitectura y construcción",
+              "total": 7710,
+              "hombres": 4046,
+              "mujeres": 3664
+            },
+            {
+              "sector": "Agricultura, silvicultura y pesca",
+              "total": 2221,
+              "hombres": 1246,
+              "mujeres": 975
+            },
+            {
+              "sector": "Veterinaria",
+              "total": 293,
+              "hombres": 70,
+              "mujeres": 223
+            },
+            {
+              "sector": "Medicina",
+              "total": 19561,
+              "hombres": 5425,
+              "mujeres": 14136
+            },
+            {
+              "sector": "Servicios sociales",
+              "total": 6755,
+              "hombres": 727,
+              "mujeres": 6028
+            },
+            {
+              "sector": "Servicios personales",
+              "total": 6157,
+              "hombres": 3428,
+              "mujeres": 2729
+            },
+            {
+              "sector": "Servicios de transporte",
+              "total": 8662,
+              "hombres": 4666,
+              "mujeres": 3996
+            },
+            {
+              "sector": "Protección del medio ambiente",
+              "total": 1753,
+              "hombres": 791,
+              "mujeres": 962
+            },
+            {
+              "sector": "Servicios de seguridad",
+              "total": 4550,
+              "hombres": 1891,
+              "mujeres": 2659
+            }
+          ]
+        },
+        "matricula_cuadro": "https://www.inec.gob.pa/archivos/P0579518620261124101327Cuadro%205.xlsx",
+        "graduados": {
+          "total": {
+            "sector": "TOTAL",
+            "total": 36295,
+            "hombres": 12924,
+            "mujeres": 23371
+          },
+          "sectores": [
+            {
+              "sector": "Formación de personal docente y ciencias de la educación",
+              "total": 10036,
+              "hombres": 3009,
+              "mujeres": 7027
+            },
+            {
+              "sector": "Artes",
+              "total": 563,
+              "hombres": 202,
+              "mujeres": 361
+            },
+            {
+              "sector": "Humanidades",
+              "total": 1816,
+              "hombres": 657,
+              "mujeres": 1159
+            },
+            {
+              "sector": "Ciencias sociales y del comportamiento",
+              "total": 882,
+              "hombres": 190,
+              "mujeres": 692
+            },
+            {
+              "sector": "Periodismo e información",
+              "total": 493,
+              "hombres": 145,
+              "mujeres": 348
+            },
+            {
+              "sector": "Educación comercial y administración",
+              "total": 7567,
+              "hombres": 2325,
+              "mujeres": 5242
+            },
+            {
+              "sector": "Derecho",
+              "total": 1748,
+              "hombres": 667,
+              "mujeres": 1081
+            },
+            {
+              "sector": "Ciencias de la vida",
+              "total": 233,
+              "hombres": 72,
+              "mujeres": 161
+            },
+            {
+              "sector": "Ciencias físicas",
+              "total": 199,
+              "hombres": 107,
+              "mujeres": 92
+            },
+            {
+              "sector": "Matemáticas y estadística",
+              "total": 139,
+              "hombres": 73,
+              "mujeres": 66
+            },
+            {
+              "sector": "Informática",
+              "total": 1790,
+              "hombres": 1260,
+              "mujeres": 530
+            },
+            {
+              "sector": "Ingeniería y profesiones afines",
+              "total": 1326,
+              "hombres": 932,
+              "mujeres": 394
+            },
+            {
+              "sector": "Industria y producción",
+              "total": 616,
+              "hombres": 278,
+              "mujeres": 338
+            },
+            {
+              "sector": "Arquitectura y construcción",
+              "total": 972,
+              "hombres": 496,
+              "mujeres": 476
+            },
+            {
+              "sector": "Agricultura, silvicultura y pesca",
+              "total": 182,
+              "hombres": 85,
+              "mujeres": 97
+            },
+            {
+              "sector": "Veterinaria",
+              "total": 39,
+              "hombres": 13,
+              "mujeres": 26
+            },
+            {
+              "sector": "Medicina",
+              "total": 3645,
+              "hombres": 827,
+              "mujeres": 2818
+            },
+            {
+              "sector": "Servicios sociales",
+              "total": 706,
+              "hombres": 155,
+              "mujeres": 551
+            },
+            {
+              "sector": "Servicios personales",
+              "total": 472,
+              "hombres": 129,
+              "mujeres": 343
+            },
+            {
+              "sector": "Servicios de transporte",
+              "total": 1870,
+              "hombres": 825,
+              "mujeres": 1045
+            },
+            {
+              "sector": "Protección del medio ambiente",
+              "total": 491,
+              "hombres": 211,
+              "mujeres": 280
+            },
+            {
+              "sector": "Servicios de seguridad",
+              "total": 510,
+              "hombres": 266,
+              "mujeres": 244
+            }
+          ]
+        },
+        "graduados_cuadro": "https://www.inec.gob.pa/archivos/P0705547520261124103526Cuadro%208.xlsx",
+        "costo_alumno": {
+          "anio": "2025",
+          "niveles": {
+            "Total": 2124.82,
+            "Inicial y básica general": 1271.74,
+            "Media": 5412.86,
+            "Universitaria": 2860.53,
+            "Educación Especial": 4196.84
+          },
+          "cuadro": "https://www.inec.gob.pa/archivos/P0705547520261124105059Cuadro%2021.xlsx"
         }
       }
     ],

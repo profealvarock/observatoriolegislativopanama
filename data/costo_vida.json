@@ -1,21 +1,26 @@
 {
-  "generado": "2026-11-23T22:28:53Z",
+  "generado": "2026-11-30T23:56:43Z",
   "pestana": "costo_vida",
   "cadencia": "Combustible quincenal · CBFA mensual con rezago · Electricidad semestral · Agua y gas: revisión mensual",
   "fecha_corte": "2026-11-13",
   "advertencias": [
     {
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-30",
+      "modulo": "combustible",
+      "mensaje": "combustible diesel: 1.93 fuera del rango razonable 2.0–10.0"
+    },
+    {
+      "fecha": "2026-11-30",
       "modulo": "electricidad",
       "mensaje": "Precio por kWh pendiente: requiere calcularlo a mano desde el pliego tarifario de ASEP."
     },
     {
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-30",
       "modulo": "agua",
       "mensaje": "Tarifa de agua pendiente: el pliego de ASEP/IDAAN localizado no tiene fecha de vigencia."
     },
     {
-      "fecha": "2026-11-23",
+      "fecha": "2026-11-30",
       "modulo": "gas",
       "mensaje": "La vigencia del precio del gas de 25 lb terminó el 2026-10-28 (decreto de seis meses, prorrogable): verificar la prórroga con Acodeco."
     }
@@ -242,6 +247,19 @@
       },
       {
         "periodo": "2026-11-23",
+        "valores": {
+          "gasolina_95_gal": 4.66,
+          "gasolina_91_gal": 4.17,
+          "diesel_gal": 5.43,
+          "cbfa": 369.21,
+          "subsidio_electrico": 122,
+          "electricidad_kwh": null,
+          "agua_idaan": null,
+          "gas_25lb": 4.37
+        }
+      },
+      {
+        "periodo": "2026-11-30",
         "valores": {
           "gasolina_95_gal": 4.66,
           "gasolina_91_gal": 4.17,

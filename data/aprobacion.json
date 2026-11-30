@@ -1,9 +1,20 @@
 {
-  "generado": "2026-11-20T12:00:00Z",
+  "generado": "2026-11-30T23:56:43Z",
   "pestana": "aprobacion",
   "cadencia": "Encuestas: cadencia trimestral",
   "fecha_corte": "2026-07-16",
-  "advertencias": [],
+  "advertencias": [
+    {
+      "fecha": "2026-11-30",
+      "modulo": "encuestas",
+      "mensaje": "Posible medición nueva para revisar a mano: El embarazo adolescente en Panamá bajó del 27.2% al 11.1%, según encuesta nacional — https://www.tvn-2.com/nacionales/embarazo-adolescente-panama-bajo-en-2024-bocas-del-toro-comarca-ngabe-bugle-registra-mayor-incidencia-encuesta-nacional-de-salud-sexual-y-reproductiva_1_2273395.html"
+    },
+    {
+      "fecha": "2026-11-30",
+      "modulo": "encuestas",
+      "mensaje": "Posible medición nueva para revisar a mano: El embarazo adolescente en Panamá bajó del 27.2% al 11.1%, según encuesta nacional — https://www.tvn-2.com/nacionales/embarazo-adolescente-panama-bajo-en-2024-bocas-del-toro-comarca-ngabe-bugle-registra-mayor-incidencia-encuesta-nacional-de-salud-sexual-y-reproductiva_1_2273395.html"
+    }
+  ],
   "fuentes": {
     "vea": {
       "nombre": "Vea Panamá (Prodigious Consulting / La Estrella de Panamá)",
@@ -98,12 +109,42 @@
   ],
   "series": {
     "gestion": [
-      { "periodo": "2025-03", "buena": 31.0, "mala": null, "fuente": "vea" },
-      { "periodo": "2025-06", "buena": 10.4, "mala": 89.0, "fuente": "vea" },
-      { "periodo": "2025-09", "buena": null, "mala": 76.3, "fuente": "vea" },
-      { "periodo": "2026-01", "buena": 19.5, "mala": 76.3, "fuente": "vea" },
-      { "periodo": "2026-04", "buena": 18.4, "mala": 80.8, "fuente": "vea" },
-      { "periodo": "2026-07", "buena": 17.9, "mala": 77.6, "fuente": "vea" }
+      {
+        "periodo": "2025-03",
+        "buena": 31.0,
+        "mala": null,
+        "fuente": "vea"
+      },
+      {
+        "periodo": "2025-06",
+        "buena": 10.4,
+        "mala": 89.0,
+        "fuente": "vea"
+      },
+      {
+        "periodo": "2025-09",
+        "buena": null,
+        "mala": 76.3,
+        "fuente": "vea"
+      },
+      {
+        "periodo": "2026-01",
+        "buena": 19.5,
+        "mala": 76.3,
+        "fuente": "vea"
+      },
+      {
+        "periodo": "2026-04",
+        "buena": 18.4,
+        "mala": 80.8,
+        "fuente": "vea"
+      },
+      {
+        "periodo": "2026-07",
+        "buena": 17.9,
+        "mala": 77.6,
+        "fuente": "vea"
+      }
     ],
     "instituciones": [
       {
@@ -112,10 +153,18 @@
         "fuente": "latinobarometro",
         "medida": "% que confía \"mucho\" o \"algo\"",
         "valores": {
-          "Iglesia": 72, "Policía Nacional": 46, "Radio": 46, "Televisión": 41,
-          "Tribunal Electoral": 40, "Periódicos": 38, "Redes sociales": 36,
-          "Órgano Judicial": 27, "Asamblea Nacional": 26, "Presidente": 20,
-          "Gobierno": 18, "Partidos políticos": 11
+          "Iglesia": 72,
+          "Policía Nacional": 46,
+          "Radio": 46,
+          "Televisión": 41,
+          "Tribunal Electoral": 40,
+          "Periódicos": 38,
+          "Redes sociales": 36,
+          "Órgano Judicial": 27,
+          "Asamblea Nacional": 26,
+          "Presidente": 20,
+          "Gobierno": 18,
+          "Partidos políticos": 11
         }
       },
       {
@@ -125,8 +174,11 @@
         "medida": "% que la señala como la institución más creíble",
         "url": "https://www.laestrella.com.pa/panama/nacional/la-desconfianza-institucional-baja-pero-sigue-siendo-mayoritaria-OE24317494",
         "valores": {
-          "Bomberos": 8.2, "Autoridad del Canal": 7.2, "Policía Nacional": 6.6,
-          "Contraloría": 4.6, "Acodeco": 3.0
+          "Bomberos": 8.2,
+          "Autoridad del Canal": 7.2,
+          "Policía Nacional": 6.6,
+          "Contraloría": 4.6,
+          "Acodeco": 3.0
         },
         "ninguna": 40
       }
@@ -138,33 +190,139 @@
         "fuente": "dcg",
         "calidad": "baja",
         "ministros": [
-          { "nombre": "Herrera", "cartera": "Cultura", "valor": 28.7 },
-          { "nombre": "Orillac", "cartera": "Presidencia", "valor": 27.5 },
-          { "nombre": "Moltó", "cartera": "Comercio", "valor": 26.9 },
-          { "nombre": "Molinar", "cartera": "Educación", "valor": 26.9 },
-          { "nombre": "Ábrego", "cartera": "Seguridad", "valor": 25.0 },
-          { "nombre": "Navarro", "cartera": "Ambiente", "valor": null },
-          { "nombre": "Montalvo", "cartera": "Gobierno", "valor": 21.8 },
-          { "nombre": "Boyd Galindo", "cartera": "Salud", "valor": 20.6 },
-          { "nombre": "Muñoz", "cartera": "Trabajo", "valor": 19.7 },
-          { "nombre": "Martínez-Acha", "cartera": "Exteriores", "valor": 19.7 },
-          { "nombre": "Andrade", "cartera": "Obras Públicas", "valor": 19.6 },
-          { "nombre": "Carles de Arango", "cartera": "Desarrollo Social", "valor": 19.6 },
-          { "nombre": "Chapman", "cartera": "MEF", "valor": 17.8 },
-          { "nombre": "Palacios", "cartera": "Mujer", "valor": 16.2 },
-          { "nombre": "Jované", "cartera": "Vivienda", "valor": 15.2 },
-          { "nombre": "Linares", "cartera": "MIDA", "valor": 14.9 },
-          { "nombre": "Icaza", "cartera": "Canal", "valor": 13.7 }
+          {
+            "nombre": "Herrera",
+            "cartera": "Cultura",
+            "valor": 28.7
+          },
+          {
+            "nombre": "Orillac",
+            "cartera": "Presidencia",
+            "valor": 27.5
+          },
+          {
+            "nombre": "Moltó",
+            "cartera": "Comercio",
+            "valor": 26.9
+          },
+          {
+            "nombre": "Molinar",
+            "cartera": "Educación",
+            "valor": 26.9
+          },
+          {
+            "nombre": "Ábrego",
+            "cartera": "Seguridad",
+            "valor": 25.0
+          },
+          {
+            "nombre": "Navarro",
+            "cartera": "Ambiente",
+            "valor": null
+          },
+          {
+            "nombre": "Montalvo",
+            "cartera": "Gobierno",
+            "valor": 21.8
+          },
+          {
+            "nombre": "Boyd Galindo",
+            "cartera": "Salud",
+            "valor": 20.6
+          },
+          {
+            "nombre": "Muñoz",
+            "cartera": "Trabajo",
+            "valor": 19.7
+          },
+          {
+            "nombre": "Martínez-Acha",
+            "cartera": "Exteriores",
+            "valor": 19.7
+          },
+          {
+            "nombre": "Andrade",
+            "cartera": "Obras Públicas",
+            "valor": 19.6
+          },
+          {
+            "nombre": "Carles de Arango",
+            "cartera": "Desarrollo Social",
+            "valor": 19.6
+          },
+          {
+            "nombre": "Chapman",
+            "cartera": "MEF",
+            "valor": 17.8
+          },
+          {
+            "nombre": "Palacios",
+            "cartera": "Mujer",
+            "valor": 16.2
+          },
+          {
+            "nombre": "Jované",
+            "cartera": "Vivienda",
+            "valor": 15.2
+          },
+          {
+            "nombre": "Linares",
+            "cartera": "MIDA",
+            "valor": 14.9
+          },
+          {
+            "nombre": "Icaza",
+            "cartera": "Canal",
+            "valor": 13.7
+          }
         ]
       }
     ]
   },
   "sin_medicion": [
-    { "nombre": "SINAPROC", "alias": ["sinaproc", "proteccion civil"] },
-    { "nombre": "Ministerio Público", "alias": ["ministerio publico", "procuraduria"] },
-    { "nombre": "Defensoría del Pueblo", "alias": ["defensoria del pueblo", "defensoria"] },
-    { "nombre": "Corte Suprema", "alias": ["corte suprema", "corte suprema de justicia"] },
-    { "nombre": "SENAN / SENAFRONT", "alias": ["senan", "senafront", "servicio nacional aeronaval", "servicio nacional de fronteras"] },
-    { "nombre": "CSS", "alias": ["css", "caja de seguro social"] }
+    {
+      "nombre": "SINAPROC",
+      "alias": [
+        "sinaproc",
+        "proteccion civil"
+      ]
+    },
+    {
+      "nombre": "Ministerio Público",
+      "alias": [
+        "ministerio publico",
+        "procuraduria"
+      ]
+    },
+    {
+      "nombre": "Defensoría del Pueblo",
+      "alias": [
+        "defensoria del pueblo",
+        "defensoria"
+      ]
+    },
+    {
+      "nombre": "Corte Suprema",
+      "alias": [
+        "corte suprema",
+        "corte suprema de justicia"
+      ]
+    },
+    {
+      "nombre": "SENAN / SENAFRONT",
+      "alias": [
+        "senan",
+        "senafront",
+        "servicio nacional aeronaval",
+        "servicio nacional de fronteras"
+      ]
+    },
+    {
+      "nombre": "CSS",
+      "alias": [
+        "css",
+        "caja de seguro social"
+      ]
+    }
   ]
 }
