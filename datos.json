@@ -1,5 +1,5 @@
 {
-  "fecha_extraccion": "20261211_022503",
+  "fecha_extraccion": "20261212_021622",
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "total_registros": 950,
   "datos": [
@@ -398,8 +398,8 @@
       "ficha": "8613",
       "proyecto": "724",
       "anteproyecto": "0",
-      "titulo": "QUE APRUEBA LA ADENDA NO. 1 AL CONTRATO APROBADO MEDIANTE DECRETO LEY 6 DE 10 DE FEBRERO DE 1998, SUSCRITO ENTRE EL ESTADO Y LA FUNDACION CUIDAD DEL SABER, PARA EL ESTABLECIMIENTO Y DESARROLLO DE LA CIUDAD DEL SABER",
-      "etapa": "Enviado al Ejecutivo",
+      "titulo": "QUE APRUEBA LA ADENDA NO.1 AL CONTRATO APROBADO MEDIANTE EL DECRETO LEY 6 DE 10 DE FEBRERO DE 1998, SUSCRITO ENTRE EL ESTADO Y LA FUNDACIÓN CIUDAD DEL SABER, PARA EL ESTABLECIMIENTO Y DESARROLLO DE LA CIUDAD DEL SABER",
+      "etapa": "Ley",
       "proponente": "MINISTERIO DE LA PRESIDENCIA",
       "pagina": 2
     },
@@ -2478,8 +2478,8 @@
       "ficha": "8391",
       "proyecto": "620",
       "anteproyecto": "0",
-      "titulo": "QUE APRUEBA LA CONVENCION DEL METRO, FIRMADA EN PARIS EL 20 DE MAYO DE 1875, MODIFICADA EL6 DE OCTUBRE DE 1921 Y REGLAMENTO ANEXO.",
-      "etapa": "Enviado al Ejecutivo",
+      "titulo": "POR LA CUAL SE APRUEBA LA CONVENCIÓN DEL METRO, FIRMADA EN PARÍS EL 20 DE MAYO DE 1875, MODIFICADA EL 6 DE OCTUBRE DE 1921 Y REGLAMENTO ANEXO",
+      "etapa": "Ley",
       "proponente": "MINISTERIO DE RELACIONES EXTERIORES",
       "pagina": 13
     },

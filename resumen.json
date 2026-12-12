@@ -1,23 +1,23 @@
 {
-  "fecha_extraccion": "20261211_022503",
+  "fecha_extraccion": "20261212_021622",
   "respaldos": [],
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "fuente_metricas": "https://espaciocivico.org/buscador/diputados-monitoreo?order=field_asistencia_comisiones_an&sort=asc",
   "total_proyectos": 950,
-  "total_leyes": 126,
+  "total_leyes": 128,
   "total_diputados": 71,
   "etapas": {
     "Archivado": 70,
     "Primer Debate": 219,
     "Preliminar": 108,
-    "Ley": 126,
-    "Enviado al Ejecutivo": 4,
+    "Ley": 128,
     "Enviado a subcomisión para analisis": 100,
     "Negado": 63,
     "Segundo Debate": 157,
     "Retirado por proponente": 49,
     "Objetado por Ejecutivo": 33,
     "Tercer Debate": 9,
+    "Enviado al Ejecutivo": 2,
     "Suspendido": 8,
     "Tercer Debate(Objetado)": 2,
     "Segundo Debate(Objetado)": 2
@@ -17095,7 +17095,7 @@
       "nombre": "MINISTERIO DE RELACIONES EXTERIORES",
       "tipo": "ejecutivo",
       "proyectos": 28,
-      "leyes": 22
+      "leyes": 23
     },
     {
       "nombre": "MINISTERIO DE ECONOMIA Y FINANZAS",
@@ -17107,7 +17107,7 @@
       "nombre": "MINISTERIO DE LA PRESIDENCIA",
       "tipo": "ejecutivo",
       "proyectos": 8,
-      "leyes": 0
+      "leyes": 1
     },
     {
       "nombre": "MINISTERIO DE COMERCIO E INDUSTRIAS",
@@ -18138,7 +18138,7 @@
     },
     "Comercio, banca y consumo": {
       "proyectos": 124,
-      "leyes": 12
+      "leyes": 13
     },
     "Seguridad nacional y emergencias": {
       "proyectos": 14,
@@ -18146,7 +18146,7 @@
     },
     "Ciencia, tecnología y comunicaciones": {
       "proyectos": 51,
-      "leyes": 5
+      "leyes": 6
     },
     "Comercio exterior": {
       "proyectos": 15,
@@ -18154,7 +18154,7 @@
     },
     "Relaciones internacionales": {
       "proyectos": 34,
-      "leyes": 21
+      "leyes": 22
     },
     "Gobierno y administración pública": {
       "proyectos": 173,
@@ -22519,7 +22519,7 @@
   "por_tipo_norma": {
     "tratado": {
       "proyectos": 32,
-      "leyes": 24
+      "leyes": 25
     },
     "presupuesto": {
       "proyectos": 9,
@@ -22535,7 +22535,7 @@
     },
     "nueva": {
       "proyectos": 486,
-      "leyes": 37
+      "leyes": 38
     }
   },
   "temas_por_partido": {
