@@ -1,6 +1,8 @@
 {
   "fecha_extraccion": "20261219_145432",
-  "respaldos": [],
+  "respaldos": [
+    "proyectos"
+  ],
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "fuente_metricas": "https://espaciocivico.org/buscador/diputados-monitoreo?order=field_asistencia_comisiones_an&sort=asc",
   "total_proyectos": 950,
