@@ -1,8 +1,6 @@
 {
-  "fecha_extraccion": "20261225_162024",
-  "respaldos": [
-    "proyectos"
-  ],
+  "fecha_extraccion": "20261229_170007",
+  "respaldos": [],
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "fuente_metricas": "https://espaciocivico.org/buscador/diputados-monitoreo?order=field_asistencia_comisiones_an&sort=asc",
   "total_proyectos": 951,
@@ -18,9 +16,9 @@
     "Negado": 63,
     "Segundo Debate": 157,
     "Retirado por proponente": 49,
-    "Objetado por Ejecutivo": 35,
-    "Tercer Debate": 6,
+    "Objetado por Ejecutivo": 40,
     "Suspendido": 8,
+    "Tercer Debate": 1,
     "Tercer Debate(Objetado)": 2,
     "Segundo Debate(Objetado)": 2
   },
@@ -6339,7 +6337,7 @@
       "circuito": "8-3",
       "provincia": "Panamá",
       "suplente": "Charlie Ho",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1VmiaUx0rzlt-Zj2v4hcYcM1EpV0ai2XD",
       "perfil": "https://espaciocivico.org/diputados/walkiria-chandler",
       "slug": "walkiria-chandler",
       "proyectos": 17,
@@ -6645,7 +6643,7 @@
       "circuito": "8-2",
       "provincia": "Panamá",
       "suplente": "José Andrés González",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1CDpks0hALy6EBT17Y2afzUvqAWkP92cC",
       "perfil": "https://espaciocivico.org/diputados/yarelis-rodriguez",
       "slug": "yarelis-rodriguez",
       "proyectos": 17,
@@ -9123,7 +9121,7 @@
       "circuito": "13-4",
       "provincia": "Panamá Oeste",
       "suplente": "Abdiel Núñez",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1CuWKrXk9dFZTB67s4FPOyzaFZHkyhZr_",
       "perfil": "https://espaciocivico.org/diputados/yuzaida-marin",
       "slug": "yuzaida-marin",
       "proyectos": 14,
@@ -9821,7 +9819,7 @@
       "circuito": "3-1",
       "provincia": "Colón",
       "suplente": "Moises Abdul Wilson",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1clc288nbtAKzM6R_yPggugkcSqBSN_R1",
       "perfil": "https://espaciocivico.org/diputados/yamireliz-chong",
       "slug": "yamireliz-chong",
       "proyectos": 11,
@@ -11245,10 +11243,9 @@
         "Primer Debate": 1,
         "Preliminar": 2,
         "Segundo Debate": 1,
-        "Tercer Debate": 1,
+        "Objetado por Ejecutivo": 2,
         "Enviado a subcomisión para analisis": 1,
         "Suspendido": 1,
-        "Objetado por Ejecutivo": 1,
         "Tercer Debate(Objetado)": 1
       },
       "leyes_detalle": [],
@@ -11281,7 +11278,7 @@
           "ficha": "8000",
           "titulo": "QUE MODIFICA LA LEY 47 DE 1984, POR LA CUAL SE REGLAMENTA EL EJERCICIO DE LA PROFESION DE FISIOTERAPIA Y/O KINESIOLOGIA EN EL TERRITORIO NACIONAL Y SE DA ESTABILIDAD",
           "fecha": "11-08-2025",
-          "etapa": "Tercer Debate"
+          "etapa": "Objetado por Ejecutivo"
         },
         {
           "ficha": "7625",
@@ -12028,8 +12025,7 @@
       "co_patrocinios": 93,
       "proyectos_suplente": 0,
       "etapas": {
-        "Tercer Debate": 1,
-        "Objetado por Ejecutivo": 1,
+        "Objetado por Ejecutivo": 2,
         "Primer Debate": 2,
         "Enviado a subcomisión para analisis": 1,
         "Archivado": 1,
@@ -12047,7 +12043,7 @@
           "ficha": "8565",
           "titulo": "QUE MODIFICA Y ADICIONA ARTICULOS A LA LEY 47 DE 1946, ORGANICA DE EDUCACION, SOBRE LA OBLIGATORIEDAD DE COMEDORES ESCOLARES Y ENTREGA DE UNIFORMES PARA ESTUDIANTES DE ESCUELAS OFICIALES",
           "fecha": "25-08-2026",
-          "etapa": "Tercer Debate"
+          "etapa": "Objetado por Ejecutivo"
         },
         {
           "ficha": "8302",
@@ -13070,7 +13066,7 @@
       "etapas": {
         "Segundo Debate": 2,
         "Primer Debate": 2,
-        "Tercer Debate": 1,
+        "Objetado por Ejecutivo": 1,
         "Ley": 1
       },
       "leyes_detalle": [
@@ -13101,9 +13097,9 @@
         },
         {
           "ficha": "7527",
-          "titulo": "QUE ESTABLECE UNA ESTRATEGIA DE SERVICIOS PSICOEDUCATIVOS Y SERVICIOS DE APOYO EDUCATIVO Y DICTA OTRA DISPOSICION",
+          "titulo": "QUE ESTABLECE UNA ESTRATEGIA DE SERVICIOS PSICOEDUCATIVOS, PSICOPEDAGOGICOS Y SERVICIOS DE APOYO EDUCATIVO Y DICTA OTRA DISPOSICION",
           "fecha": "12-08-2024",
-          "etapa": "Tercer Debate"
+          "etapa": "Objetado por Ejecutivo"
         },
         {
           "ficha": "7488",
@@ -13408,7 +13404,7 @@
       "circuito": "3-1",
       "provincia": "Colón",
       "suplente": "Lalo' Antonio",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1l64FLwc0g2vmPoSlnMbRWcIzT0BBthgE",
       "perfil": "https://espaciocivico.org/diputados/rogelio-revello",
       "slug": "rogelio-revello",
       "proyectos": 6,
@@ -13579,7 +13575,7 @@
       "circuito": "13-1",
       "provincia": "Panamá Oeste",
       "suplente": "Ricardo Valencia",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1gW-I7YUMSYAYP-8xtuRTuNF9jX-mcCH5",
       "perfil": "https://espaciocivico.org/diputados/shirley-castanedas",
       "slug": "shirley-castanedas",
       "proyectos": 6,
@@ -14438,7 +14434,7 @@
       "etapas": {
         "Preliminar": 1,
         "Primer Debate": 3,
-        "Tercer Debate": 1
+        "Objetado por Ejecutivo": 1
       },
       "leyes_detalle": [],
       "proyectos_detalle": [
@@ -14458,7 +14454,7 @@
           "ficha": "8169",
           "titulo": "QUE ESTABLECE UN APOYO ECONOMICO POR PARTE DEL ESTADO A LAS ASOCIACIONES Y/O JUNTAS DE CARNAVAL O CARNAVALITOS FORMALMENTE CONSTITUIDAS",
           "fecha": "15-10-2025",
-          "etapa": "Tercer Debate"
+          "etapa": "Objetado por Ejecutivo"
         },
         {
           "ficha": "8036",
@@ -14931,7 +14927,7 @@
       "circuito": "9-2",
       "provincia": "Veraguas",
       "suplente": "Ricardo Martinelli Linares",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1jut9OWQ0kDwtST7BWOkS0UCeU5303_Ux",
       "perfil": "https://espaciocivico.org/diputados/tomas-benavides",
       "slug": "tomas-benavides",
       "proyectos": 5,
@@ -15373,7 +15369,7 @@
       "circuito": "7-2",
       "provincia": "Los Santos",
       "suplente": "Luis Enrique Batista",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1UVWdM7SQlFSbtmT1LFx6zHjJ7stYrIXR",
       "perfil": "https://espaciocivico.org/diputados/ronald-de-gracia",
       "slug": "ronald-de-gracia",
       "proyectos": 4,
@@ -15546,7 +15542,7 @@
       "circuito": "1-1",
       "provincia": "Bocas del Toro",
       "suplente": "Elias Beker",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1uGcarNpw4uxMJ2cpmukAGm3WLFFPj5DY",
       "perfil": "https://espaciocivico.org/diputados/yesica-romero",
       "slug": "yesica-romero",
       "proyectos": 4,
@@ -16301,8 +16297,7 @@
       "proyectos_suplente": 0,
       "etapas": {
         "Primer Debate": 1,
-        "Tercer Debate": 1,
-        "Objetado por Ejecutivo": 1
+        "Objetado por Ejecutivo": 2
       },
       "leyes_detalle": [],
       "proyectos_detalle": [
@@ -16316,7 +16311,7 @@
           "ficha": "8280",
           "titulo": "QUE INCORPORA LOS CENTROS FAMILIARES Y COMUNITARIOS DE EDUCACION INICIAL AL SUBSISTEMA REGULAR DE EDUCACION INICIAL DEL MINISTERIO DE EDUCACION",
           "fecha": "09-02-2026",
-          "etapa": "Tercer Debate"
+          "etapa": "Objetado por Ejecutivo"
         },
         {
           "ficha": "8197",
@@ -16785,7 +16780,7 @@
       "circuito": "8-3",
       "provincia": "Panamá",
       "suplente": "Mercedes Gálvez",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1xCbjqWbYVyszVHiohbQ6ZyYaosrR_cTk",
       "perfil": "https://espaciocivico.org/diputados/sergio-galvez",
       "slug": "sergio-galvez",
       "proyectos": 1,
@@ -17011,7 +17006,7 @@
       "circuito": "3-1",
       "provincia": "Colón",
       "suplente": "Alejandro Salazar",
-      "foto": "https://espaciocivico.org/img/diputados/placeholder.webp",
+      "foto": "https://espaciocivico.org/api/drive-image/1hSYeYwas_z-dnZz4wHuEK5d2dY2b-bdW",
       "perfil": "https://espaciocivico.org/diputados/victor-castillo",
       "slug": "victor-castillo",
       "proyectos": 0,
