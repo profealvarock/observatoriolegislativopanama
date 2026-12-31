@@ -1,5 +1,5 @@
 {
-  "fecha_extraccion": "20261229_170007",
+  "fecha_extraccion": "20261231_170130",
   "respaldos": [],
   "fuente": "https://sistemas.asamblea.gob.pa/segLegis/viewsPublico/SeguimientoLegislativo",
   "fuente_metricas": "https://espaciocivico.org/buscador/diputados-monitoreo?order=field_asistencia_comisiones_an&sort=asc",
@@ -18,7 +18,7 @@
     "Retirado por proponente": 49,
     "Objetado por Ejecutivo": 40,
     "Suspendido": 8,
-    "Tercer Debate": 1,
+    "Enviado al Ejecutivo": 1,
     "Tercer Debate(Objetado)": 2,
     "Segundo Debate(Objetado)": 2
   },
@@ -16436,7 +16436,7 @@
       "co_patrocinios": 25,
       "proyectos_suplente": 0,
       "etapas": {
-        "Tercer Debate": 1
+        "Enviado al Ejecutivo": 1
       },
       "leyes_detalle": [],
       "proyectos_detalle": [
@@ -16444,7 +16444,7 @@
           "ficha": "7986",
           "titulo": "QUE ADICIONA ARTICULOS A LA LEY 38 DE 2014, QUE ESTABLECE LA ENSEÑANZA OBLIGATORIA DE LA EDUCACION AMBIENTAL Y LA GESTION INTEGRAL DE RIESGO DE DESASTRES, Y DICTA OTRAS DISPOSICIONES",
           "fecha": "05-08-2025",
-          "etapa": "Tercer Debate"
+          "etapa": "Enviado al Ejecutivo"
         }
       ],
       "participaciones": [
